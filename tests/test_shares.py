@@ -3,21 +3,15 @@
 from io import BytesIO
 from itertools import combinations, product
 
-from playwright.sync_api import Error, expect
+from playwright.sync_api import expect
 
-from offline_browser import CandidateBrowserCase
+from share_ui import EDITIONS, ShareUI
 
 
-EDITIONS = ("workbench", "expert")
 PUBLIC_BACKUPS = ("abandon " * 11 + "about", "abandon " * 23 + "art")
 
 
-class ShareTests(CandidateBrowserCase):
-    def start(self, edition):
-        page = self.open_page(f"release/{edition}.html")
-        page.get_by_text("Split backup", exact=True).click()
-        return page
-
+class ShareTests(ShareUI):
     def test_blank_size_blocks_only_the_drill(self):
         for edition in EDITIONS:
             with self.subTest(edition=edition):
@@ -30,27 +24,6 @@ class ShareTests(CandidateBrowserCase):
                 page.click("#combine")
                 expect(page.get_by_role("alert")).to_contain_text("Choose the recorded set size")
                 expect(page.locator("#words")).to_have_count(0)
-
-    def fill_share(self, field, words):
-        # Exclude even generated share text from failure traces.
-        try:
-            self.page.fill(field, words)
-        except Error:
-            raise AssertionError("Could not enter disposable share") from None
-
-    def make_shares(self, edition, backup, size):
-        page = self.start(edition)
-        page.fill("#original", backup)
-        page.select_option("#threshold", str(size))
-        page.check("#trust")
-        page.click("#make")
-        shares = []
-        for _ in range(size):
-            page.click("#showShare")
-            shares.append(page.inner_text("#shareWords"))
-            self.fill_share("#verifyShare", shares[-1])
-            page.click("#nextShare")
-        return shares
 
     def test_disposable_split_and_all_pair_round_trips(self):
         # Internal round trip only. Independent share imports are a separate check.
