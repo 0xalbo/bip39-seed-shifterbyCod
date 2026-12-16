@@ -10,7 +10,8 @@ from playwright.sync_api import expect
 
 from development.fixture import fixture, manifest
 from development.patch import replace_once
-from offline_browser import CandidateBrowserCase
+from offline_browser import CandidateBrowserCase, OfflineBrowserCase
+from test_wallet_vectors import RECEIVE, WORDS
 from verify_baseline import ROOT
 
 
@@ -73,6 +74,20 @@ class ReviewFixtureTests(unittest.TestCase):
                 replace_once(text, "x", "y")
 
 
+class OriginalGuidance(OfflineBrowserCase):
+    def test_c02_raw_modes_keep_word_spacing_advice(self):
+        for edition in ("workbench", "expert"):
+            page = self.open_page(f"release/{edition}.html")
+            page.locator("#restore").click()
+            field = page.locator("#words")
+            for mode in ("hex", "binary"):
+                with self.subTest(edition=edition, mode=mode):
+                    page.locator("#inputMode").select_option(mode)
+                    advice = "single spaces between words"
+                    expect(field).to_have_accessible_name(re.compile(advice))
+                    expect(field.locator("..")).to_contain_text(advice, use_inner_text=True)
+
+
 class CandidateGuidance(CandidateBrowserCase):
     def test_default_creation_count(self):
         for edition in ("workbench", "expert"):
@@ -86,17 +101,37 @@ class CandidateGuidance(CandidateBrowserCase):
                 expect(page.locator("#count")).to_have_value("1")
 
     def test_restore_format_labels_and_separate_path_checks(self):
+        # C02. Start with a populated result, then cover every ordered switch
+        # once. Each representation is the same public BIP84 test vector.
+        formats = {
+            "words": ("single spaces between words", WORDS),
+            "hex": ("hexadecimal digits without spaces or separators", "00" * 16),
+            "binary": ("binary digits (0 or 1) without spaces or separators", "0" * 128),
+        }
         for edition in ("workbench", "expert"):
             page = self.open_page(f"release/{edition}.html")
             page.locator("#restore").click()
             expect(page.locator("main")).to_contain_text("For nonconsecutive paths")
+            page.locator("#empty").check()
             words = page.locator("#words")
-            for mode, label in (("hex", "hexadecimal digits without spaces"),
-                                ("binary", "binary digits (0 or 1) without spaces"),
-                                ("words", "single spaces between words")):
-                with self.subTest(edition=edition, mode=mode):
-                    words.fill("disposable marker")
-                    page.locator("#inputMode").select_option(mode)
+            mode_select = page.locator("#inputMode")
+            results = page.locator("#derive + div")
+            qr = page.get_by_role("button", name="Read QR code", exact=True)
+            words.fill(WORDS)
+            page.locator("#derive").click()
+            expect(results.locator(".address > strong")).to_have_text(RECEIVE)
+            for mode in ("hex", "binary", "words", "binary", "hex", "words"):
+                with self.subTest(edition=edition, previous=mode_select.input_value(), mode=mode):
+                    label, value = formats[mode]
+                    mode_select.select_option(mode)
                     expect(words).to_have_value("")
+                    expect(results.locator(".address, [data-reference-state], button, details")).to_have_count(0)
                     expect(words).to_have_accessible_name(re.compile(re.escape(label)))
-                    expect(words.locator("..")).to_contain_text(label)
+                    expect(words.locator("..")).to_contain_text(label, use_inner_text=True)
+                    if mode == "words":
+                        expect(qr).to_be_visible()
+                    else:
+                        expect(qr).to_be_hidden()
+                    words.fill(value)
+                    page.locator("#derive").click()
+                    expect(results.locator(".address > strong")).to_have_text(RECEIVE)

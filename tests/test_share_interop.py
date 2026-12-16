@@ -40,6 +40,13 @@ class InteropTests(ShareUI):
         page.click("#combine")
         return page
 
+    def check_recovery(self, edition, size, first, second, expected):
+        page = self.submit_pair(edition, size, first, second)
+        self.assertTrue(page.input_value("#words") == expected,
+                        "Restored backup differs from reference")
+        expect(page.locator(".address")).to_have_count(0)
+        expect(page.locator("#empty")).not_to_be_checked()
+
     def test_app_to_reference(self):
         for edition, length, size in product(EDITIONS, (16, 32), (2, 3)):
             with self.subTest(edition=edition, length=length, size=size):
@@ -63,6 +70,19 @@ class InteropTests(ShareUI):
                         raise AssertionError("Reference recovery rejected app pair") from None
                     self.assertTrue(recovered == entropy, "Recovered entropy differs")
 
+    def test_cross_edition_recovery(self):
+        # Use a different byte pattern ending in zero. Open a fresh drill in
+        # the other edition for every pair and compare with the original.
+        for (sender, receiver), length, size in product(
+            (EDITIONS, EDITIONS[::-1]), (16, 32), (2, 3)
+        ):
+            with self.subTest(sender=sender, receiver=receiver, length=length, size=size):
+                backup = bip39.mnemonic_from_bytes(bytes(reversed(range(length))))
+                shares = self.make_shares(sender, backup, size)
+                for a, b in combinations(range(size), 2):
+                    with self.subTest(pair=(a + 1, b + 1)):
+                        self.check_recovery(receiver, size, shares[a], shares[b], backup)
+
     def test_reference_to_app_in_reverse_member_order(self):
         for length, size in product((16, 32), (2, 3)):
             entropy = bytes(range(length))
@@ -71,11 +91,7 @@ class InteropTests(ShareUI):
             for edition in EDITIONS:
                 for a, b in combinations(range(size), 2):
                     with self.subTest(edition=edition, length=length, size=size, pair=(b + 1, a + 1)):
-                        page = self.submit_pair(edition, size, shares[b], shares[a])
-                        self.assertTrue(page.input_value("#words") == expected,
-                                        "Restored backup differs from reference")
-                        expect(page.locator(".address")).to_have_count(0)
-                        expect(page.locator("#empty")).not_to_be_checked()
+                        self.check_recovery(edition, size, shares[b], shares[a], expected)
 
     def test_rejects_incompatible_and_incomplete_sets(self):
         first, second = reference_set(bytes(range(16)), 2)
@@ -90,6 +106,12 @@ class InteropTests(ShareUI):
         # must exercise the length difference, not an unrelated ID mismatch.
         longer = parse_share(reference_set(bytes(range(32)), 2)[1])
         long_member = replace(longer, identifier=member.identifier).mnemonic()
+        # Parse both submitted strings to check their checksums and metadata
+        # before attributing a rejection to the payload lengths.
+        short, long = parse_share(first), parse_share(long_member)
+        self.assertEqual(short.identifier, long.identifier)
+        self.assertNotEqual(short.index, long.index)
+        self.assertEqual((len(short.value), len(long.value)), (16, 32))
         old_profile = reference_set(bytes(16), 2, extendable=False)
         other_exponent = reference_set(bytes(16), 2, iteration_exponent=0)
         cases = (
@@ -99,6 +121,7 @@ class InteropTests(ShareUI):
             ("checksum", first, " ".join(damaged), "Invalid share"),
             ("different sets", first, different, "identifiers or lengths differ"),
             ("different lengths", first, long_member, "identifiers or lengths differ"),
+            ("different lengths reversed", long_member, first, "identifiers or lengths differ"),
             ("nonextendable", *old_profile, "Invalid share"),
             ("wrong exponent", *other_exponent, "Invalid share"),
             ("no profile", first, second, "choose the recorded profile"),

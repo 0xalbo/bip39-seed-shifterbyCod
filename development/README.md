@@ -6,24 +6,50 @@
 |---|---|
 | Coordination | [Auditor PR #1](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1) and [developer PR #2](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/2) |
 | Imported PC distribution | `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
-| Audit checkpoint | [Register](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/7a53cf2d2ffecdaa8fb42b77c5b13dd51ec1b4cb/audit/FINDINGS.md) and [auditor handoff](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/7a53cf2d2ffecdaa8fb42b77c5b13dd51ec1b4cb/audit/HANDOFF.md) |
+| Audit checkpoint | [Register](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/FINDINGS.md) and [auditor handoff](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/HANDOFF.md) |
 | Developer baseline checks | `ebe5c98ba664de87a656f6db175c41979b2c3c81` |
 | First implementation | `568ae843d998ecb3bd6c5b94ce07029f07929322` |
 | Interoperability tests | `0158b55eff62580ac5e4d0e4974c0110046a2481` |
-| Implementation for retest | `5255968ce7350d0ca288c3febcab67ed169f081a` |
+| Retry guidance | `5255968ce7350d0ca288c3febcab67ed169f081a` |
 | Share test refinements | `3c505233f78bb45c7c2e033da306b13960c322e8` |
+| Independently tested developer revision | [`c74bc28707675d72cfd0e614925e7b4af6782c02`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02) |
 | Original PC ZIP SHA-256 | `3f6f0fc484eaf7feb711f3ad2a4bf098481777aab539a47e2b82ee44b5a8f458` |
 | [First review manifest](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/568ae843d998ecb3bd6c5b94ce07029f07929322/development/REVIEW_SHA256SUMS) SHA-256 | `e85243860ff3e21ad2cc79108ce60083726cc954f88207462d8b336a74aa924e` |
+
+## Independent review of the in-memory build
+
+The [auditor’s retest](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/RETEST.md) covers the developer revision above. The auditor replayed 45 tests on the first implementation and 55 on the updated implementation, with no skips. Separate checks on the updated build covered 80 comparison states and 48 share recoveries. The share suites use the same reference libraries. The counts overlap with developer coverage and should not be added together.
+
+The developer follow-up changes only tests and this document. All 58 developer tests passed without skips in offline Linux Chromium. The seven review outputs are identical to those the auditor tested. The original PC findings remain open or blocked as recorded in the [register](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/FINDINGS.md). B01 and B03 concern only the excluded experiment.
 
 ## Updated recovery checks
 
 The [current review manifest](REVIEW_SHA256SUMS) has SHA-256 `45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9`. Only the in-memory Workbench and Expert pages changed since the first review. Both now explain how to resolve a failed address pair. The guard and all cryptographic operations are unchanged.
 
-- **A03 and B02.** The [path tests](../tests/test_reference_paths.py) compare different networks, start indices and an explicit path. Two addresses checked separately each get a partial result. If a pair failed, individual matches leave exports and reveals unavailable. The previous prompt asked for two references without explaining that they must be checked together. Both editions failed the new guidance check before the change. The revised prompt explains the requirement and a fresh matching pair restores the controls.
-- **A04.** [Share interoperability](../tests/test_share_interop.py) uses a public ascending byte pattern starting at zero. The reference library `shamir-mnemonic` recovered the exact 16 or 32 bytes for each of 16 app-generated pairs. In the other direction, 16 reference-generated pairs in reverse member order produced the expected English words from `embit`. This covers both full editions, both members of a two-member set and every pair of a three-member set. Eighteen negative checks cover blank, duplicate, truncated, checksum-damaged, mixed-set, different-length, nonextendable, incompatible-exponent and missing-profile cases across both editions. A pair cannot prove the original set size or who supplied it.
-- **B02 and Watch only.** [Descriptor interoperability](../tests/test_descriptor_interop.py) checks the return from a mismatch to a corrected pair under BIP44, BIP49, BIP84 and BIP86. Both the receive and change descriptors matched `embit`, including key origin and checksum. All 16 records reopened in Watch only and matched 32 expected public addresses. Changing a fingerprint digit cleared stale rows and caused a checksum rejection in all 16 cases. This used in-memory public records in the same offline browser context. No file export, real device or live data was used.
+### A03 and B02 · Recovery after a mismatch
 
-The two reference libraries are test dependencies only. These comparisons do not verify every share profile, prove long-term recovery or replace the auditor's independent retest.
+The [path tests](../tests/test_reference_paths.py) cover network changes, different start indices and an explicit path. They exercise both editions in Restore and Explore.
+
+| Trusted comparison that failed | Actions remain blocked after | Recovery in the same form |
+|---|---|---|
+| One address | Clearing the field or switching to rehearsal | A correct trusted address restores controls. The result is partial and the second row stays unchecked. |
+| Two addresses | Clearing either record, switching to rehearsal or matching two addresses separately | A fresh trusted pair at consecutive paths restores controls. Both editions now explain why the addresses must be checked together. |
+
+The [descriptor checks](../tests/test_descriptor_interop.py) compare the receive and change records after a correction under BIP44, BIP49, BIP84 and BIP86. All 16 descriptors matched `embit`, including key origins and checksums. Watch only displayed the expected 32 addresses. Each of 16 fingerprint edits cleared stale rows and caused a checksum rejection.
+
+### A04 · Share recovery
+
+The [interoperability tests](../tests/test_share_interop.py) cover 16-byte and 32-byte public patterns, the only pair of a two-member set and every pair of a three-member set. Both full editions take part.
+
+| Direction | Expected result |
+|---|---|
+| App to `shamir-mnemonic` | 16 pairs recover the exact ascending byte pattern, including its leading zero. |
+| Reference to app | 16 pairs entered in reverse member order recover the expected English words from `embit`. |
+| Workbench to Expert and Expert to Workbench | 16 pairs recover a descending pattern ending in zero. |
+
+Twenty negative checks cover blank, duplicate, truncated, checksum-damaged, mixed-set, different-length, nonextendable, incompatible-exponent and missing-profile cases across both editions. The unequal-length cases use matching identifiers, different member indices and valid checksums in both input orders. The transcription test requires the completion heading and removal of both share fields.
+
+Both reference libraries are test dependencies only. The checks cover a single share profile. They cannot establish long-term recovery.
 
 ## Reproduce the checks
 
@@ -37,8 +63,6 @@ python3 -m unittest discover -s tests -v
 ```
 
 The standard-library [builder](fixture.py) checks the fixed manifest and 82 original inputs first. It applies targeted changes in memory to six HTML pages and the text guide, then recomputes affected inline policy hashes. No server, generated page on disk, distribution archive or signature is produced. The seven paths in the review manifest name in-memory outputs. Compare the builder's stdout to that manifest. The root `SHA256SUMS` covers the unchanged distribution.
-
-The first implementation passed 45 tests in a clean GitHub clone. The updated implementation passed 55 tests with zero skips. All seven share tests passed again after two refinements. The different-length case now uses matching identifiers and valid checksums. The transcription test requires the completion heading and removal of both share fields. These are developer results pending independent review.
 
 An independent reviewer can inspect `development.fixture.fixture()`, which returns a mapping from relative names to bytes. Review each changed page against the original and the exact digest before loading it. The developer tests use a fresh offline browser context, block service workers and fulfill only known documents at a synthetic origin. A successful characterization test on the original can reproduce a problem. Separate candidate assertions check the proposed behavior. Logs and evidence should contain no input data, generated shares or browser traces.
 
@@ -55,12 +79,13 @@ We chose to retain diagnostic addresses and paths after a mismatch. Hiding the w
 | A05 | [Wallet vectors](../tests/test_wallet_vectors.py) check NFKD equivalence, significant spaces, BIP39 checksums and BIP84 paths. [Guidance tests](../tests/test_guidance.py) check initial and edited Wallet Lab text. | Wording changed. No derivation change or proof about every passphrase. |
 | A06, A07 | Simulation limits are visible at entry. Tests cover masking, password-free resume, clearing, manual lab exit, simulated tab visibility and a virtual clock near idle limits. | No native device, OS suspension, software account or memory erasure assurance. |
 | C01 | [Keyboard tests](../tests/test_focus.py) compare Back from Restore, Tab and Forward at 320 and 1280 CSS pixels. Focus returns to the initiating button after the existing reset, without keeping a reference to the old form. | Chromium accessibility tree only. Human assistive technology review remains open. |
+| C02 | [Format checks](../tests/test_candidate.py) reproduce word-spacing advice in the original hexadecimal and binary fields. Tests cover all six format switches per edition with populated results. Each switch updates the visible label and accessible name and clears old input and results. Only word mode offers QR. Equivalent inputs yield the same two public addresses. | The tests check Chromium’s accessible names. Spoken feedback and user comprehension remain open. |
 | A01, A02 | Launcher and editions identify unsigned status. [Integrity checks](../tests/test_release_integrity.py) reject drift and [fixture checks](../tests/test_candidate.py) compare all nine inline hashes and the original policy directives. | No publisher authentication. This fixture cannot establish the original source or build. |
 | B01, B03 | The separate R2.2 experiment is excluded. No preview-only claim. The new prompts distinguish consecutive addresses and operator-assigned labels. | No reuse of that experiment or human usability sign-off. |
 
 ## What remains
 
-**Auditor** — independently retest the exact implementation and its hashes, especially changes of reference count or source after a mismatch. Record results and outstanding uncertainty on #1. Only the auditor can mark a correction verified.
+**Auditor** — the [reviewed build](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7774376985) stays pinned. Compare future output digests against that checkpoint and independently retest changed behavior and the exact installable artifact. Record results and outstanding uncertainty on #1.
 
 **Developer** — read #1, #2, new issues and the latest audit branch before resuming. Check the commit and compare prior replies to avoid repeating work. Preserve the release and audit history. If the original development revision becomes available, port the changes into that source, review the original lockfile and patches, rebuild independently and compare the actual outputs. Recheck any changed artifacts. Link the commit, SHA-256, results, limits and next action to the original thread.
 

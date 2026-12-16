@@ -1,9 +1,9 @@
-"""A03/B02. Exercise the separate-path instructions on the Restore form."""
+"""A03/B02. Check path changes and correction of trusted records."""
 
 from playwright.sync_api import expect
 
 from offline_browser import CandidateBrowserCase, OfflineBrowserCase
-from test_wallet_vectors import RECEIVE, WORDS
+from test_wallet_vectors import CHANGE, RECEIVE, WORDS
 
 
 # Additional public BIP84 examples computed outside the app with embit 0.8.0.
@@ -81,6 +81,57 @@ class BaselineReferencePaths(ReferencePathCases, OfflineBrowserCase):
 
 
 class CandidateReferencePaths(ReferencePathCases, CandidateBrowserCase):
+    def test_trusted_single_retry(self):
+        # A single mismatch needs one fresh trusted match. Exercise both
+        # forms separately so no earlier pair failure affects the result.
+        for edition in ("expert", "workbench"):
+            for view in ("restore", "explore"):
+                with self.subTest(edition=edition, view=view):
+                    self.check_single_retry(edition, view)
+
+    def check_single_retry(self, edition, view):
+        page = self.open_page(f"release/{edition}.html")
+        page.locator("#" + view).click()
+        if view == "explore":
+            page.locator("#seedMode").click()
+            page.locator("#agree").check()
+            page.locator("#enter").click()
+            page.locator("details:has(#source) > summary").click()
+        page.locator("#words").fill(WORDS)
+        page.locator("#empty").check()
+        page.locator("#count").select_option("2")
+        source = page.locator("#source")
+        field = page.locator("#reference")
+        results = page.locator("#derive + div")
+        status = results.locator("[data-reference-state]")
+        actions = results.locator("button, details, a, canvas, img")
+        for value, kind, state, label in (
+            (CHANGE, "trusted", "mismatch", "Mismatch"),
+            ("", "trusted", "pending", "Unchecked"),
+            (RECEIVE[0], "practice", "pending", "Rehearsal match"),
+            (RECEIVE[0], "trusted", "partial", "Match"),
+        ):
+            if source.input_value() != kind:
+                source.select_option(kind)
+            if field.input_value() != value:
+                field.fill(value)
+            expect(results.locator(".address, [data-reference-state]")).to_have_count(0)
+            expect(actions).to_have_count(0)
+            page.locator("#derive").click()
+            expect(status).to_have_attribute("data-reference-state", state)
+            expect(results.locator(".address > strong")).to_have_text(RECEIVE)
+            expect(results.locator(".comparison")).to_have_text([label, "Unchecked"])
+            if state != "partial":
+                expect(actions).to_have_count(0)
+                expect(status).to_contain_text("Compare one independently trusted address")
+        expect(status).to_contain_text("Partial check")
+        expect(status).to_contain_text("Compared 1 of 2 displayed addresses")
+        if view == "restore":
+            expect(results.locator("#reveal")).to_be_enabled()
+            expect(results.get_by_text("Save public CSV", exact=True)).to_be_enabled()
+        else:
+            expect(results.get_by_role("button", name="Next page")).to_be_enabled()
+
     def test_separate_checks_cannot_resolve_a_failed_pair(self):
         for edition in ("expert", "workbench"):
             with self.subTest(edition=edition):
