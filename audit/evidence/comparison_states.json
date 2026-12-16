@@ -1,0 +1,44 @@
+{
+  "playwright": "1.62.0",
+  "observations": [
+    {
+      "edition": "workbench",
+      "sha256": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+      "incorrect_reference": 1,
+      "mismatch_warning": true,
+      "csv_and_reveal_available": true,
+      "edit_removed_rows_and_actions": true,
+      "corrected_pair_matched": true
+    },
+    {
+      "edition": "workbench",
+      "sha256": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+      "incorrect_reference": 2,
+      "mismatch_warning": true,
+      "csv_and_reveal_available": true,
+      "edit_removed_rows_and_actions": true,
+      "corrected_pair_matched": true
+    },
+    {
+      "edition": "expert",
+      "sha256": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+      "incorrect_reference": 1,
+      "mismatch_warning": true,
+      "csv_and_reveal_available": true,
+      "edit_removed_rows_and_actions": true,
+      "corrected_pair_matched": true
+    },
+    {
+      "edition": "expert",
+      "sha256": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+      "incorrect_reference": 2,
+      "mismatch_warning": true,
+      "csv_and_reveal_available": true,
+      "edit_removed_rows_and_actions": true,
+      "corrected_pair_matched": true
+    }
+  ],
+  "errors": [],
+  "extra_requests": [],
+  "chromium": "156.0.8078.79"
+}

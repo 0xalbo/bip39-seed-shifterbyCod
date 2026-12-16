@@ -1,0 +1,124 @@
+{
+  "target": "2.5.0 PC",
+  "playwright": "1.62.0",
+  "height_css_px": 800,
+  "files": {
+    "index.html": {
+      "sha256": "96b9edbc04d1cf72a3ffeb5b7e3688ef9f52737b87d06ecdbea31d1b798d0ec2",
+      "home": {
+        "document_overflow_css_px": {
+          "320": 0,
+          "360": 0,
+          "400": 0
+        },
+        "exposed_roles_320": {
+          "link": 5
+        },
+        "unnamed_roles_320": {},
+        "h1_count_320": 1
+      },
+      "tabs_to_first_edition": 1
+    },
+    "release/watch-only.html": {
+      "sha256": "168b73ff35a88d2a77bfb63bb6630df0bff5239994e5c7e4350eace522f0395f",
+      "home": {
+        "document_overflow_css_px": {
+          "320": 0,
+          "360": 0,
+          "400": 0
+        },
+        "exposed_roles_320": {
+          "DisclosureTriangle": 2,
+          "button": 6,
+          "combobox": 5,
+          "textbox": 3
+        },
+        "unnamed_roles_320": {},
+        "h1_count_320": 1
+      }
+    },
+    "release/workbench.html": {
+      "sha256": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+      "home": {
+        "document_overflow_css_px": {
+          "320": 0,
+          "360": 0,
+          "400": 0
+        },
+        "exposed_roles_320": {
+          "DisclosureTriangle": 1,
+          "button": 11,
+          "combobox": 1
+        },
+        "unnamed_roles_320": {},
+        "h1_count_320": 1
+      },
+      "tabs_to_restore": 8,
+      "focus_on_restore_h1": true,
+      "restore": {
+        "document_overflow_css_px": {
+          "320": 0,
+          "360": 0,
+          "400": 0
+        },
+        "exposed_roles_320": {
+          "DisclosureTriangle": 2,
+          "button": 8,
+          "checkbox": 1,
+          "combobox": 7,
+          "textbox": 6
+        },
+        "unnamed_roles_320": {},
+        "h1_count_320": 1
+      },
+      "tabs_from_heading_to_format": 1,
+      "back_returns_home": true,
+      "back_focus_restored_to_trigger": false,
+      "back_focus_on_body": true,
+      "tabs_from_back_to_restore": 2
+    },
+    "release/expert.html": {
+      "sha256": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+      "home": {
+        "document_overflow_css_px": {
+          "320": 0,
+          "360": 0,
+          "400": 0
+        },
+        "exposed_roles_320": {
+          "DisclosureTriangle": 1,
+          "button": 11,
+          "combobox": 1
+        },
+        "unnamed_roles_320": {},
+        "h1_count_320": 1
+      },
+      "tabs_to_restore": 8,
+      "focus_on_restore_h1": true,
+      "restore": {
+        "document_overflow_css_px": {
+          "320": 0,
+          "360": 0,
+          "400": 0
+        },
+        "exposed_roles_320": {
+          "DisclosureTriangle": 2,
+          "button": 8,
+          "checkbox": 1,
+          "combobox": 7,
+          "textbox": 6
+        },
+        "unnamed_roles_320": {},
+        "h1_count_320": 1
+      },
+      "tabs_from_heading_to_format": 1,
+      "back_returns_home": true,
+      "back_focus_restored_to_trigger": false,
+      "back_focus_on_body": true,
+      "tabs_from_back_to_restore": 2
+    }
+  },
+  "page_errors": [],
+  "other_requests": [],
+  "chromium": "156.0.8078.79"
+}

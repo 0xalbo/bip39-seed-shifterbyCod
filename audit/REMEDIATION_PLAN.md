@@ -1,6 +1,6 @@
 # Proposed remediation plan for Seed Shifter 2.5.0 PC
 
-**Release decision remains blocked for real funds.** The original ZIP has SHA-256 `3f6f0fc484eaf7feb711f3ad2a4bf098481777aab539a47e2b82ee44b5a8f458`. A01–A08 and B02 apply to that release. B01 and B03 concern only the local R2.2 interface experiment. No fixes have been applied to the original. Use public, disposable fixtures throughout.
+**Release decision remains blocked for real funds.** The original ZIP has SHA-256 `3f6f0fc484eaf7feb711f3ad2a4bf098481777aab539a47e2b82ee44b5a8f458`. A01–A08, B02 and follow-up C01 apply to that release. B01 and B03 concern only the local R2.2 interface experiment. No fixes have been applied to the original. Use public, disposable fixtures throughout.
 
 ## Priority 0 · Establish the release baseline
 
@@ -30,6 +30,10 @@ After A03, align related forms and printed material. A05 and A07 can proceed ind
 | A04 | Require an explicit original set size during recovery. Reserve paper fields for set label, threshold, size and member labels. | A blank size stops recovery. Verify both members of a 2-of-2 set and every pair of a 2-of-3 set with 12- and 24-word test fixtures. The sheet excludes secret material. |
 | A05 | Explain Unicode NFKD equivalence in both Wallet Lab messages without changing derivation. | Both editions show consistent wording before and after input. Equivalent spellings yield identical test addresses and the trailing-space example yields a different result. |
 | A07 | Explain temporary hiding, password-free Resume, Wallet Lab exit and Clear session separately. | In every edition, ordinary Resume restores a harmless marker and Clear removes it from view. Test manual hiding, Escape, tab changes and idle timeout separately. Document observed behavior without promising memory erasure. |
+
+## Priority 3 · Preserve keyboard orientation
+
+**C01** is an improvement request from the follow-up. Establish a focus target after returning from Restore. In both editions, test browser Back with keyboard navigation at narrow and desktop widths. Confirm that the trigger or a meaningful heading gets visible focus, the next Tab is logical and no old input is restored. Include a screen-reader walkthrough before any accessibility claim.
 
 ## Conditional work · R2.2 review copy only
 

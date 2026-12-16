@@ -1,9 +1,9 @@
 """Run read-only audit checks, suppressing raw UI and fixture data on failures."""
 
 import argparse
-from pathlib import Path
 import subprocess
 import sys
+from pathlib import Path
 
 from verify_release import ROOT, checked_root, verify
 
@@ -38,7 +38,8 @@ def main():
         f"Verified {identity['verified_files']} release paths for {identity['target']}",
         flush=True,
     )
-    for suite in SUITES:
+    suites = SUITES + (("comparison_states", "navigation") if original else ())
+    for suite in suites:
         script = Path(__file__).with_name(suite + ".py")
         result = subprocess.run(
             [sys.executable, "-B", str(script)], capture_output=True

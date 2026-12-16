@@ -1,6 +1,6 @@
 # Findings register · Seed Shifter 2.5.0 PC
 
-**Nine original records.** A01–A08 and B02 apply to the imported PC release. **Two historical records.** B01 and B03 apply only to the later local review experiment. All eleven IDs are permanent. Secondary labels in parentheses preserve the original review notes. No remediation was applied to this repository.
+**Ten records concern the imported release.** A01–A08 and B02 came from the three rounds. C01 was added during the repository follow-up. **Two historical records.** B01 and B03 apply only to the later local review experiment. All twelve IDs are permanent. Secondary labels in parentheses preserve the original review notes. No remediation was applied to this repository.
 
 Severity estimates user impact. Confidence describes evidence for the observed condition. INFORMATIONAL identifies an evidence gap. A release decision can be blocked by a gap even without a confirmed high-severity software flaw. No critical or high-severity software defect was confirmed. BLOCKED means a prerequisite for the claim is missing. OPEN requests a product or engineering response. Reproducing a concern does not verify its correction.
 
@@ -17,6 +17,7 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | [B01](#b01) | MEDIUM | OPEN | Historical R2.2 guide and Wallet Lab only | Align the rehearsal policy with the interface |
 | [B02](#b02) | MEDIUM | OPEN | Expert and Workbench · Restore results and exports | Limit reuse of results after an identity mismatch |
 | [B03](#b03) | LOW | OPEN | Historical R2.2 creation and record prompts only | Explain the second path and set-label origin |
+| [C01](#c01) | IMPROVEMENT | OPEN | Keyboard navigation | Preserve orientation on browser Back |
 
 ## A01
 
@@ -284,9 +285,9 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Developer response | Baseline acknowledged. Developer plans offline regression checks. A finding-specific disposition is pending. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
 | Implementation reference | None submitted. No correction verified. |
 
-**Observation.** The wrong second reference correctly produces a mismatch warning. Save public CSV and Reveal words remain visible and enabled. Derived address rows, QR affordances and the exports section remain present.
+**Observation.** A wrong first or second reference correctly produces a mismatch warning. Save public CSV and Reveal words remain visible and enabled. Derived address rows, QR affordances and the exports section remain present.
 
-**Evidence.** [Original controls](evidence/interface.json), [historical comparison](evidence/historical-controls.json) and [reproduction](tests/interface.py). Both full editions lines 3398 and 5449, “Full address mismatch”.
+**Evidence.** [Original controls](evidence/interface.json), [both wrong-reference positions](evidence/comparison_states.json), [historical comparison](evidence/historical-controls.json) and [reproduction](tests/interface.py). Both full editions lines 3398 and 5449, “Full address mismatch”.
 
 **Potential impact.** The user could reuse the wrong wallet record or expose material while attempting to diagnose the mismatch.
 
@@ -294,7 +295,7 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 
 **Acceptance criteria.** Test a wrong first and wrong second address separately in both editions. Check stale-result removal and controlled restoration of actions only after corrected verification.
 
-**Independent verification.** Independent public-example checks repeated the first address in the second slot. Both buttons were visible and enabled on both builds. Neither action was activated.
+**Independent verification.** Independent public-example checks repeated the first address in the second slot. Both buttons were visible and enabled on both builds. Neither action was activated. A follow-up tested either reference being wrong on the original. Editing cleared the rows and actions. A fresh correct pair matched in all four cases.
 
 **Remaining uncertainty.** This is a user-error concern. No successful export, unauthorized disclosure or loss is asserted.
 
@@ -325,3 +326,31 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 **Independent verification.** The reviewer and follow-up selector check confirmed one remains selectable alongside the new two-address prompt. The label interpretation is a usability risk.
 
 **Remaining uncertainty.** No human-factors study was conducted. Do not attribute the experiment-specific wording to the release.
+
+## C01
+
+**Preserve keyboard orientation after returning from Restore** (repository follow-up)
+
+| Field | Record |
+|---|---|
+| Severity · confidence | IMPROVEMENT · High for the tested browser, limited for general usability |
+| Affected component | Workbench and Expert home navigation |
+| Reviewed version and commit | 2.5.0 PC · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
+| Status · next responsible agent | OPEN · Developer to evaluate the intended return focus. Auditor to verify any change. |
+| Requirement or standard | [WCAG focus order guidance](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html) informs this suggestion. No conformance violation is asserted. |
+| Developer response | No position received on the follow-up at publication. |
+| Implementation reference | None submitted. No correction verified. |
+
+**Observation.** At 320 CSS pixels, entering Restore with the keyboard focused the new heading. Browser Back returned to home with focus on the page body. Two Tab presses reached the Restore button again in both editions.
+
+**Evidence.** [Navigation observations](evidence/navigation.json) and [public-view check](tests/navigation.py).
+
+**Potential impact.** Someone navigating by keyboard may lose their place on returning to the home screen.
+
+**Recommended remediation.** Restore focus to the originating control when appropriate, or choose a meaningful visible heading. Avoid restoring old secret inputs.
+
+**Acceptance criteria.** Check keyboard-only navigation in both full editions at narrow and desktop widths. Back gives a predictable visible focus target and logical next Tab without reviving the previous input. Include an assistive technology check.
+
+**Independent verification.** Repeat Chromium observations agree on both editions. Forward entry and the next Tab to format worked. No keyboard trap was observed.
+
+**Remaining uncertainty.** Only one headless Chromium environment was sampled. A nonempty computed name does not establish a useful accessible name. Screen readers, other browsers and mobile hardware are untested.

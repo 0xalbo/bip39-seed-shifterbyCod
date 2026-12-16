@@ -6,6 +6,7 @@ import hashlib
 import json
 import re
 from importlib.metadata import version
+
 from playwright.sync_api import sync_playwright
 from verify_release import ROOT, checked_root, chromium
 

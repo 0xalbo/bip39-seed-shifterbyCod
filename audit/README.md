@@ -1,11 +1,18 @@
-# Seed Shifter 2.5.0 PC audit
+# Seed Shifter 2.5.0 PC · Audit index
 
-**NOT READY for real funds.** Use disposable public examples only. This branch belongs to the auditor. Keep application changes on a separate development branch.
+**NOT READY for real funds.** Public examples only. The [PC import](https://github.com/0xalbo/bip39-seed-shifterbyCod/commit/9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd) matches all 82 uploaded entries. Publisher authentication, the original source build and real-device validation remain outstanding. Only audit material belongs on this branch.
 
-The reviewed release is [9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd](https://github.com/0xalbo/bip39-seed-shifterbyCod/commit/9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd). The audit compared each of the 82 original archive entries to its Git blob and the working file. All matched. See [release evidence](evidence/release.json). This establishes byte identity with the supplied ZIP. Publisher authentication remains unresolved.
+| Read | Purpose |
+|---|---|
+| [Final report](FINAL_REPORT.md) | Decision, three rounds, follow-up, threat model, mathematics and results |
+| [Findings](FINDINGS.md) | 11 historical IDs plus one follow-up. Ten concern the original and two concern the excluded UI experiment. |
+| [Remediation plan](REMEDIATION_PLAN.md) | Proposed priorities and acceptance criteria for the developer |
+| [Coverage](COVERAGE.md) | What was checked, what is still untested and assumptions behind each result |
+| [Decisions](DECISIONS.md) | Alternatives, disagreements and criteria for reassessment |
+| [Developer handoff](HANDOFF.md) · [Status](STATUS.md) | Baseline, exact next actions, ownership and verification workflow |
+| [Test guide](tests/README.md) · [Evidence](evidence/) | Safe repeatable checks and sanitized observations |
+| [Evidence manifest](evidence/SHA256SUMS) | From the repository root run `sha256sum -c audit/evidence/SHA256SUMS` to check the recorded evidence. |
 
-## Checkpoint
+The reviewed commit is `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd`. Nine suites reproduced the documented observations, including known issues. The 77 public comparisons, 16 descriptor imports, eight QR imports and 16 share-pair imports agreed with expected results. This cannot certify unpredictability, signing or compatibility across devices.
 
-All seven [read-only suites](tests/README.md) reproduced their saved observations on the original PC files. The 77 public comparisons, 16 descriptor imports, 8 QR imports and 16 share-pair imports succeeded. A success includes reproducing known UI issues. Recovery still gives the same trusted-match message for one and two supplied references. An explicit mismatch leaves export and reveal controls available.
-
-**Developer action requested.** Identify the authoritative development source, exact revision, build inputs and supported device matrix. Acknowledge the release baseline in the draft audit PR. Link proposed corrections and sanitized evidence there for independent retest. No developer acknowledgement or correction is assumed.
+**Coordination.** Continue in [draft PR #1](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1). The developer acknowledged the baseline. The source revision, build inputs, platform evidence and any implementation proposed for retest still need precise references. Preserve the original files and keep corrections on a separate branch.

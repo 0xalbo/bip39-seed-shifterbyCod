@@ -24,7 +24,7 @@ When the uploaded ZIP is available, compare all members, CRCs and the pinned dig
 python -B audit/tests/verify_release.py --git --zip "$ZIPFILE" | cmp - audit/evidence/release.json
 ```
 
-The runner compares the seven standard outputs below with the checked-in records. Omit `--compare-evidence` to run assertions without requiring identical browser versions and output bytes. Omit `--git` to check only working files against the pinned manifest if the original Git objects are unavailable. Run an individual test using `python -B audit/tests/interface.py` or the corresponding script. The wrapper suppresses raw browser errors. Keep individual diagnostics local.
+The runner compares the nine standard outputs below with the checked-in records. Omit `--compare-evidence` to run assertions without requiring identical browser versions and output bytes. Omit `--git` to check only working files against the pinned manifest if the original Git objects are unavailable. Run an individual test using `python -B audit/tests/interface.py` or the corresponding script. The wrapper suppresses raw browser errors. Keep individual diagnostics local.
 
 | Script | What it checks | Evidence |
 |---|---|---|
@@ -34,6 +34,8 @@ The runner compares the seven standard outputs below with the checked-in records
 | public_vectors.py | Public zero-input Bitcoin and EVM examples against bip-utils, plus Watch only | [Comparisons](../evidence/public_vectors.json) |
 | reopen.py | Both legacy demos and fresh-context descriptor import checked with embit | [Descriptors](../evidence/reopen.json) |
 | qr_public.py | Segno numeric and binary examples using local image input | [QR](../evidence/qr_public.json) |
+| comparison_states.py | Wrong first and wrong second reference, control visibility and corrected comparison on the original | [Transitions](../evidence/comparison_states.json) |
+| navigation.py | Narrow viewports, exposed control names and keyboard focus on the original | [Navigation](../evidence/navigation.json) |
 | shares.py | Fresh disposable reference shares from shamir-mnemonic, all two-member choices | [Pair imports](../evidence/shares.json) |
 
 The vector IDs in the two full editions use the same order. Cases 1–15 cover five lengths in word, hex and binary modes. Cases 16–30 cover the remaining network, branch and Bitcoin script combinations. Cases 31–33 cover three EVM layouts, 34–37 cover manual passphrases and 38 is a custom path. Watch only has its own case 1. All generated examples use fixed public inputs. Share randomness changes per run. The report records outcomes without retaining shares or addresses. The browser receives the pinned pages through Playwright request interception at a local in-memory origin with offline mode and service workers blocked. Other intercepted requests are aborted. This differs from direct Windows file use.
@@ -46,4 +48,4 @@ The R2.2 UI experiment is excluded from this branch. If its exact archived extra
 AUDIT_REVIEW_DIR="$REVIEW_DIRECTORY" python -B audit/tests/interface.py | cmp - audit/evidence/historical-controls.json
 ```
 
-The historical comparison and reference fingerprints are outside the seven-output comparison. The former preserves the scope of B01 and B03 even without the experiment. Never substitute the experiment for production evidence.
+The optional historical run omits the two original-only follow-up suites. The historical comparison and reference fingerprints are outside the nine-output comparison. The former preserves the scope of B01 and B03 even without the experiment. Never substitute the experiment for production evidence.
