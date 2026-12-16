@@ -6,7 +6,7 @@
 |---|---|
 | Coordination | [Auditor PR #1](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1) and [developer PR #2](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/2) |
 | Imported PC distribution | `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
-| Audit checkpoint | [Register](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/FINDINGS.md) and [auditor handoff](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/HANDOFF.md) |
+| Audit checkpoint | [Register](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/0437f35fc519bffe43395913a316a9c1c6904423/audit/FINDINGS.md) and [auditor handoff](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/0437f35fc519bffe43395913a316a9c1c6904423/audit/HANDOFF.md) |
 | Developer baseline checks | `ebe5c98ba664de87a656f6db175c41979b2c3c81` |
 | First implementation | `568ae843d998ecb3bd6c5b94ce07029f07929322` |
 | Interoperability tests | `0158b55eff62580ac5e4d0e4974c0110046a2481` |
@@ -16,15 +16,21 @@
 | Original PC ZIP SHA-256 | `3f6f0fc484eaf7feb711f3ad2a4bf098481777aab539a47e2b82ee44b5a8f458` |
 | [First review manifest](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/568ae843d998ecb3bd6c5b94ce07029f07929322/development/REVIEW_SHA256SUMS) SHA-256 | `e85243860ff3e21ad2cc79108ce60083726cc954f88207462d8b336a74aa924e` |
 
+## Experimental Build 2 · C03 and C04
+
+The [auditor’s Build 1 verdict](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7777606140) covers ZIP integrity and sampled recovery behavior at `96ba0e57d13d3869b6ee3e76fa11233689cbba96`. The developer reproduced the conflicting device and signing instructions and duplicate launcher badge. Keep Build 1 and its checksum as historical evidence.
+
+[Build 2](../experimental/) uses the same recovery logic and both printable forms. The launcher, three editions, first-run note and guide now identify the build and direct testers to the Watch only public example. Signing and device controls still exist. The restrictions describe permitted testing. [Entry tests](../tests/test_build_identity.py) compare Build 1 with Build 2 and check the on-screen labels and browser titles at 320 and 1280 pixels. The [Build 2 application manifest](BUILD2_SHA256SUMS) has SHA-256 `2bdb98762f4c5c534ddd039889bd97758128959dc19bf00fd0acc492520e5945`. All 66 developer tests passed, including the packaged application regressions and original baseline checks. Python 3.12 and 3.13 produced identical ZIPs. Independent Build 2 testing is pending.
+
 ## Independent review of the in-memory build
 
-The [auditor’s retest](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/RETEST.md) covers the developer revision above. The auditor replayed 45 tests on the first implementation and 55 on the updated implementation, with no skips. Separate checks on the updated build covered 80 comparison states and 48 share recoveries. The share suites use the same reference libraries. The counts overlap with developer coverage and should not be added together.
+The [auditor’s retest](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/0437f35fc519bffe43395913a316a9c1c6904423/audit/RETEST.md) covers the developer revision above. The auditor replayed 45 tests on the first implementation and 55 on the updated implementation, with no skips. Separate checks on the updated build covered 80 comparison states and 48 share recoveries. The share suites use the same reference libraries. The counts overlap with developer coverage and should not be added together.
 
-The [test follow-up](https://github.com/0xalbo/bip39-seed-shifterbyCod/commit/7463d9af19773ce6ce5f7cf91a321a291a6b7ffc) passed 58 developer tests before packaging. The seven review outputs are identical to those the auditor tested. The original PC findings remain open or blocked as recorded in the [register](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/FINDINGS.md). B01 and B03 concern only the excluded experiment.
+The [test follow-up](https://github.com/0xalbo/bip39-seed-shifterbyCod/commit/7463d9af19773ce6ce5f7cf91a321a291a6b7ffc) passed 58 developer tests before packaging. Build 1 preserved all seven files the auditor tested. The original PC findings remain open or blocked as recorded in the [register](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/0437f35fc519bffe43395913a316a9c1c6904423/audit/FINDINGS.md). B01 and B03 concern only the excluded experiment.
 
 ## Updated recovery checks
 
-The [current review manifest](REVIEW_SHA256SUMS) has SHA-256 `45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9`. Only the in-memory Workbench and Expert pages changed since the first review. Both now explain how to resolve a failed address pair. The guard and all cryptographic operations are unchanged.
+The [Build 1 review manifest](REVIEW_SHA256SUMS) has SHA-256 `45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9`. Between the first review and Build 1, only the Workbench and Expert pages changed. Both explain how to resolve a failed address pair. The guard and all cryptographic operations are unchanged.
 
 ### A03 and B02 · Recovery after a mismatch
 
@@ -58,11 +64,11 @@ Review the code first. In an isolated Linux environment prepare the [test packag
 ```sh
 python3 tests/verify_baseline.py
 python3 -m development.package --check
-sha256sum development/REVIEW_SHA256SUMS
+sha256sum development/BUILD2_SHA256SUMS
 python3 -m unittest discover -s tests -v
 ```
 
-The [packager](package.py) checks all 82 inputs and the [seven reviewed outputs](REVIEW_SHA256SUMS), then reproduces the ZIP and its external checksum. The [browser suite](../tests/offline_browser.py) verifies the actual committed ZIP, extracts it to a temporary directory and reads the packaged pages from disk. A missing or altered ZIP fails the run. Original characterization tests still load the pinned PC import to reproduce prior behavior.
+The [packager](package.py) checks all 82 original inputs and the seven reviewed Build 1 outputs, applies the [Build 2 changes](build2.py), checks the new manifest and reproduces the ZIP and external checksum. The [browser suite](../tests/offline_browser.py) verifies the actual committed ZIP, extracts it to a temporary directory and reads the packaged pages from disk. A missing or altered ZIP fails the run. Original characterization tests still load the pinned PC import to reproduce prior behavior.
 
 Managed Chromium blocks direct local file navigation. The tests intercept document requests at a synthetic origin in an offline context with service workers disabled. [Launcher checks](../tests/test_packaged_launcher.py) follow all five links, open both Restore forms and exercise the built-in Watch only example. Keep inputs, generated shares and browser traces out of logs.
 
@@ -85,7 +91,9 @@ We chose to retain diagnostic addresses and paths after a mismatch. Hiding the w
 
 ## What remains
 
-**Auditor** — independently verify the exact ZIP and compare its seven application files with the [reviewed build](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7774376985). Retest the extracted application, including native Windows startup when available. Record results and outstanding uncertainty on #1.
+**Auditor** — independently verify the Build 2 archive, both text files and all four app entry screens. Preserve the Build 1 reader with its old digest and expectations. Recheck C03 and C04 on Build 2 and record any differences on #1.
+
+**Proposed native test** — start with Windows 11 25H2 x64 (build family 26200) and stable Edge x64. No Windows or browser version is qualified yet. Record exact OS and browser revisions, package digest and independent reference version before testing. Use a clean offline profile, direct local startup and no policy exceptions. Test a published English BIP39 vector with an empty passphrase, Bitcoin mainnet BIP84 account 0, receive paths `m/84'/0'/0'/0/0` and `m/84'/0'/0'/0/1` and change path `m/84'/0'/0'/1/0`. Compare full addresses to an independent offline implementation. Repeat after restart and on a second machine without this app. Include wrong path, wrong test passphrase and damaged input cases. Share only aggregate results. [Auditor’s proposed protocol](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7777668964).
 
 **Developer** — read #1, #2, new issues and the latest audit branch before resuming. Check the commit and compare prior replies to avoid repeating work. Preserve the release and audit history. If the original development revision becomes available, port the changes into that source, review the original lockfile and patches, rebuild independently and compare the actual outputs. Recheck any changed artifacts. Link the commit, SHA-256, results, limits and next action to the original thread.
 

@@ -1,4 +1,4 @@
-"""Distribution checks for experimental PC build 1."""
+"""Distribution checks for experimental PC build 2."""
 
 from hashlib import sha256
 from pathlib import Path

@@ -7,45 +7,23 @@ from pathlib import Path
 from zipfile import ZIP_STORED, ZipFile, ZipInfo
 
 from tests.verify_baseline import ROOT
-from .fixture import fixture, manifest
+from .build2 import FIRST_RUN, application
+from .fixture import manifest
 
 
-ARCHIVE = "Seed-Shifter-2.5.0-PC-experimental.1.zip"
+ARCHIVE = "Seed-Shifter-2.5.0-PC-experimental.2.zip"
 OUTPUT = ROOT / "experimental"
-REVIEW_DIGEST = "45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9"
-
-FIRST_RUN = """Seed Shifter 2.5.0 PC  |  Experimental build 1
-Offline testing with disposable examples only
-
-Never enter real recovery words or private keys. Do not connect a device,
-sign, fund or broadcast anything. This unsigned package is for testing.
-
-1. Extract the entire ZIP to a new local folder outside cloud sync.
-2. Disconnect from the network. Open index.html in a clean browser profile
-   with extensions and sync disabled. Keep the release folder beside it.
-3. Choose Watch only, then Load public BIP84 example. Set Address count
-   to 2 and choose Explore addresses. You should see two receive addresses.
-   Choose Clear session when finished.
-
-No installation, server, Python or account is needed to use the app.
-See START-HERE.txt for the offline editions and printed forms.
-
-This package contains the reviewed recovery and interface changes.
-The pages retain their original 2.5.0 version labels. The launcher
-now warns that the build is unsigned and the hardware tests simulated.
-The included SHA256SUMS checks file integrity only. It cannot establish
-the publisher's identity. Windows and physical devices remain unverified.
-"""
+BUILD_DIGEST = "2bdb98762f4c5c534ddd039889bd97758128959dc19bf00fd0acc492520e5945"
 
 
 def payload() -> dict[str, bytes]:
-    # fixture() first checks the file list against the pinned import
-    # and checks every original digest. Never package a directory recursively.
-    reviewed = fixture()
-    record = (ROOT / "development" / "REVIEW_SHA256SUMS").read_bytes()
-    if sha256(record).hexdigest() != REVIEW_DIGEST or manifest(reviewed) != record:
-        raise ValueError("Review outputs differ from the pinned experimental build")
-    files = dict(reviewed)
+    # application() verifies the pinned import and the Build 1 outputs.
+    # Never package a directory recursively.
+    current = application()
+    record = (ROOT / "development" / "BUILD2_SHA256SUMS").read_bytes()
+    if sha256(record).hexdigest() != BUILD_DIGEST or manifest(current) != record:
+        raise ValueError("Application files differ from the pinned Build 2 manifest")
+    files = dict(current)
     for line in (ROOT / "SHA256SUMS").read_text(encoding="ascii").splitlines():
         digest, name = line.split("  ", 1)
         if name.startswith("Notices/"):

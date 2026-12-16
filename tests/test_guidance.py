@@ -21,8 +21,11 @@ class GuidanceTests(CandidateBrowserCase):
         for edition in FULL:
             with self.subTest(edition=edition):
                 self.open_page(f"release/{edition}.html")
+                expect(page.locator("#walletLab")).to_contain_text("Outside this exercise")
                 page.locator("#walletLab").click()
-                heading = page.get_by_role("heading", name="Sepolia · Use a disposable test wallet")
+                expect(page.locator("main")).to_contain_text("Do not sign or connect devices")
+                expect(page.locator("main")).not_to_contain_text("sign the example")
+                heading = page.get_by_role("heading", name="Sepolia · Outside this exercise")
                 expect(heading).to_contain_text("Hardware tests used simulations only")
                 expect(page.locator("#method-ledger")).to_be_visible()
 
@@ -33,6 +36,7 @@ class GuidanceTests(CandidateBrowserCase):
                 page.locator("#walletLab").click()
                 page.locator(menu).click()
                 text = page.locator("main").inner_text()
+                self.assertIn("Do not sign or connect devices", text)
                 self.assertIn("tests used simulations only", text)
                 self.assertLess(text.index("compatibility is unverified"), text.upper().index("WEBHID"))
 
