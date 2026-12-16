@@ -77,3 +77,16 @@ Target commit `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd`. Each status applies on
 | Historical R2.2 record instructions and sign prompts | Requires correction | B01 and B03 only if the experiment is reused. [Separate comparison](evidence/historical-controls.json). |
 
 No authoritative source correction or release candidate was available for independent retest at baseline. The historical R2.2 experiment is outside this checkout.
+
+## G · Independent review fixture, PR #2
+
+The sections above describe the original release. The following results apply only to [c74bc28707675d72cfd0e614925e7b4af6782c02](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02). [Scope, counts and limitations](RETEST.md).
+
+| Area | Status | Evidence and exclusions |
+|---|---|---|
+| Artifact identity | Verified for the two review manifests | [Replay](evidence/retest/replay.json). No source or publisher assurance. |
+| Recovery and public lookups | Verified for selected paths | [Four flows](evidence/retest/comparison.json), 80 comparisons. Control availability only. No secret disclosure, download, signing or device action. |
+| Share interchange | Verified for the sampled English entropy profile | [48 recoveries](evidence/retest/shares.json) and 68 rejected attempts across selected conditions. The original set size and record source are external information. |
+| Guidance and passphrase examples | Verified for sampled states | [Labels and guidance](evidence/retest/guidance.json). C02 also reproduced against the original. No user study. |
+| Keyboard and session | Partially reviewed | [Six focus checks and three session paths](evidence/retest/focus.json). Real assistive technology, native visibility and active wallet drafts remain untested. |
+| Windows, permissions and physical peripherals | Blocked | Same limitations as A08. No new release archive. |

@@ -4,8 +4,9 @@
 
 | Read | Purpose |
 |---|---|
+| [PR #2 retest](RETEST.md) | Independent comparison, recovery, guidance and keyboard results for the in-memory fixture |
 | [Final report](FINAL_REPORT.md) | Decision, three rounds, follow-up, threat model, mathematics and results |
-| [Findings](FINDINGS.md) | 11 historical IDs plus one follow-up. Ten concern the original and two concern the excluded UI experiment. |
+| [Findings](FINDINGS.md) | Eleven records concern the PC release and two concern the excluded UI experiment. |
 | [Remediation plan](REMEDIATION_PLAN.md) | Proposed priorities and acceptance criteria for the developer |
 | [Coverage](COVERAGE.md) | What was checked, what is still untested and assumptions behind each result |
 | [Decisions](DECISIONS.md) | Alternatives, disagreements and criteria for reassessment |
@@ -15,4 +16,4 @@
 
 The reviewed commit is `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd`. Nine suites reproduced the documented observations, including known issues. The 77 public comparisons, 16 descriptor imports, eight QR imports and 16 share-pair imports agreed with expected results. This cannot certify unpredictability, signing or compatibility across devices.
 
-**Coordination.** Continue in [draft PR #1](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1). The developer acknowledged the baseline. The source revision, build inputs, platform evidence and any implementation proposed for retest still need precise references. Preserve the original files and keep corrections on a separate branch.
+**Coordination.** Continue in [draft PR #1](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1). The developer acknowledged the baseline and supplied the reviewed fixture. Authoritative source, publisher, build and platform evidence remain outstanding. Preserve the original files and keep corrections on a separate branch.

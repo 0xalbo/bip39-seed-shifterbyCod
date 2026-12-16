@@ -1,6 +1,6 @@
 # Findings register · Seed Shifter 2.5.0 PC
 
-**Ten records concern the imported release.** A01–A08 and B02 came from the three rounds. C01 was added during the repository follow-up. **Two historical records.** B01 and B03 apply only to the later local review experiment. All twelve IDs are permanent. Secondary labels in parentheses preserve the original review notes. No remediation was applied to this repository.
+**Eleven records concern the imported release.** A01–A08 and B02 came from the three rounds. C01 and C02 were added during repository follow-up. **Two historical records.** B01 and B03 apply only to the later local review experiment. All thirteen IDs are permanent. Secondary labels in parentheses preserve the original review notes. The original application remains unchanged.
 
 Severity estimates user impact. Confidence describes evidence for the observed condition. INFORMATIONAL identifies an evidence gap. A release decision can be blocked by a gap even without a confirmed high-severity software flaw. No critical or high-severity software defect was confirmed. BLOCKED means a prerequisite for the claim is missing. OPEN requests a product or engineering response. Reproducing a concern does not verify its correction.
 
@@ -14,10 +14,13 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | [A06](#a06) | MEDIUM | OPEN | Expert launcher and hardware guidance | Disclose simulated device testing before selection |
 | [A07](#a07) | LOW | OPEN | All edition headers, mask dialogs and guide | Explain resumable hiding and Wallet Lab exit |
 | [A08](#a08) | INFORMATIONAL | BLOCKED | Windows local files, browser permissions and peripherals | Qualify the documented Windows and device workflow |
-| [B01](#b01) | MEDIUM | OPEN | Historical R2.2 guide and Wallet Lab only | Align the rehearsal policy with the interface |
+| [B01](#b01) | MEDIUM | VERIFIED exclusion | Historical R2.2 guide and Wallet Lab only | Align the rehearsal policy with the interface |
 | [B02](#b02) | MEDIUM | OPEN | Expert and Workbench · Restore results and exports | Limit reuse of results after an identity mismatch |
-| [B03](#b03) | LOW | OPEN | Historical R2.2 creation and record prompts only | Explain the second path and set-label origin |
+| [B03](#b03) | LOW | VERIFIED exclusion | Historical R2.2 creation and record prompts only | Explain the second path and set-label origin |
 | [C01](#c01) | IMPROVEMENT | OPEN | Keyboard navigation | Preserve orientation on browser Back |
+| [C02](#c02) | LOW | OPEN | Restore input labels | Match raw input advice to the selected format |
+
+**Scope of status.** The table describes the original PC release and historical experiment. For the separate in-memory fixture at `c74bc28707675d72cfd0e614925e7b4af6782c02`, each record below distinguishes the developer response from the [independent retest](RETEST.md). A fixture result does not close a release finding. For B01 and B03, VERIFIED means the decision to exclude R2.2 is documented and confirmed. Neither feature is approved for reuse.
 
 ## A01
 
@@ -30,8 +33,9 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Reviewed version and commit | 2.5.0 PC · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
 | Status · next responsible agent | BLOCKED · Developer for evidence or proposed change. Auditor for independent retest. |
 | Requirement or standard | Release integrity and the separately trusted record required by START-HERE. |
-| Developer response | Confirmed the same ZIP and manifest checksums. Publisher authentication remains outstanding. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Added unsigned status before entry and to each edition. Publisher proof is still absent. |
+| Implementation reference | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · in memory only |
+| [Independent retest](RETEST.md) | Entry disclosure verified. Publisher identity remains BLOCKED. |
 
 **Observation.** The PC ZIP and imported files have no independently authenticated signature. The text guide discloses this. The launcher gives a general experimental-use warning but omits the authentication limit.
 
@@ -84,10 +88,11 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Severity · confidence | MEDIUM · High for the stated observation |
 | Affected component | Expert and Workbench · creation, Restore, QR and paper guidance |
 | Reviewed version and commit | 2.5.0 PC · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
-| Status · next responsible agent | OPEN · Developer for evidence or proposed change. Auditor for independent retest. |
+| Status · next responsible agent | OPEN on PC · Developer for source port and platform evidence. Auditor for artifact retest. |
 | Requirement or standard | The recovery card requires two full addresses at known paths. BIP39 checksums cannot establish wallet identity. |
-| Developer response | Baseline acknowledged. Developer plans offline regression checks. A finding-specific disposition is pending. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Defaulted to two rows and distinguished counts, unchecked paths, rehearsal and retry guidance. |
+| Implementation reference | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · in memory only |
+| [Independent retest](RETEST.md) | VERIFIED in the fixture. Four forms, either wrong slot, fresh pair and single-record corrections passed. Five-row behavior passed on replay. |
 
 **Observation.** Restore shows two rows by default. A single matching trusted reference and two matching references produce the same full-match status. Creation defaults to one row. The card calls for two. The second field refers to the next path, which may differ from a separately recorded path.
 
@@ -112,10 +117,11 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Severity · confidence | LOW · High for the stated observation |
 | Affected component | Threshold recovery drill and wallet settings sheet |
 | Reviewed version and commit | 2.5.0 PC · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
-| Status · next responsible agent | OPEN · Developer for evidence or proposed change. Auditor for independent retest. |
+| Status · next responsible agent | OPEN on PC · Developer for source port and platform evidence. Auditor for artifact retest. |
 | Requirement or standard | BIP39 Entropy EN v1 profile and [recorded-set instructions](../release/recovery-card.html#L24-L27). |
-| Developer response | Baseline acknowledged. Developer plans offline regression checks. A finding-specific disposition is pending. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Required the original set size and added seven paper fields and assignment advice. |
+| Implementation reference | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · in memory only |
+| [Independent retest](RETEST.md) | VERIFIED for the sampled profile. All 48 independent pair checks passed. Both mixed-length orders were rejected with valid checksums and matching identifiers. |
 
 **Observation.** The drill leaves the profile blank but preselects set size two. The paper sheet lacks dedicated set and member labels. The product warns that bare shares cannot establish the intended set size.
 
@@ -140,10 +146,11 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Severity · confidence | LOW · High for the stated observation |
 | Affected component | Wallet Lab wording in both full editions |
 | Reviewed version and commit | 2.5.0 PC · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
-| Status · next responsible agent | OPEN · Developer for evidence or proposed change. Auditor for independent retest. |
+| Status · next responsible agent | OPEN on PC · Developer for source port and platform evidence. Auditor for artifact retest. |
 | Requirement or standard | [BIP39](https://bips.dev/39/) UTF-8 NFKD rules. |
-| Developer response | Baseline acknowledged. Developer plans offline regression checks. A finding-specific disposition is pending. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Revised the initial and edited passphrase messages, preserving derivation. |
+| Implementation reference | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · in memory only |
+| [Independent retest](RETEST.md) | VERIFIED in the fixture. Six message routes and five public passphrase cases in each Restore edition passed. |
 
 **Observation.** Wallet Lab says every passphrase selects a different wallet. Distinct Unicode inputs may produce identical bytes after NFKD normalization. Restore already mentions normalization.
 
@@ -168,10 +175,11 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Severity · confidence | MEDIUM · High for the stated observation |
 | Affected component | Expert launcher and hardware guidance |
 | Reviewed version and commit | 2.5.0 PC · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
-| Status · next responsible agent | OPEN · Developer for evidence or proposed change. Auditor for independent retest. |
+| Status · next responsible agent | OPEN on PC · Developer for source port and platform evidence. Auditor for artifact retest. |
 | Requirement or standard | Accurate hardware support claims and the experimental-use restriction. |
-| Developer response | Baseline acknowledged. Developer plans offline regression checks. A finding-specific disposition is pending. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Added simulation disclosures at entry and before device choices. |
+| Implementation reference | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · in memory only |
+| [Independent retest](RETEST.md) | VERIFIED for notice placement in the fixture. A08 remains BLOCKED. |
 
 **Observation.** The prominent Expert tile names Ledger, Trezor and Keystone for mainnet signing. The simulation-only qualification appears in the text guide and later Wallet Lab instructions.
 
@@ -196,10 +204,11 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Severity · confidence | LOW · High for the stated observation |
 | Affected component | All edition headers, mask dialogs and guide |
 | Reviewed version and commit | 2.5.0 PC · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
-| Status · next responsible agent | OPEN · Developer for evidence or proposed change. Auditor for independent retest. |
+| Status · next responsible agent | OPEN on PC · Developer for source port and platform evidence. Auditor for artifact retest. |
 | Requirement or standard | Session privacy, explicit state transitions and accurate clearing claims. |
-| Developer response | Baseline acknowledged. Developer plans offline regression checks. A finding-specific disposition is pending. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Clarified masking, resumption, Wallet Lab exit and expiry. |
+| Implementation reference | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · in memory only |
+| [Independent retest](RETEST.md) | Sampled controls passed. Native platform behavior, live drafts and erasure remain unverified. |
 
 **Observation.** In ordinary views, Hide now followed by Resume restored a harmless marker without authentication. Manual hiding or Escape from the Wallet Lab menu returned to home after Resume. Tab switching has separate behavior.
 
@@ -252,10 +261,10 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Severity · confidence | MEDIUM · High for the stated observation |
 | Affected component | Historical R2.2 guide and Wallet Lab only |
 | Reviewed version and commit | R2.2 ZIP `99e0cddbc32d6702711dffe67830788e0ddf83ad61416fadc22aeca55c7e08ae` · no implementation commit. Compared with 2.5.0 PC `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd`. |
-| Status · next responsible agent | OPEN · Developer for disposition before any reuse. Auditor for independent retest. |
+| Status · next responsible agent | VERIFIED exclusion only · Developer to reopen before any reuse. |
 | Requirement or standard | Consistency between user instructions, authorization boundaries and available actions. |
-| Developer response | Plans to keep the historical experiment outside the release. No reuse proposed. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Rejected R2.2 for product use. [Documented disposition](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/c74bc28707675d72cfd0e614925e7b4af6782c02/development/README.md) |
+| Implementation reference | No product port. PR #2 excludes this experiment. [Decision D06](DECISIONS.md). |
 
 **Observation.** The auditor added a no-sign instruction to the experimental copy. Both original Wallet Lab menus still invited signing the Sepolia example. The original guide did not contain the new prohibition.
 
@@ -280,10 +289,11 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Severity · confidence | MEDIUM · High for the stated observation |
 | Affected component | Expert and Workbench · Restore results and exports |
 | Reviewed version and commit | 2.5.0 PC · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd`. Also present in the R2.2 experiment `99e0cddbc32d6702711dffe67830788e0ddf83ad61416fadc22aeca55c7e08ae`. |
-| Status · next responsible agent | OPEN · Developer for evidence or proposed change. Auditor for independent retest. |
+| Status · next responsible agent | OPEN on PC · Developer for source port and platform evidence. Auditor for artifact retest. |
 | Requirement or standard | [Recovery card stop instruction](../release/recovery-card.html#L29-L31) and intentional disclosure requirements. |
-| Developer response | Baseline acknowledged. Developer plans offline regression checks. A finding-specific disposition is pending. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Omitted result actions after mismatches and retained diagnostic rows. The retry rule applies within one form. |
+| Implementation reference | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · in memory only |
+| [Independent retest](RETEST.md) | VERIFIED for the fixture. Trusted pair failures stayed pending through removal, separate checks and rehearsal. Intentional corrections restored actions. |
 
 **Observation.** A wrong first or second reference correctly produces a mismatch warning. Save public CSV and Reveal words remain visible and enabled. Derived address rows, QR affordances and the exports section remain present.
 
@@ -308,10 +318,10 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Severity · confidence | LOW · High for the stated observation |
 | Affected component | Historical R2.2 creation and record prompts only |
 | Reviewed version and commit | R2.2 ZIP `99e0cddbc32d6702711dffe67830788e0ddf83ad61416fadc22aeca55c7e08ae` · no implementation commit. Compared with 2.5.0 PC `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd`. |
-| Status · next responsible agent | OPEN · Developer for disposition before any reuse. Auditor for independent retest. |
+| Status · next responsible agent | VERIFIED exclusion only · Developer to reopen before any reuse. |
 | Requirement or standard | Consistency between recording and recovery instructions. Related original issues are A03 and A04. |
-| Developer response | Plans to keep the historical experiment outside the release. No reuse proposed. [Developer checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Rejected R2.2 for product use. [Documented disposition](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/c74bc28707675d72cfd0e614925e7b4af6782c02/development/README.md) |
+| Implementation reference | No product port. PR #2 excludes this experiment. [Decision D06](DECISIONS.md). |
 
 **Observation.** The revised screen asks for two recorded paths while allowing the user to select one. The revised settings sheet requests a set label without clearly distinguishing an operator-assigned label from authenticated metadata.
 
@@ -336,10 +346,11 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | Severity · confidence | IMPROVEMENT · High for the tested browser, limited for general usability |
 | Affected component | Workbench and Expert home navigation |
 | Reviewed version and commit | 2.5.0 PC · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
-| Status · next responsible agent | OPEN · Developer to evaluate the intended return focus. Auditor to verify any change. |
+| Status · next responsible agent | OPEN on PC · Developer for source port and platform evidence. Auditor for artifact retest. |
 | Requirement or standard | [WCAG focus order guidance](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html) informs this suggestion. No conformance violation is asserted. |
-| Developer response | No position received on the follow-up at publication. |
-| Implementation reference | None submitted. No correction verified. |
+| Developer response | Returned focus to Restore after the navigation reset. |
+| Implementation reference | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · in memory only |
+| [Independent retest](RETEST.md) | Six keyboard cases passed in Chromium. Assistive technology walkthrough pending. |
 
 **Observation.** At 320 CSS pixels, entering Restore with the keyboard focused the new heading. Browser Back returned to home with focus on the page body. Two Tab presses reached the Restore button again in both editions.
 
@@ -354,3 +365,27 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 **Independent verification.** Repeat Chromium observations agree on both editions. Forward entry and the next Tab to format worked. No keyboard trap was observed.
 
 **Remaining uncertainty.** Only one headless Chromium environment was sampled. A nonempty computed name does not establish a useful accessible name. Screen readers, other browsers and mobile hardware are untested.
+
+## C02
+
+**Match the Restore label to the selected format**
+
+| Field | Record |
+|---|---|
+| Severity · confidence | LOW · High for the reproduced label inconsistency |
+| Affected component | Expert and Workbench · Restore hexadecimal and binary input |
+| Reviewed version and commit | PC 2.5.0 · `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd` |
+| Status · next responsible agent | OPEN on PC · Developer for source port. Auditor for artifact retest. |
+| Requirement | Input instructions and the accessible name should describe the selected format. |
+| Developer response | [Reported the inconsistency](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7773274731) and supplied format-specific text. |
+| Implementation reference | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · in memory only |
+
+**Observation and impact.** Selecting hexadecimal or binary retains “single spaces between words” in the visible and accessible Restore label. Someone following it could add separators and have a valid backup rejected. No incorrect derivation was observed.
+
+**Evidence.** [Original and fixture observations](evidence/retest/guidance.json) and [test](tests/review_guidance.py).
+
+**Recommended remediation and acceptance criteria.** Explain the allowed digits and the no-separator rule in each raw mode. Return to the spacing instruction in word mode. Clear the old input on each switch, offer QR only for words and check that equivalent public inputs yield identical addresses.
+
+**Independent verification.** VERIFIED in the fixture. All six format transitions passed, with both visible labels and accessible names checked. The original showed word spacing advice in all four raw-mode checks.
+
+**Remaining uncertainty.** Native screen-reader announcements and user comprehension have not been tested.

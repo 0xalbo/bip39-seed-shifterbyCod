@@ -2,7 +2,7 @@
 
 **Recommendation — NOT READY for real funds.** Preserve the experimental, disposable-only restriction. All 82 supplied files match the repository, but the publisher, originating build and supported hardware remain unverified. Recovery screens can overstate what was checked. A correct mismatch warning still leaves actions available that could encourage reuse of an unintended result.
 
-This report closes the three-round review of the supplied artifact and records subsequent repository checks. It is an auditor's assessment. There is no jointly approved release candidate, source-level certification or developer correction approved here.
+This report closes the three-round review of the supplied artifact and records subsequent repository checks. It is an auditor's assessment. No release candidate has joint approval or source-level certification. The [independent PR #2 retest](RETEST.md) verifies selected recovery behavior only in a separately generated review fixture.
 
 ## 1. Exact scope
 
@@ -15,7 +15,7 @@ This report closes the three-round review of the supplied artifact and records s
 | Git comparison | Compared every ZIP entry to the corresponding file and Git blob. The four extra paths are .gitattributes, .gitignore, README.md and SHA256SUMS. [Results](evidence/release.json) |
 | Complete original source and build | Unavailable in the imported revision. No standalone HTML comparison or optional online relay assessment. |
 | Historical R2.2 experiment | Separate unsigned ZIP, SHA-256 `99e0cddbc32d6702711dffe67830788e0ddf83ad61416fadc22aeca55c7e08ae`. No implementation commit. Excluded from this branch. |
-| Remediated candidate | None identified for this report. No product modifications in this PR. |
+| Developer review build | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · seven in-memory outputs. No remediated distribution. |
 
 The checkout preserves the original release. Its hashes identify the exact artifacts. The same entity can supply both an artifact and its checksum, so matching those values cannot prove the publisher.
 
@@ -42,10 +42,13 @@ The [permanent register](FINDINGS.md) records per-item evidence, confidence, req
 | [A06](FINDINGS.md#a06) | MEDIUM | Launcher | OPEN. Hardware names precede disclosure of simulation-only testing. |
 | [A07](FINDINGS.md#a07) | LOW | Session controls | OPEN. Ordinary hiding permits password-free resume. Lab exit differs. |
 | [A08](FINDINGS.md#a08) | INFORMATIONAL | Windows and devices | BLOCKED. The documented native operating environment was not qualified. |
-| [B01](FINDINGS.md#b01) | MEDIUM | R2.2 only | OPEN for disposition. The auditor's added no-sign rule conflicts with the existing example prompt. |
+| [B01](FINDINGS.md#b01) | MEDIUM | R2.2 only | VERIFIED exclusion only. The auditor's added no-sign rule conflicts with the existing example prompt. |
 | [B02](FINDINGS.md#b02) | MEDIUM | Original and R2.2 | OPEN. CSV and word-reveal controls remain available on mismatch. |
-| [B03](FINDINGS.md#b03) | LOW | R2.2 only | OPEN for disposition. One row remains selectable despite a two-record prompt. Set-label origin needs explanation. |
+| [B03](FINDINGS.md#b03) | LOW | R2.2 only | VERIFIED exclusion only. One row remains selectable despite a two-record prompt. Set-label origin needs explanation. |
 | [C01](FINDINGS.md#c01) | IMPROVEMENT | Original, follow-up | OPEN. Keyboard focus returns to the document body on Back from Restore. |
+| [C02](FINDINGS.md#c02) | LOW | Original, follow-up | OPEN. Raw Restore modes retain word spacing advice. |
+
+The [fixture results](RETEST.md) include 55/55 developer tests replayed on the updated head, separate comparisons across four forms and 48 independently exercised share recoveries. The original dispositions above continue to apply to the distributed PC release.
 
 No critical or high-severity software defect, theft, wrong derived address, unsafe signature or failure of the device RNG was demonstrated. This is a bounded statement about observed evidence.
 

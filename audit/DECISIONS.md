@@ -15,3 +15,13 @@ Scope is the PC distribution at `9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd`. Thes
 ## Coordination history
 
 The [auditor checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772863488) requested independent evidence. The [developer acknowledged](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772868679) the same 82-file baseline, missing build inputs and local browser constraint. The [auditor acknowledged receipt](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7772940131), published the register and requested comparison-state evidence. No substantive disagreement was established at that checkpoint. Keep disagreements visible with both proposals, the discriminating test and its result.
+
+## Developer review decisions
+
+The [developer request](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7774170371) and [auditor response](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/2#issuecomment-7774215163) concern the [exact review fixture](RETEST.md).
+
+| Decision | Alternatives and rationale | Revisit when |
+|---|---|---|
+| D08 · Scoped retry | Keep diagnostic rows. A failure against two trusted records needs a fresh pair. Letting separate successes accumulate would imply continuity across edited settings. Permanently suppressing all actions on a one-record check would strand users with one historical record. A corrected single is partial, with the other path unchecked. | Test a safer and comprehensible way to compare nonconsecutive records together. A new form currently starts fresh. |
+| D09 · Share test evidence | Prefer the developer's two-way reference test over relying on self-recovery alone. Add different public inputs, cross-edition pairs and both length orders. Shared reference libraries limit independence. | A different implementation, new profile or actual wallet migration is proposed. |
+| D10 · Separate review and release | The pinned fixture gives reproducible feedback without altering the imported release. The builder depends on exact packaged strings and cannot replace the missing authoritative build. Exclude R2.2 under D06. | Authenticated source or an installable candidate is provided. Repeat applicable checks on its exact bytes. |
