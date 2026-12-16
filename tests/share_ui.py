@@ -1,6 +1,6 @@
 """Disposable share workflows shared by the A04 regression tests."""
 
-from playwright.sync_api import Error
+from playwright.sync_api import Error, expect
 
 from offline_browser import CandidateBrowserCase
 
@@ -33,4 +33,6 @@ class ShareUI(CandidateBrowserCase):
             shares.append(page.inner_text("#shareWords"))
             self.fill_share("#verifyShare", shares[-1])
             page.click("#nextShare")
+        expect(page.get_by_role("heading", name="Transcription complete")).to_be_visible()
+        expect(page.locator("#verifyShare, #shareWords")).to_have_count(0)
         return shares

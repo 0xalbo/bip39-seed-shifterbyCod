@@ -70,7 +70,7 @@ class InteropTests(ShareUI):
             shares = reference_set(entropy, size, extendable=True, iteration_exponent=1)
             for edition in EDITIONS:
                 for a, b in combinations(range(size), 2):
-                    with self.subTest(edition=edition, length=length, size=size, pair=(b+1, a+1)):
+                    with self.subTest(edition=edition, length=length, size=size, pair=(b + 1, a + 1)):
                         page = self.submit_pair(edition, size, shares[b], shares[a])
                         self.assertTrue(page.input_value("#words") == expected,
                                         "Restored backup differs from reference")
@@ -86,7 +86,10 @@ class InteropTests(ShareUI):
             different = replace(parse_share(different), identifier=member.identifier ^ 1).mnemonic()
         damaged = second.split()
         damaged[-1] = WORDLIST[(WORDLIST.index(damaged[-1]) + 1) % len(WORDLIST)]
-        long_member = reference_set(bytes(range(32)), 2)[1]
+        # Match the identifier and recalculate the checksum. A rejection
+        # must exercise the length difference, not an unrelated ID mismatch.
+        longer = parse_share(reference_set(bytes(range(32)), 2)[1])
+        long_member = replace(longer, identifier=member.identifier).mnemonic()
         old_profile = reference_set(bytes(16), 2, extendable=False)
         other_exponent = reference_set(bytes(16), 2, iteration_exponent=0)
         cases = (
