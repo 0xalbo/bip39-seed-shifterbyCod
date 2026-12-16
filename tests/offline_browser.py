@@ -3,6 +3,11 @@
 import os
 import shutil
 import unittest
+from functools import cache
+from io import BytesIO
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile
 
 from playwright.sync_api import sync_playwright
 
@@ -10,6 +15,21 @@ from verify_baseline import ROOT, verify_baseline
 
 
 ORIGIN = "https://seed-shifter.invalid/"
+
+
+@cache
+def packaged_files():
+    """Use only bytes extracted from the verified, checked-in PC ZIP."""
+    from development.package import verify
+
+    # verify() compares the entire ZIP with the pinned build before extraction.
+    # A missing or changed artifact fails the run. There is no fixture fallback.
+    data = verify()
+    with TemporaryDirectory() as folder, ZipFile(BytesIO(data)) as archive:
+        archive.extractall(folder)
+        root = Path(folder)
+        return {p.relative_to(root).as_posix(): p.read_bytes()
+                for p in root.rglob("*") if p.is_file()}
 
 
 class OfflineBrowserCase(unittest.TestCase):
@@ -62,10 +82,8 @@ class OfflineBrowserCase(unittest.TestCase):
 
 
 class CandidateBrowserCase(OfflineBrowserCase):
-    """Explicit selection. Never use this case to characterize the original."""
+    """Run candidate workflows on the extracted application, never the import."""
 
     @classmethod
     def load_pages(cls):
-        from development.fixture import fixture
-
-        return {name: body for name, body in fixture().items() if name.endswith(".html")}
+        return {name: body for name, body in packaged_files().items() if name.endswith(".html")}

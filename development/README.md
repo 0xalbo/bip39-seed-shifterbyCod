@@ -1,6 +1,6 @@
 # Developer checkpoint for Seed Shifter 2.5.0 PC
 
-**Experimental, NOT READY for real funds.** These changes are for independent review with public test data. The developer branch preserves the PC distribution. Opening the root launcher still opens the original build.
+**Experimental, NOT READY for real funds.** Use the [standalone experimental ZIP](../experimental/) for disposable offline tests. The repository root still opens the original build.
 
 | Record | Reference |
 |---|---|
@@ -20,7 +20,7 @@
 
 The [auditor’s retest](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/RETEST.md) covers the developer revision above. The auditor replayed 45 tests on the first implementation and 55 on the updated implementation, with no skips. Separate checks on the updated build covered 80 comparison states and 48 share recoveries. The share suites use the same reference libraries. The counts overlap with developer coverage and should not be added together.
 
-The developer follow-up changes only tests and this document. All 58 developer tests passed without skips in offline Linux Chromium. The seven review outputs are identical to those the auditor tested. The original PC findings remain open or blocked as recorded in the [register](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/FINDINGS.md). B01 and B03 concern only the excluded experiment.
+The [test follow-up](https://github.com/0xalbo/bip39-seed-shifterbyCod/commit/7463d9af19773ce6ce5f7cf91a321a291a6b7ffc) passed 58 developer tests before packaging. The seven review outputs are identical to those the auditor tested. The original PC findings remain open or blocked as recorded in the [register](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/b34a2169a76e8a12a3eefc8c06873f41b968d9d0/audit/FINDINGS.md). B01 and B03 concern only the excluded experiment.
 
 ## Updated recovery checks
 
@@ -57,14 +57,14 @@ Review the code first. In an isolated Linux environment prepare the [test packag
 
 ```sh
 python3 tests/verify_baseline.py
-python3 -m development.fixture | cmp - development/REVIEW_SHA256SUMS
+python3 -m development.package --check
 sha256sum development/REVIEW_SHA256SUMS
 python3 -m unittest discover -s tests -v
 ```
 
-The standard-library [builder](fixture.py) checks the fixed manifest and 82 original inputs first. It applies targeted changes in memory to six HTML pages and the text guide, then recomputes affected inline policy hashes. No server, generated page on disk, distribution archive or signature is produced. The seven paths in the review manifest name in-memory outputs. Compare the builder's stdout to that manifest. The root `SHA256SUMS` covers the unchanged distribution.
+The [packager](package.py) checks all 82 inputs and the [seven reviewed outputs](REVIEW_SHA256SUMS), then reproduces the ZIP and its external checksum. The [browser suite](../tests/offline_browser.py) verifies the actual committed ZIP, extracts it to a temporary directory and reads the packaged pages from disk. A missing or altered ZIP fails the run. Original characterization tests still load the pinned PC import to reproduce prior behavior.
 
-An independent reviewer can inspect `development.fixture.fixture()`, which returns a mapping from relative names to bytes. Review each changed page against the original and the exact digest before loading it. The developer tests use a fresh offline browser context, block service workers and fulfill only known documents at a synthetic origin. A successful characterization test on the original can reproduce a problem. Separate candidate assertions check the proposed behavior. Logs and evidence should contain no input data, generated shares or browser traces.
+Managed Chromium blocks direct local file navigation. The tests intercept document requests at a synthetic origin in an offline context with service workers disabled. [Launcher checks](../tests/test_packaged_launcher.py) follow all five links, open both Restore forms and exercise the built-in Watch only example. Keep inputs, generated shares and browser traces out of logs.
 
 ## Decisions and evidence
 
@@ -85,7 +85,7 @@ We chose to retain diagnostic addresses and paths after a mismatch. Hiding the w
 
 ## What remains
 
-**Auditor** — the [reviewed build](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7774376985) stays pinned. Compare future output digests against that checkpoint and independently retest changed behavior and the exact installable artifact. Record results and outstanding uncertainty on #1.
+**Auditor** — independently verify the exact ZIP and compare its seven application files with the [reviewed build](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7774376985). Retest the extracted application, including native Windows startup when available. Record results and outstanding uncertainty on #1.
 
 **Developer** — read #1, #2, new issues and the latest audit branch before resuming. Check the commit and compare prior replies to avoid repeating work. Preserve the release and audit history. If the original development revision becomes available, port the changes into that source, review the original lockfile and patches, rebuild independently and compare the actual outputs. Recheck any changed artifacts. Link the commit, SHA-256, results, limits and next action to the original thread.
 

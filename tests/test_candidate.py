@@ -1,4 +1,4 @@
-"""Byte boundaries, document policy, and visible guidance on the review fixture."""
+"""Compare the extracted application with the reviewed outputs and original."""
 
 import base64
 import hashlib
@@ -10,7 +10,7 @@ from playwright.sync_api import expect
 
 from development.fixture import fixture, manifest
 from development.patch import replace_once
-from offline_browser import CandidateBrowserCase, OfflineBrowserCase
+from offline_browser import CandidateBrowserCase, OfflineBrowserCase, packaged_files
 from test_wallet_vectors import RECEIVE, WORDS
 from verify_baseline import ROOT
 
@@ -40,7 +40,8 @@ class InlinePolicy(HTMLParser):
 class ReviewFixtureTests(unittest.TestCase):
     def test_reproducible_seven_inputs(self):
         expected = (ROOT / "development" / "REVIEW_SHA256SUMS").read_bytes()
-        files = fixture()
+        files = {name: body for name, body in packaged_files().items()
+                 if name.endswith(".html") or name == "START-HERE.txt"}
         self.assertEqual(len(files), 7)
         self.assertEqual(manifest(files), expected)
         self.assertEqual(fixture(), files)
@@ -48,7 +49,7 @@ class ReviewFixtureTests(unittest.TestCase):
             self.assertNotEqual((ROOT / path).read_bytes(), body)
 
     def test_all_policies_and_relative_links(self):
-        files = fixture()
+        files = packaged_files()
         count = 0
         for path, body in files.items():
             if not path.endswith(".html"):
