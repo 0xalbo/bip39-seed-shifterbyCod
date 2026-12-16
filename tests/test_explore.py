@@ -57,6 +57,7 @@ class ExploreTests(CandidateBrowserCase):
                 expect(summary).to_contain_text("An earlier mismatch is unresolved.")
             if state in ("mismatch", "pending"):
                 expect(actions).to_have_count(0)
+                expect(summary).to_contain_text("Separate checks cannot resolve a failed pair.")
             else:
                 expect(results.get_by_role("button", name="Next page")).to_be_enabled()
 

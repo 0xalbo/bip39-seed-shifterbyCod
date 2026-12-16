@@ -33,9 +33,11 @@ function referenceGuard() {
                     ? "Full address mismatch. Stop and check the backup, passphrase, network and paths."
                     : "An earlier mismatch is unresolved.";
                 const kind = requireTrusted ? "independently trusted " : "";
-                const unit = required === 1 ? "reference" : "references";
-                summary.textContent = reason + " Exports and reveals are unavailable. Compare " +
-                    required + " " + kind + unit + " again in this view.";
+                const retry = required === 1
+                    ? "Compare one " + kind + "address at its recorded path."
+                    : "Compare two " + kind + "addresses at consecutive paths together. " +
+                      "Separate checks cannot resolve a failed pair.";
+                summary.textContent = reason + " Exports and reveals are unavailable. " + retry;
             } else if (!count) {
                 summary.dataset.referenceState = "unverified";
                 summary.textContent = "No references supplied. Valid structure, wallet identity unverified.";
