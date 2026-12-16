@@ -1,0 +1,89 @@
+{
+  "playwright": "1.62.0",
+  "target": "R2.2",
+  "files": {
+    "index.html": {
+      "sha256": "3162fe2ce46f6d676066ad2c04ba68476db04ff148bcf0ba70a376c756edc904",
+      "errors": [],
+      "requests": [],
+      "360_home_overflow_px": 0,
+      "1280_home_overflow_px": 0,
+      "simulation_disclosed_on_tile": true
+    },
+    "release/wallet-record.html": {
+      "sha256": "0ed8106dbccd30cd07f21a77bb0adf10ae25648d9ae425501be8740fe43385c6",
+      "errors": [],
+      "requests": [],
+      "360_home_overflow_px": 0,
+      "1280_home_overflow_px": 0,
+      "dedicated_labels": true,
+      "A4_print_pages": 1,
+      "Letter_print_pages": 1
+    },
+    "release/recovery-card.html": {
+      "sha256": "e811d906a6c1fc3bb5d209103220a8c628ac4d43d4213d5d40b271852a40ec24",
+      "errors": [],
+      "requests": [],
+      "360_home_overflow_px": 0,
+      "1280_home_overflow_px": 0,
+      "A4_print_pages": 1,
+      "Letter_print_pages": 1
+    },
+    "release/workbench.html": {
+      "sha256": "638a4e8a8829c1f2417496d8148c6d18c22a07370590e8840a818eb2bc47fa72",
+      "errors": [],
+      "requests": [],
+      "360_home_overflow_px": 0,
+      "1280_home_overflow_px": 0,
+      "password_free_resume_disclosed": true,
+      "two_address_creation_prompt": true,
+      "no_reference": "identity unverified",
+      "one_reference": "One reference checked and matched",
+      "two_references": "The first two addresses match",
+      "additional_rows_labelled_unchecked": true,
+      "mismatch_shown": true,
+      "Save public CSV": "visible and enabled after mismatch, not activated",
+      "Reveal words": "visible and enabled after mismatch, not activated",
+      "practice": "rehearsal only",
+      "normalization": "NFKD equivalents agree, trailing space changes result, edits clear rows",
+      "default_count": "2",
+      "one_available": true,
+      "original_size_default": "",
+      "sign_invitation": true,
+      "initial_and_reset_guidance": "Equivalent spellings can open the same wallet"
+    },
+    "release/expert.html": {
+      "sha256": "e2f2e66fc9a75e21150cfb626de9f0ffb915f2957d455dd84b2574260ba87eb0",
+      "errors": [],
+      "requests": [],
+      "360_home_overflow_px": 0,
+      "1280_home_overflow_px": 0,
+      "password_free_resume_disclosed": true,
+      "two_address_creation_prompt": true,
+      "no_reference": "identity unverified",
+      "one_reference": "One reference checked and matched",
+      "two_references": "The first two addresses match",
+      "additional_rows_labelled_unchecked": true,
+      "mismatch_shown": true,
+      "Save public CSV": "visible and enabled after mismatch, not activated",
+      "Reveal words": "visible and enabled after mismatch, not activated",
+      "practice": "rehearsal only",
+      "normalization": "NFKD equivalents agree, trailing space changes result, edits clear rows",
+      "default_count": "2",
+      "one_available": true,
+      "original_size_default": "",
+      "sign_invitation": true,
+      "initial_and_reset_guidance": "Equivalent spellings can open the same wallet"
+    },
+    "release/watch-only.html": {
+      "sha256": "8278f973e47069d9d5a6c7697f0a9779d8131480a95f1f19447e5534fb4bcdf6",
+      "errors": [],
+      "requests": [],
+      "360_home_overflow_px": 0,
+      "1280_home_overflow_px": 0,
+      "password_free_resume_disclosed": true
+    }
+  },
+  "explicit_no_sign": true,
+  "chromium": "156.0.8078.79"
+}

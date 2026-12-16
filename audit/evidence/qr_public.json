@@ -1,0 +1,97 @@
+{
+  "playwright": "1.62.0",
+  "segno": "1.6.6",
+  "checks": [
+    {
+      "edition": "workbench",
+      "file_sha256": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+      "bits": 128,
+      "mode": "standard",
+      "word_count": 12,
+      "prompt": "a trusted full address",
+      "prior_input_unchanged_until_confirmation": true,
+      "words_match": true,
+      "identity": "unverified"
+    },
+    {
+      "edition": "workbench",
+      "file_sha256": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+      "bits": 128,
+      "mode": "compact",
+      "word_count": 12,
+      "prompt": "a trusted full address",
+      "prior_input_unchanged_until_confirmation": true,
+      "words_match": true,
+      "identity": "unverified"
+    },
+    {
+      "edition": "workbench",
+      "file_sha256": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+      "bits": 256,
+      "mode": "standard",
+      "word_count": 24,
+      "prompt": "a trusted full address",
+      "prior_input_unchanged_until_confirmation": true,
+      "words_match": true,
+      "identity": "unverified"
+    },
+    {
+      "edition": "workbench",
+      "file_sha256": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+      "bits": 256,
+      "mode": "compact",
+      "word_count": 24,
+      "prompt": "a trusted full address",
+      "prior_input_unchanged_until_confirmation": true,
+      "words_match": true,
+      "identity": "unverified"
+    },
+    {
+      "edition": "expert",
+      "file_sha256": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+      "bits": 128,
+      "mode": "standard",
+      "word_count": 12,
+      "prompt": "a trusted full address",
+      "prior_input_unchanged_until_confirmation": true,
+      "words_match": true,
+      "identity": "unverified"
+    },
+    {
+      "edition": "expert",
+      "file_sha256": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+      "bits": 128,
+      "mode": "compact",
+      "word_count": 12,
+      "prompt": "a trusted full address",
+      "prior_input_unchanged_until_confirmation": true,
+      "words_match": true,
+      "identity": "unverified"
+    },
+    {
+      "edition": "expert",
+      "file_sha256": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+      "bits": 256,
+      "mode": "standard",
+      "word_count": 24,
+      "prompt": "a trusted full address",
+      "prior_input_unchanged_until_confirmation": true,
+      "words_match": true,
+      "identity": "unverified"
+    },
+    {
+      "edition": "expert",
+      "file_sha256": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+      "bits": 256,
+      "mode": "compact",
+      "word_count": 24,
+      "prompt": "a trusted full address",
+      "prior_input_unchanged_until_confirmation": true,
+      "words_match": true,
+      "identity": "unverified"
+    }
+  ],
+  "errors": [],
+  "extra": [],
+  "chromium": "156.0.8078.79"
+}

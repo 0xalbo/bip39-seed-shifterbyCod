@@ -1,0 +1,14 @@
+workbench distribution markers 13 1 0
+device dice token 1 exact powers 1
+expert distribution markers 13 1 0
+device dice token 1 exact powers 1
+bits, min fair rolls, app rolls, accepted counts per output, reject %, pmax=.2 independent raw lower bound 128 50 55 18470 0.00286223 127.706
+bits, min fair rolls, app rolls, accepted counts per output, reject %, pmax=.2 independent raw lower bound 160 62 67 9361 0.00281469 155.5692
+bits, min fair rolls, app rolls, accepted counts per output, reject %, pmax=.2 independent raw lower bound 192 75 80 28466 0.00331986 185.7542
+bits, min fair rolls, app rolls, accepted counts per output, reject %, pmax=.2 independent raw lower bound 224 87 92 14427 0.00459925 213.6174
+bits, min fair rolls, app rolls, accepted counts per output, reject %, pmax=.2 independent raw lower bound 256 100 105 43873 0.00116698 243.8024
+exhaustive ideal byte model 42 preimages per face and 4 rejections
+8-bit model, independent uniform XOR preserves support, equal input XOR has one output
+NFKD equality confirmed
+legacy arithmetic model 4194304 inversions checked
+illustration only, deterministic non-wallet stream counts [(0, 41821), (1, 42047), (2, 42159), (3, 42217), (4, 42037), (5, 41763)] chi2 on 5 df 3.900160289473266

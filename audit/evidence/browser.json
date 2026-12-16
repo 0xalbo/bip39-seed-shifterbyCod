@@ -1,0 +1,180 @@
+{
+  "playwright": "1.62.0",
+  "method": "chromium headless, offline intercepted https://localhost/, virtual timer, input marker only",
+  "html": {
+    "index.html": {
+      "sha256": "96b9edbc04d1cf72a3ffeb5b7e3688ef9f52737b87d06ecdbea31d1b798d0ec2",
+      "verified": [
+        "style digest uFarEr5pOGnvE4SfyrKoIaY8ern9w+VS/nB6d5Uq3aw=",
+        "base-uri, default-src, form-action, connect-src set to none"
+      ],
+      "literal_counts": {
+        "\\bfetch\\s*\\(": 0,
+        "\\bXMLHttpRequest\\b": 0,
+        "\\bWebSocket\\b": 0,
+        "\\bEventSource\\b": 0,
+        "sendBeacon": 0,
+        "localStorage": 0,
+        "sessionStorage": 0,
+        "indexedDB": 0,
+        "document\\.cookie": 0,
+        "serviceWorker": 0,
+        "clipboard\\.write": 0,
+        "getUserMedia\\(": 0,
+        "window\\.print": 0,
+        "\\.download=": 0,
+        "\\.innerHTML": 0
+      }
+    },
+    "expert.html": {
+      "sha256": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+      "verified": [
+        "style digest 9rIY4iHAXV5VD+YB4hx7etLUFOFibkcf22cY3JavukI=",
+        "script digest 1A2SefpOx3Txf8WbiNaxQyhT9KqN2gQ7O/2SFeDNgMk=",
+        "base-uri, default-src, form-action, connect-src set to none",
+        "ordinary Hide now then Resume retains marker",
+        "Clear session removes input marker",
+        "print CSS hides ordinary input",
+        "virtual time visible near 595s, masked near 605s, marker cleared near 905s",
+        "QR scan dialog opens and closes without enabling camera",
+        "Wallet Lab menu exited via Escape and Resume",
+        "Wallet Lab menu exited via Hide now and Resume"
+      ],
+      "literal_counts": {
+        "\\bfetch\\s*\\(": 0,
+        "\\bXMLHttpRequest\\b": 0,
+        "\\bWebSocket\\b": 0,
+        "\\bEventSource\\b": 0,
+        "sendBeacon": 0,
+        "localStorage": 0,
+        "sessionStorage": 0,
+        "indexedDB": 0,
+        "document\\.cookie": 0,
+        "serviceWorker": 0,
+        "clipboard\\.write": 1,
+        "getUserMedia\\(": 2,
+        "window\\.print": 1,
+        "\\.download=": 2,
+        "\\.innerHTML": 0
+      },
+      "fresh_send_offline_heading": "Send Offline",
+      "other_routed_requests": [],
+      "page_errors": []
+    },
+    "recovery-card.html": {
+      "sha256": "e811d906a6c1fc3bb5d209103220a8c628ac4d43d4213d5d40b271852a40ec24",
+      "verified": [
+        "style digest zuiOS4bWMAuSoY9wnpq536Mmt4g53uV7i71WphjqNCE=",
+        "base-uri, default-src, form-action, connect-src set to none"
+      ],
+      "literal_counts": {
+        "\\bfetch\\s*\\(": 0,
+        "\\bXMLHttpRequest\\b": 0,
+        "\\bWebSocket\\b": 0,
+        "\\bEventSource\\b": 0,
+        "sendBeacon": 0,
+        "localStorage": 0,
+        "sessionStorage": 0,
+        "indexedDB": 0,
+        "document\\.cookie": 0,
+        "serviceWorker": 0,
+        "clipboard\\.write": 0,
+        "getUserMedia\\(": 0,
+        "window\\.print": 0,
+        "\\.download=": 0,
+        "\\.innerHTML": 0
+      }
+    },
+    "wallet-record.html": {
+      "sha256": "b29a9e13cce7aa2b9a8e579ec971cd9ce419acae1a3ce2e818b4a6b80f1aa4b8",
+      "verified": [
+        "style digest zuiOS4bWMAuSoY9wnpq536Mmt4g53uV7i71WphjqNCE=",
+        "base-uri, default-src, form-action, connect-src set to none"
+      ],
+      "literal_counts": {
+        "\\bfetch\\s*\\(": 0,
+        "\\bXMLHttpRequest\\b": 0,
+        "\\bWebSocket\\b": 0,
+        "\\bEventSource\\b": 0,
+        "sendBeacon": 0,
+        "localStorage": 0,
+        "sessionStorage": 0,
+        "indexedDB": 0,
+        "document\\.cookie": 0,
+        "serviceWorker": 0,
+        "clipboard\\.write": 0,
+        "getUserMedia\\(": 0,
+        "window\\.print": 0,
+        "\\.download=": 0,
+        "\\.innerHTML": 0
+      }
+    },
+    "watch-only.html": {
+      "sha256": "168b73ff35a88d2a77bfb63bb6630df0bff5239994e5c7e4350eace522f0395f",
+      "verified": [
+        "style digest Gtwfg9eBukYlJyT9UqsDbLAGpw0YSbXQYNFug5BgIgM=",
+        "script digest OgGhS40DBrYN0WlvbHXTgWBFboGlHv+zt29xKOqgThE=",
+        "base-uri, default-src, form-action, connect-src set to none",
+        "ordinary Hide now then Resume retains marker",
+        "Clear session removes input marker",
+        "print CSS hides ordinary input",
+        "virtual time visible near 595s, masked near 605s, marker cleared near 905s"
+      ],
+      "literal_counts": {
+        "\\bfetch\\s*\\(": 0,
+        "\\bXMLHttpRequest\\b": 0,
+        "\\bWebSocket\\b": 0,
+        "\\bEventSource\\b": 0,
+        "sendBeacon": 0,
+        "localStorage": 0,
+        "sessionStorage": 0,
+        "indexedDB": 0,
+        "document\\.cookie": 0,
+        "serviceWorker": 0,
+        "clipboard\\.write": 0,
+        "getUserMedia\\(": 0,
+        "window\\.print": 0,
+        "\\.download=": 1,
+        "\\.innerHTML": 0
+      },
+      "other_routed_requests": [],
+      "page_errors": []
+    },
+    "workbench.html": {
+      "sha256": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+      "verified": [
+        "style digest 9rIY4iHAXV5VD+YB4hx7etLUFOFibkcf22cY3JavukI=",
+        "script digest 4QzbufYjK1ebkePC01yDWtWa69t+kl6yDqnW9v3g0Pk=",
+        "base-uri, default-src, form-action, connect-src set to none",
+        "ordinary Hide now then Resume retains marker",
+        "Clear session removes input marker",
+        "print CSS hides ordinary input",
+        "virtual time visible near 595s, masked near 605s, marker cleared near 905s",
+        "QR scan dialog opens and closes without enabling camera",
+        "Wallet Lab menu exited via Escape and Resume",
+        "Wallet Lab menu exited via Hide now and Resume"
+      ],
+      "literal_counts": {
+        "\\bfetch\\s*\\(": 0,
+        "\\bXMLHttpRequest\\b": 0,
+        "\\bWebSocket\\b": 0,
+        "\\bEventSource\\b": 0,
+        "sendBeacon": 0,
+        "localStorage": 0,
+        "sessionStorage": 0,
+        "indexedDB": 0,
+        "document\\.cookie": 0,
+        "serviceWorker": 0,
+        "clipboard\\.write": 1,
+        "getUserMedia\\(": 2,
+        "window\\.print": 1,
+        "\\.download=": 2,
+        "\\.innerHTML": 0
+      },
+      "fresh_send_offline_heading": "Send Offline",
+      "other_routed_requests": [],
+      "page_errors": []
+    }
+  },
+  "chromium": "156.0.8078.79"
+}

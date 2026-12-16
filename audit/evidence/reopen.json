@@ -1,0 +1,162 @@
+{
+  "playwright": "1.62.0",
+  "embit": "0.8.0",
+  "other_requests": [],
+  "errors": [],
+  "rows": [
+    {
+      "edition": "workbench",
+      "script": "84",
+      "branch": 0,
+      "descriptor_sha256": "7622498994f4d1fc466f018cae9efc70d03c9cd554db3ef5f457d508c93d5158",
+      "checksum": "wc3n3van",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "workbench",
+      "script": "84",
+      "branch": 1,
+      "descriptor_sha256": "863655c5c07437af1493b91bc1d2553c7bf9aed346423573429b021766e1ed5f",
+      "checksum": "lv5jvedt",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "workbench",
+      "script": "44",
+      "branch": 0,
+      "descriptor_sha256": "92da634b11b90a6abc43c63c249f7e31e6fa79ffb63a52c699e6f960c1928a11",
+      "checksum": "8w4z8fed",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "workbench",
+      "script": "44",
+      "branch": 1,
+      "descriptor_sha256": "c30d78384c66bdb3fa29781597a773560a841590228f2c7f771a235643fd1342",
+      "checksum": "k6sr6uf4",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "workbench",
+      "script": "49",
+      "branch": 0,
+      "descriptor_sha256": "57ee15ac41eaa8086198b33065146deef5269656da71286cd752ffc128a094bf",
+      "checksum": "gvfpdstz",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "workbench",
+      "script": "49",
+      "branch": 1,
+      "descriptor_sha256": "1c7350fdd966951988f8348cba51498713ac57abfefcba87d4414198b94ecf07",
+      "checksum": "ad8h407a",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "workbench",
+      "script": "86",
+      "branch": 0,
+      "descriptor_sha256": "f626c2ad3f21fa359609ea9b062d79b7b88506563cf138b78f3e1523dabeb029",
+      "checksum": "rg247h69",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "workbench",
+      "script": "86",
+      "branch": 1,
+      "descriptor_sha256": "32364e8d39ef1ca7c8591367e2585a3cb181a59053c11053ba2ce272e0c2cdc7",
+      "checksum": "ju05rz2a",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "expert",
+      "script": "84",
+      "branch": 0,
+      "descriptor_sha256": "7622498994f4d1fc466f018cae9efc70d03c9cd554db3ef5f457d508c93d5158",
+      "checksum": "wc3n3van",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "expert",
+      "script": "84",
+      "branch": 1,
+      "descriptor_sha256": "863655c5c07437af1493b91bc1d2553c7bf9aed346423573429b021766e1ed5f",
+      "checksum": "lv5jvedt",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "expert",
+      "script": "44",
+      "branch": 0,
+      "descriptor_sha256": "92da634b11b90a6abc43c63c249f7e31e6fa79ffb63a52c699e6f960c1928a11",
+      "checksum": "8w4z8fed",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "expert",
+      "script": "44",
+      "branch": 1,
+      "descriptor_sha256": "c30d78384c66bdb3fa29781597a773560a841590228f2c7f771a235643fd1342",
+      "checksum": "k6sr6uf4",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "expert",
+      "script": "49",
+      "branch": 0,
+      "descriptor_sha256": "57ee15ac41eaa8086198b33065146deef5269656da71286cd752ffc128a094bf",
+      "checksum": "gvfpdstz",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "expert",
+      "script": "49",
+      "branch": 1,
+      "descriptor_sha256": "1c7350fdd966951988f8348cba51498713ac57abfefcba87d4414198b94ecf07",
+      "checksum": "ad8h407a",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "expert",
+      "script": "86",
+      "branch": 0,
+      "descriptor_sha256": "f626c2ad3f21fa359609ea9b062d79b7b88506563cf138b78f3e1523dabeb029",
+      "checksum": "rg247h69",
+      "addresses_compared": 2,
+      "matched": true
+    },
+    {
+      "edition": "expert",
+      "script": "86",
+      "branch": 1,
+      "descriptor_sha256": "32364e8d39ef1ca7c8591367e2585a3cb181a59053c11053ba2ce272e0c2cdc7",
+      "checksum": "ju05rz2a",
+      "addresses_compared": 2,
+      "matched": true
+    }
+  ],
+  "legacy_demo": {
+    "workbench": "public example restores expected BIP84 words, identity unverified",
+    "expert": "public example restores expected BIP84 words, identity unverified"
+  },
+  "files": {
+    "workbench": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+    "watch-only": "168b73ff35a88d2a77bfb63bb6630df0bff5239994e5c7e4350eace522f0395f",
+    "expert": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a"
+  },
+  "chromium": "156.0.8078.79"
+}

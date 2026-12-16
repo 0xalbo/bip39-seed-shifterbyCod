@@ -1,0 +1,26 @@
+{
+  "target": "2.5.0 PC",
+  "verified_files": 82,
+  "manifest_sha256": "fefa6cbd31e3e5505c09e07c3454a0495264e7485acca2e8c421edb182ca184d",
+  "verified_zip": "3f6f0fc484eaf7feb711f3ad2a4bf098481777aab539a47e2b82ee44b5a8f458",
+  "verified_commit": "9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd",
+  "zip_bytes": 1137437,
+  "repository_only": [
+    ".gitattributes",
+    ".gitignore",
+    "README.md",
+    "SHA256SUMS"
+  ],
+  "expanded_bytes": 3481859,
+  "editions": {
+    "index.html": "96b9edbc04d1cf72a3ffeb5b7e3688ef9f52737b87d06ecdbea31d1b798d0ec2",
+    "release/expert.html": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+    "release/recovery-card.html": "e811d906a6c1fc3bb5d209103220a8c628ac4d43d4213d5d40b271852a40ec24",
+    "release/wallet-record.html": "b29a9e13cce7aa2b9a8e579ec971cd9ce419acae1a3ce2e818b4a6b80f1aa4b8",
+    "release/watch-only.html": "168b73ff35a88d2a77bfb63bb6630df0bff5239994e5c7e4350eace522f0395f",
+    "release/workbench.html": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa"
+  },
+  "launcher_links": 5,
+  "verified_slip39_lists": 4,
+  "verified_english_lists": 6
+}
