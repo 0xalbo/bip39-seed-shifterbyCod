@@ -1,0 +1,59 @@
+{
+  "manifest_sha256": "45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9",
+  "playwright": "1.62.0",
+  "pypdf": "6.21.4",
+  "pdf_pages": {
+    "A4": 1,
+    "Letter": 1
+  },
+  "unsigned": [
+    "index",
+    "watch-only",
+    "expert",
+    "workbench"
+  ],
+  "device_disclosures": [
+    "index/Expert",
+    "expert/home",
+    "expert/method",
+    "expert/send",
+    "expert/asset",
+    "workbench/method"
+  ],
+  "lab_forms": [
+    "expert/method-words",
+    "expert/mew-words",
+    "expert/mainnet-words",
+    "expert/asset-words",
+    "workbench/method-words",
+    "workbench/mew-words"
+  ],
+  "restore": {
+    "expert": {
+      "format_changes": 3,
+      "passphrase_cases": 5
+    },
+    "workbench": {
+      "format_changes": 3,
+      "passphrase_cases": 5
+    }
+  },
+  "original_raw_labels": {
+    "original/workbench.html": {
+      "sha256": "eecfd06bd2c70e1b34d22e59706dec8f7ae033ac3a17d496c5aff214420df4fa",
+      "modes_with_word_spacing_advice": [
+        "hex",
+        "binary"
+      ]
+    },
+    "original/expert.html": {
+      "sha256": "9484c8990fa9449252572ef7865e414a3baf53cebf9e0e76bfff5cd80dbe7d0a",
+      "modes_with_word_spacing_advice": [
+        "hex",
+        "binary"
+      ]
+    }
+  },
+  "chromium": "156.0.8078.79",
+  "unexpected_events": 0
+}

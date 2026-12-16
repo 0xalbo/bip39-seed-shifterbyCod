@@ -49,3 +49,54 @@ AUDIT_REVIEW_DIR="$REVIEW_DIRECTORY" python -B audit/tests/interface.py | cmp - 
 ```
 
 The optional historical run omits the two original-only follow-up suites. The historical comparison and reference fingerprints are outside the nine-output comparison. The former preserves the scope of B01 and B03 even without the experiment. Never substitute the experiment for production evidence.
+
+## PR #2 independent retest
+
+These checks are separate from the nine PC characterization suites. Use two clean clones and separate Python environments for auditor and developer packages. The developer package list pins a different charset-normalizer version. Fetch the reviewed history first and inspect the [implementation and tests](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02) before running any code. The builder executes Python. Use a disposable system with no personal data, no network during checks and a trusted local Chromium. Leave Python assertions enabled. Never post raw failures or temporary browser files.
+
+From the audit checkout, set DEV to a full clone of the developer repository. The commands below assume a new destination and two fresh environments.
+
+```bash
+set -euo pipefail
+DEV="$(pwd)/../seed-shifter-dev-replay"
+git clone --branch dev/2.5.0-assurance --no-tags https://github.com/0xalbo/bip39-seed-shifterbyCod.git "$DEV"
+FIRST=568ae843d998ecb3bd6c5b94ce07029f07929322
+UPDATED=c74bc28707675d72cfd0e614925e7b4af6782c02
+git -C "$DEV" switch --detach "$UPDATED"
+python3 -m venv ../review-auditor
+python3 -m venv ../review-developer
+AUD="$(pwd)/../review-auditor/bin/python"
+REPLAY="$(pwd)/../review-developer/bin/python"
+"$AUD" -m pip install -r audit/tests/review-requirements.txt
+"$REPLAY" -m pip install -r "$DEV/tests/requirements.txt"
+"$AUD" -m pip check
+"$REPLAY" -m pip check
+```
+
+Disconnect before running tests. The auditor helper reads the selected Git object without using uncommitted developer files. It checks all 82 inputs, the seven output digests, inline policy hashes and unchanged policy directives. Only the developer builder and its dependencies are imported. The four auditor suites have their own assertions. Repeating the comparison on the first fixture tests the change in guidance. The original PC pages used for comparison must also be intact in the audit checkout.
+
+```bash
+"$AUD" -B audit/tests/verify_release.py --zip audit/original/Seed-Shifter-2.5.0-PC.zip --git | cmp - audit/evidence/release.json
+"$AUD" -B audit/tests/review_comparison.py "$DEV" --first
+for suite in comparison guidance focus shares; do
+    "$AUD" -B "audit/tests/review_$suite.py" "$DEV"
+done
+```
+
+Expect [these aggregate results](../evidence/retest/). Browser geometry and version fields can vary. Share generation uses fresh randomness on fixed public inputs. Only counts are saved. No raw values or screenshots are required. For a separate replay of the developer's own suite, run in the clean disposable clone. The later dependency set covers both revisions.
+
+```bash
+(
+    cd "$DEV"
+    for rev in "$FIRST" "$UPDATED"; do
+        git switch --detach "$rev"
+        test "$(git rev-parse HEAD)" = "$rev"
+        "$REPLAY" -B tests/verify_baseline.py
+        "$REPLAY" -B -m development.fixture | cmp - development/REVIEW_SHA256SUMS
+        sha256sum development/REVIEW_SHA256SUMS
+        "$REPLAY" -B -m unittest discover -s tests
+    done
+)
+```
+
+Passing includes characterization of the original behavior. Follow [the independent verdict](../RETEST.md) for precise boundaries.

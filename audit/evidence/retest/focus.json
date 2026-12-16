@@ -1,0 +1,279 @@
+{
+  "developer_commit": "c74bc28707675d72cfd0e614925e7b4af6782c02",
+  "fixture_manifest_sha256": "45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9",
+  "playwright": "1.62.0",
+  "targets": {
+    "expert": {
+      "sha256": "943309105391391f0bf01edeb2138038e842327b597b0119e9bf669d64f56931",
+      "C01": {
+        "320x800": {
+          "tabs_home_to_restore": 8,
+          "restore_heading_focused": true,
+          "tabs_to_format": 1,
+          "tabs_format_to_first_reference": 13,
+          "back_trigger": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "back_old_reference_detached_empty": true,
+          "back_marker_absent": true,
+          "back_ax_named_restore_button_focused": true,
+          "next_tab_split": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": false,
+            "clipped_below_css_px": 1,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "forward_heading_focused": true,
+          "forward_marker_absent": true
+        },
+        "1280x800": {
+          "tabs_home_to_restore": 8,
+          "restore_heading_focused": true,
+          "tabs_to_format": 1,
+          "tabs_format_to_first_reference": 13,
+          "back_trigger": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "back_old_reference_detached_empty": true,
+          "back_marker_absent": true,
+          "back_ax_named_restore_button_focused": true,
+          "next_tab_split": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "forward_heading_focused": true,
+          "forward_marker_absent": true
+        },
+        "320x568": {
+          "tabs_home_to_restore": 8,
+          "restore_heading_focused": true,
+          "tabs_to_format": 1,
+          "tabs_format_to_first_reference": 13,
+          "back_trigger": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "back_old_reference_detached_empty": true,
+          "back_marker_absent": true,
+          "back_ax_named_restore_button_focused": true,
+          "next_tab_split": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "forward_heading_focused": true,
+          "forward_marker_absent": true
+        }
+      },
+      "A07": {
+        "header_resumable": true,
+        "header_lab_exit": true,
+        "hide": {
+          "field_masked": true,
+          "password_free_disclosure": true,
+          "clear_advice": true,
+          "marker_resumed": true,
+          "marker_absent_after_clear": true
+        },
+        "escape": {
+          "field_masked": true,
+          "password_free_disclosure": true,
+          "clear_advice": true,
+          "marker_resumed": true,
+          "marker_absent_after_clear": true
+        },
+        "synthetic_background_masked": true,
+        "synthetic_foreground_auto_return": true,
+        "dialog_clear_marker_absent": true,
+        "lab_menu_hide_returns_home": true,
+        "lab_menu_escape_returns_home": true,
+        "virtual_595s_visible": true,
+        "virtual_605s_masked": true,
+        "virtual_905s_expired_marker_absent": true
+      }
+    },
+    "workbench": {
+      "sha256": "065df97e52d39c87a9c566f9883d283bf7adb3c8b3bce4ca5f6d89e62383c9c8",
+      "C01": {
+        "320x800": {
+          "tabs_home_to_restore": 8,
+          "restore_heading_focused": true,
+          "tabs_to_format": 1,
+          "tabs_format_to_first_reference": 13,
+          "back_trigger": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "back_old_reference_detached_empty": true,
+          "back_marker_absent": true,
+          "back_ax_named_restore_button_focused": true,
+          "next_tab_split": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": false,
+            "clipped_below_css_px": 1,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "forward_heading_focused": true,
+          "forward_marker_absent": true
+        },
+        "1280x800": {
+          "tabs_home_to_restore": 8,
+          "restore_heading_focused": true,
+          "tabs_to_format": 1,
+          "tabs_format_to_first_reference": 13,
+          "back_trigger": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "back_old_reference_detached_empty": true,
+          "back_marker_absent": true,
+          "back_ax_named_restore_button_focused": true,
+          "next_tab_split": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "forward_heading_focused": true,
+          "forward_marker_absent": true
+        },
+        "320x568": {
+          "tabs_home_to_restore": 8,
+          "restore_heading_focused": true,
+          "tabs_to_format": 1,
+          "tabs_format_to_first_reference": 13,
+          "back_trigger": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "back_old_reference_detached_empty": true,
+          "back_marker_absent": true,
+          "back_ax_named_restore_button_focused": true,
+          "next_tab_split": {
+            "focused": true,
+            "focus_visible": true,
+            "outline_px": 3,
+            "box_in_viewport": true,
+            "clipped_below_css_px": 0,
+            "clipped_above_css_px": 0,
+            "center_hit": true
+          },
+          "forward_heading_focused": true,
+          "forward_marker_absent": true
+        }
+      },
+      "A07": {
+        "header_resumable": true,
+        "header_lab_exit": true,
+        "hide": {
+          "field_masked": true,
+          "password_free_disclosure": true,
+          "clear_advice": true,
+          "marker_resumed": true,
+          "marker_absent_after_clear": true
+        },
+        "escape": {
+          "field_masked": true,
+          "password_free_disclosure": true,
+          "clear_advice": true,
+          "marker_resumed": true,
+          "marker_absent_after_clear": true
+        },
+        "synthetic_background_masked": true,
+        "synthetic_foreground_auto_return": true,
+        "dialog_clear_marker_absent": true,
+        "lab_menu_hide_returns_home": true,
+        "lab_menu_escape_returns_home": true,
+        "virtual_595s_visible": true,
+        "virtual_605s_masked": true,
+        "virtual_905s_expired_marker_absent": true
+      }
+    },
+    "watch-only": {
+      "sha256": "9c287e7afa37bb9f1c70413cfb6bd98a7a48ad54be189c84ca53fb561e4078cf",
+      "A07": {
+        "header_resumable": true,
+        "hide": {
+          "field_masked": true,
+          "password_free_disclosure": true,
+          "clear_advice": true,
+          "marker_resumed": true,
+          "marker_absent_after_clear": true
+        },
+        "escape": {
+          "field_masked": true,
+          "password_free_disclosure": true,
+          "clear_advice": true,
+          "marker_resumed": true,
+          "marker_absent_after_clear": true
+        },
+        "synthetic_background_masked": true,
+        "synthetic_foreground_auto_return": true,
+        "dialog_clear_marker_absent": true,
+        "virtual_595s_visible": true,
+        "virtual_605s_masked": true,
+        "virtual_905s_expired_marker_absent": true
+      }
+    }
+  },
+  "other_requests": [],
+  "page_errors": [],
+  "guide": {
+    "ordinary_resume": true,
+    "lab_exit": true,
+    "tab_switch": true,
+    "idle": true,
+    "clear_limit": true
+  },
+  "chromium": "156.0.8078.79"
+}

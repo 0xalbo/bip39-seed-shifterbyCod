@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "app_to_reference": 16,
+    "blank_drill": 32,
+    "creation_default": 8,
+    "equal_id_checked_lengths": 4,
+    "label_guidance": 20,
+    "manifest": 1,
+    "member_profile": 20,
+    "opposite_edition": 16,
+    "record": 1,
+    "reference_to_app": 16,
+    "reject_long_short": 2,
+    "reject_member_three_in_two": 16,
+    "reject_missing_profile": 16,
+    "reject_missing_size": 32,
+    "reject_short_long": 2,
+    "transcription_end": 8,
+    "unexpected_events_absent": 1
+  },
+  "chromium": "156.0.8078.79",
+  "embit": "0.8.0",
+  "manifest_sha256": "45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9",
+  "playwright": "1.62.0",
+  "python": "3.12.14",
+  "shamir-mnemonic": "0.3.0"
+}

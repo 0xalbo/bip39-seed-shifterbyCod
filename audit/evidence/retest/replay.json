@@ -1,0 +1,44 @@
+{
+  "method": "Auditor replay of developer unittest suites, separate from independent assertions",
+  "command": "python -B -m unittest discover -s tests",
+  "python": "3.12.14",
+  "chromium": "156.0.8078.79",
+  "requirements_source": "c74bc28707675d72cfd0e614925e7b4af6782c02:tests/requirements.txt",
+  "requirements_sha256": "18c512392677f7831ef616b46759922879df7eb4ff4487dc3ddf1f6cbc8b2264",
+  "runs": [
+    {
+      "revision": "568ae843d998ecb3bd6c5b94ce07029f07929322",
+      "tests_run": 45,
+      "passed": 45,
+      "skipped": 0,
+      "release_files_unchanged": 82,
+      "output_manifest_sha256": "e85243860ff3e21ad2cc79108ce60083726cc954f88207462d8b336a74aa924e",
+      "in_memory_sha256": {
+        "START-HERE.txt": "8c657a4fe2f0b8a1fba6ebda0fba8552ab977ba4b52272aa5b8002c3c026c7fc",
+        "index.html": "902f3fac39e8bdc0397b81964f5f3a0eccf0424b906b478ad3840f458c189b6d",
+        "release/expert.html": "703243e35a9902f23ad6a61ed1d62938f5491bd15ae628f5957f1e97f444a181",
+        "release/recovery-card.html": "6039abd3cd943d589f3488d3e0059b0ff35715978bf45992c68bd33953b5072c",
+        "release/wallet-record.html": "905eabc0c434260b3cb6c22cdb407ef9ba890d2a2c20e5a78169735ec6940c45",
+        "release/watch-only.html": "9c287e7afa37bb9f1c70413cfb6bd98a7a48ad54be189c84ca53fb561e4078cf",
+        "release/workbench.html": "132664a5985ab61a100e9b21c2555fe74e7f8332d61c739c1607cc3901db64f0"
+      }
+    },
+    {
+      "revision": "c74bc28707675d72cfd0e614925e7b4af6782c02",
+      "tests_run": 55,
+      "passed": 55,
+      "skipped": 0,
+      "release_files_unchanged": 82,
+      "output_manifest_sha256": "45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9",
+      "in_memory_sha256": {
+        "START-HERE.txt": "8c657a4fe2f0b8a1fba6ebda0fba8552ab977ba4b52272aa5b8002c3c026c7fc",
+        "index.html": "902f3fac39e8bdc0397b81964f5f3a0eccf0424b906b478ad3840f458c189b6d",
+        "release/expert.html": "943309105391391f0bf01edeb2138038e842327b597b0119e9bf669d64f56931",
+        "release/recovery-card.html": "6039abd3cd943d589f3488d3e0059b0ff35715978bf45992c68bd33953b5072c",
+        "release/wallet-record.html": "905eabc0c434260b3cb6c22cdb407ef9ba890d2a2c20e5a78169735ec6940c45",
+        "release/watch-only.html": "9c287e7afa37bb9f1c70413cfb6bd98a7a48ad54be189c84ca53fb561e4078cf",
+        "release/workbench.html": "065df97e52d39c87a9c566f9883d283bf7adb3c8b3bce4ca5f6d89e62383c9c8"
+      }
+    }
+  ]
+}

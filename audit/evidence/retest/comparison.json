@@ -1,0 +1,83 @@
+{
+  "manifest_sha256": "45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9",
+  "playwright": "1.62.0",
+  "bip_utils": "2.12.1",
+  "pages": {
+    "watch-only": "9c287e7afa37bb9f1c70413cfb6bd98a7a48ad54be189c84ca53fb561e4078cf",
+    "expert": "943309105391391f0bf01edeb2138038e842327b597b0119e9bf669d64f56931",
+    "workbench": "065df97e52d39c87a9c566f9883d283bf7adb3c8b3bce4ca5f6d89e62383c9c8"
+  },
+  "flows": [
+    {
+      "edition": "expert",
+      "view": "restore",
+      "states": {
+        "unverified": 1,
+        "partial": 2,
+        "rehearsal": 1,
+        "matched": 3,
+        "mismatch": 3,
+        "pending": 10
+      },
+      "pair_retry_explained": true,
+      "edits_cleared_rows_and_actions": true,
+      "single_retry_partial": true,
+      "both_wrong_slots_blocked": true,
+      "corrected_pair_restored_actions": true
+    },
+    {
+      "edition": "expert",
+      "view": "explore",
+      "states": {
+        "unverified": 1,
+        "partial": 2,
+        "rehearsal": 1,
+        "matched": 3,
+        "mismatch": 3,
+        "pending": 10
+      },
+      "pair_retry_explained": true,
+      "edits_cleared_rows_and_actions": true,
+      "single_retry_partial": true,
+      "both_wrong_slots_blocked": true,
+      "corrected_pair_restored_actions": true
+    },
+    {
+      "edition": "workbench",
+      "view": "restore",
+      "states": {
+        "unverified": 1,
+        "partial": 2,
+        "rehearsal": 1,
+        "matched": 3,
+        "mismatch": 3,
+        "pending": 10
+      },
+      "pair_retry_explained": true,
+      "edits_cleared_rows_and_actions": true,
+      "single_retry_partial": true,
+      "both_wrong_slots_blocked": true,
+      "corrected_pair_restored_actions": true
+    },
+    {
+      "edition": "workbench",
+      "view": "explore",
+      "states": {
+        "unverified": 1,
+        "partial": 2,
+        "rehearsal": 1,
+        "matched": 3,
+        "mismatch": 3,
+        "pending": 10
+      },
+      "pair_retry_explained": true,
+      "edits_cleared_rows_and_actions": true,
+      "single_retry_partial": true,
+      "both_wrong_slots_blocked": true,
+      "corrected_pair_restored_actions": true
+    }
+  ],
+  "unexpected_events": [],
+  "chromium": "156.0.8078.79",
+  "watch_only": "receive and change, four addresses, no comparison state"
+}
