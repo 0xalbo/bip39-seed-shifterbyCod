@@ -4,6 +4,8 @@
 
 This report closes the three-round review of the supplied artifact and records subsequent repository checks. It is an auditor's assessment. No release candidate has joint approval or source-level certification. The [independent PR #2 retest](RETEST.md) verifies selected recovery behavior only in a separately generated review fixture.
 
+**Subsequent package review.** [Experimental PC Build 1](EXPERIMENTAL_1.md) reproduced the seven reviewed outputs and passed the scoped checks. Conflicting first-run guidance and build identification remain open. Direct local startup was blocked by browser policy.
+
 ## 1. Exact scope
 
 | Item | Identity or result |
@@ -15,7 +17,7 @@ This report closes the three-round review of the supplied artifact and records s
 | Git comparison | Compared every ZIP entry to the corresponding file and Git blob. The four extra paths are .gitattributes, .gitignore, README.md and SHA256SUMS. [Results](evidence/release.json) |
 | Complete original source and build | Unavailable in the imported revision. No standalone HTML comparison or optional online relay assessment. |
 | Historical R2.2 experiment | Separate unsigned ZIP, SHA-256 `99e0cddbc32d6702711dffe67830788e0ddf83ad61416fadc22aeca55c7e08ae`. No implementation commit. Excluded from this branch. |
-| Developer review build | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · seven in-memory outputs. No remediated distribution. |
+| Developer review build | [PR #2 at `c74bc287`](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/c74bc28707675d72cfd0e614925e7b4af6782c02/development) · seven in-memory outputs. The later Build 1 ZIP is assessed separately. |
 
 The checkout preserves the original release. Its hashes identify the exact artifacts. The same entity can supply both an artifact and its checksum, so matching those values cannot prove the publisher.
 
@@ -47,6 +49,8 @@ The [permanent register](FINDINGS.md) records per-item evidence, confidence, req
 | [B03](FINDINGS.md#b03) | LOW | R2.2 only | VERIFIED exclusion only. One row remains selectable despite a two-record prompt. Set-label origin needs explanation. |
 | [C01](FINDINGS.md#c01) | IMPROVEMENT | Original, follow-up | OPEN. Keyboard focus returns to the document body on Back from Restore. |
 | [C02](FINDINGS.md#c02) | LOW | Original, follow-up | OPEN. Raw Restore modes retain word spacing advice. |
+| [C03](FINDINGS.md#c03) | MEDIUM | Experimental Build 1 | OPEN. First-run restrictions conflict with the linked guide and launcher. |
+| [C04](FINDINGS.md#c04) | IMPROVEMENT | Experimental Build 1 | OPEN. The visible version and flag match the original. |
 
 The [fixture results](RETEST.md) include 55/55 developer tests replayed on the updated head, separate comparisons across four forms and 48 independently exercised share recoveries. The original dispositions above continue to apply to the distributed PC release.
 

@@ -1,0 +1,66 @@
+{
+  "package_commit": "96ba0e57d13d3869b6ee3e76fa11233689cbba96",
+  "baseline_commit": "9475fb80f2d4eb7c8b03b884b8643d4a6872d4cd",
+  "zip_sha256": "95754053366b030360b87d50d77a088dd8adb9a84f1a9927e4374d18661027fc",
+  "rebuilt_sha256": "95754053366b030360b87d50d77a088dd8adb9a84f1a9927e4374d18661027fc",
+  "rebuild_matches": true,
+  "python": "3.12.14",
+  "original_files_unchanged": 82,
+  "requirements_sha256": "18c512392677f7831ef616b46759922879df7eb4ff4487dc3ddf1f6cbc8b2264",
+  "packager_sha256": "6a51d34ae919ee73a3f3efbd0b64fb1c5615bbe313ead78d65137704729c4804",
+  "developer_replay": {
+    "passed": 63,
+    "skipped": 0,
+    "breakdown": {
+      "extracted_browser_tests": 40,
+      "original": 12,
+      "packaging_and_other_checks": 11
+    },
+    "passing_cases_by_class": {
+      "CandidateGuidance": 2,
+      "OriginalGuidance": 1,
+      "ReviewFixtureTests": 3,
+      "DescriptorInteropTests": 2,
+      "ExploreTests": 2,
+      "CandidateFocus": 2,
+      "OriginalFocus": 1,
+      "GuidanceTests": 6,
+      "PackagedLauncherTests": 3,
+      "PcPackageTests": 2,
+      "BaselineRecoveryTests": 2,
+      "CandidateRecoveryTests": 3,
+      "BaselineReferencePaths": 2,
+      "CandidateReferencePaths": 4,
+      "ReleaseIntegrityTests": 6,
+      "SeedQRTests": 2,
+      "InteropTests": 4,
+      "ShareTests": 4,
+      "CandidateWalletVectors": 4,
+      "WalletVectorTests": 4,
+      "CandidateWatchOnly": 2,
+      "WatchOnlyTests": 2
+    }
+  },
+  "independent_audit_run": {
+    "comparison": {
+      "input": "--package",
+      "sha256": "668f0a4057e955ceffffb19aebf33c658ad098b1e9e6fac86cb41b44b70f01f4",
+      "matched": "audit/evidence/retest/comparison.json"
+    },
+    "shares": {
+      "input": "--package",
+      "sha256": "8ef8b164366986743853dab6597b221e509563ef1db6d1ee814c6b1e782b2b64",
+      "matched": "audit/evidence/retest/shares.json"
+    },
+    "focus": {
+      "input": "--package",
+      "sha256": "82a27c6e83403963c30455f4bd25c97b3b233962adab8d75d81f26aea6da18f0",
+      "matched": "audit/evidence/retest/focus.json"
+    },
+    "guidance": {
+      "input": "--package",
+      "sha256": "4d3b376329a70d541a1131135de8577eaf4ac48ce865c99875f2e51c3b33444a",
+      "matched": "audit/evidence/retest/guidance.json"
+    }
+  }
+}

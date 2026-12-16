@@ -1,6 +1,7 @@
 """Read a pinned developer Git object, verify PC inputs, build reviewed bytes in memory.
 
-Review the exact builder and its imports before execution. Use a clean, disposable
+For --package read the exact Build 1 archive without any developer import.
+For a clone, review the exact builder and its imports before execution. Use a clean, disposable
 Python environment. No worktree files from the developer clone are imported.
 """
 
@@ -44,14 +45,27 @@ def check_policy(original, changed):
 def candidate():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "clone", type=Path, help="developer clone containing the reviewed commit"
+        "target",
+        type=Path,
+        help="developer clone or, with --package, the exact Build 1 ZIP",
     )
-    parser.add_argument("--first", action="store_true", help="use the initial fixture")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--package", action="store_true", help="test extracted Build 1 bytes only"
+    )
+    mode.add_argument("--first", action="store_true", help="use the initial fixture")
     options = parser.parse_args()
     revision = FIRST if options.first else UPDATED
     if "tests" in sys.modules or "development" in sys.modules:
         raise RuntimeError("Use a fresh process for each independent check")
-    git = ["git", "--no-replace-objects", "-C", str(options.clone)]
+    if options.package:
+        from experimental_1 import extracted
+
+        pages, info = extracted(options.target)
+        assert info["compared_with"] == UPDATED
+        assert info["review_manifest_sha256"] == EXPECTED[UPDATED]
+        return pages
+    git = ["git", "--no-replace-objects", "-C", str(options.target)]
     data = subprocess.check_output(
         git
         + [

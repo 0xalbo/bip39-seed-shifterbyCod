@@ -55,3 +55,9 @@ Repeat all relevant checks on the final artifact, record its digest and obtain i
 [Independent results](RETEST.md) support the tested recovery changes in the developer fixture. Preserve the regression cases on a source port. The signed distribution, clean builds, native platform evidence and final artifact retest remain outstanding. The developer has excluded the earlier R2.2 experiment.
 
 **C02 · Priority 2.** Restore must show matching visible and accessible labels for words, hex and binary in both full editions. Clear old values on switching and keep QR in word mode. Check that equivalent inputs still give the same two public addresses. The review fixture passed this test. The original PC release retains the incorrect labels.
+
+## Experimental PC Build 1
+
+**C03 · Priority 1.** Align first-run restrictions, guide and launcher. A tester following every linked step should encounter no instruction to sign or connect a device. Verify the intended scope in both full editions.
+
+**C04 · Priority 3.** Distinguish the next experimental build from the original on every entry screen and in the package name. Preserve the previous digest and document the new one. See [the package decision](EXPERIMENTAL_1.md).

@@ -100,3 +100,38 @@ Expect [these aggregate results](../evidence/retest/). Browser geometry and vers
 ```
 
 Passing includes characterization of the original behavior. Follow [the independent verdict](../RETEST.md) for precise boundaries.
+
+## Experimental PC Build 1
+
+Use the [exact ZIP](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/96ba0e57d13d3869b6ee3e76fa11233689cbba96/experimental/Seed-Shifter-2.5.0-PC-experimental.1.zip) and the two environments described above. In a clean developer clone fetch the pinned commit before disconnecting. Review the developer packager and tests before executing them. Use an empty disposable environment with no devices, no private data and no network. For the auditor checks only, the ZIP and audit checkout suffice.
+
+From the audit repository root, set ZIP to the downloaded archive or its location in the clean developer clone. The independent package path never imports developer Python. It checks the ZIP against a fixed digest **before** any extraction, verifies all 84 files and supplies the seven reviewed files from a new temporary directory. There is no fallback to a rebuilt page. Older fixture mode remains available without `--package`.
+
+```bash
+set -euo pipefail
+ZIP="$DEV/experimental/Seed-Shifter-2.5.0-PC-experimental.1.zip"
+"$AUD" -B audit/tests/experimental_launcher.py "$ZIP"
+for suite in comparison shares guidance focus; do
+    "$AUD" -B "audit/tests/review_$suite.py" --package "$ZIP" | sha256sum
+done
+```
+
+Check [the launcher outcome](../evidence/experimental-1/launcher.json) and [the run record](../evidence/experimental-1/replay.json). The launcher attempts direct local navigation once, then tests five links in a separate offline context with intercepted documents. A browser policy denial is recorded separately. It does not establish local-file support. No browser policies should be changed. The four output hashes refer to the existing sanitized records under `audit/evidence/retest/`. The focus record identifies the revision of the seven reviewed **inputs**. The new run record identifies the **package** revision. Differences in browser versions and geometry require inspection.
+
+For separate developer suite reproduction, run from a clean disposable clone at the exact package revision. The sibling checksum file, original import and developer build scripts are required for these commands.
+
+```bash
+(
+    cd "$DEV"
+    test "$(git rev-parse HEAD)" = 96ba0e57d13d3869b6ee3e76fa11233689cbba96
+    test -z "$(git status --porcelain)"
+    (cd experimental && sha256sum -c Seed-Shifter-2.5.0-PC-experimental.1.zip.sha256)
+    "$REPLAY" -B -m development.package --check
+    build_dir=$(mktemp -d)
+    "$REPLAY" -B -m development.package --output "$build_dir"
+    cmp "$ZIP" "$build_dir/Seed-Shifter-2.5.0-PC-experimental.1.zip"
+    "$REPLAY" -B -m unittest discover -s tests -v
+)
+```
+
+Keep raw console output local. Never submit credentials, generated shares, actual recovery phrases or browser traces. Use [the package verdict](../EXPERIMENTAL_1.md) to interpret the scope.

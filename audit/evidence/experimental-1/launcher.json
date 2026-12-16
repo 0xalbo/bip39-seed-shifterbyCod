@@ -1,0 +1,40 @@
+{
+  "package_commit": "96ba0e57d13d3869b6ee3e76fa11233689cbba96",
+  "sha256": "95754053366b030360b87d50d77a088dd8adb9a84f1a9927e4374d18661027fc",
+  "bytes": 3516771,
+  "verified_files": 84,
+  "internal_sha256_entries": 83,
+  "crc_errors": 0,
+  "original_notices": 75,
+  "reviewed_inputs": 7,
+  "compared_with": "c74bc28707675d72cfd0e614925e7b4af6782c02",
+  "review_manifest_sha256": "45d4b5ea513a756e01ed649c9ad575afe2f0c6e188342a29f19cc676f2f803a9",
+  "extra_files": [
+    "EXPERIMENTAL.txt",
+    "SHA256SUMS"
+  ],
+  "guidance": {
+    "note_forbids_device_and_signing": true,
+    "note_refers_to_guide": true,
+    "guide_directs_device_use": true,
+    "guide_directs_signature_scan": true,
+    "launcher_suggests_test_signing": true,
+    "launcher_version_and_flag_same_as_original": true
+  },
+  "platform": "Linux",
+  "playwright": "1.62.0",
+  "chromium": "156.0.8078.79",
+  "direct_file_index": "blocked by browser policy before startup (ERR_BLOCKED_BY_ADMINISTRATOR)",
+  "offline_intercepted": {
+    "links_opened_and_returned": [
+      "release/watch-only.html",
+      "release/expert.html",
+      "release/workbench.html",
+      "release/recovery-card.html",
+      "release/wallet-record.html"
+    ],
+    "watch_only_public_rows": 2,
+    "watch_only_clear": true,
+    "unexpected_events": []
+  }
+}

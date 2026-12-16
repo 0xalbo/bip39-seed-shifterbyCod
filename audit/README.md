@@ -4,9 +4,10 @@
 
 | Read | Purpose |
 |---|---|
+| [Experimental PC Build 1](EXPERIMENTAL_1.md) | Independent ZIP verification, tests, open package findings and limitations |
 | [PR #2 retest](RETEST.md) | Independent comparison, recovery, guidance and keyboard results for the in-memory fixture |
 | [Final report](FINAL_REPORT.md) | Decision, three rounds, follow-up, threat model, mathematics and results |
-| [Findings](FINDINGS.md) | Eleven records concern the PC release and two concern the excluded UI experiment. |
+| [Findings](FINDINGS.md) | 15 records. Eleven concern the original PC release, two concern the excluded UI experiment and two concern Experimental Build 1. |
 | [Remediation plan](REMEDIATION_PLAN.md) | Proposed priorities and acceptance criteria for the developer |
 | [Coverage](COVERAGE.md) | What was checked, what is still untested and assumptions behind each result |
 | [Decisions](DECISIONS.md) | Alternatives, disagreements and criteria for reassessment |

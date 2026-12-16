@@ -1,6 +1,6 @@
 # Findings register · Seed Shifter 2.5.0 PC
 
-**Eleven records concern the imported release.** A01–A08 and B02 came from the three rounds. C01 and C02 were added during repository follow-up. **Two historical records.** B01 and B03 apply only to the later local review experiment. All thirteen IDs are permanent. Secondary labels in parentheses preserve the original review notes. The original application remains unchanged.
+**Eleven records concern the imported release.** A01–A08 and B02 came from the three rounds. C01 and C02 were added during repository follow-up. **Two historical records.** B01 and B03 apply only to the later local review experiment. **Two further findings concern Experimental PC Build 1.** [C03 and C04](EXPERIMENTAL_1.md) bring the register to fifteen permanent IDs. Secondary labels in parentheses preserve the original review notes. The original application remains unchanged.
 
 Severity estimates user impact. Confidence describes evidence for the observed condition. INFORMATIONAL identifies an evidence gap. A release decision can be blocked by a gap even without a confirmed high-severity software flaw. No critical or high-severity software defect was confirmed. BLOCKED means a prerequisite for the claim is missing. OPEN requests a product or engineering response. Reproducing a concern does not verify its correction.
 
@@ -19,8 +19,10 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 | [B03](#b03) | LOW | VERIFIED exclusion | Historical R2.2 creation and record prompts only | Explain the second path and set-label origin |
 | [C01](#c01) | IMPROVEMENT | OPEN | Keyboard navigation | Preserve orientation on browser Back |
 | [C02](#c02) | LOW | OPEN | Restore input labels | Match raw input advice to the selected format |
+| [C03](#c03) | MEDIUM | OPEN | Build 1 first-run instructions, guide and launcher | Reconcile advice on device use and signing |
+| [C04](#c04) | IMPROVEMENT | OPEN | Build 1 launcher | Distinguish experimental packages on screen |
 
-**Scope of status.** The table describes the original PC release and historical experiment. For the separate in-memory fixture at `c74bc28707675d72cfd0e614925e7b4af6782c02`, each record below distinguishes the developer response from the [independent retest](RETEST.md). A fixture result does not close a release finding. For B01 and B03, VERIFIED means the decision to exclude R2.2 is documented and confirmed. Neither feature is approved for reuse.
+**Scope of status.** Rows A01 through C02 retain the original PC and historical experiment dispositions. The [package retest](EXPERIMENTAL_1.md) records which behavior was verified in Build 1. C03 and C04 apply to that package. For the separate in-memory fixture at `c74bc28707675d72cfd0e614925e7b4af6782c02`, each record below distinguishes the developer response from the [independent retest](RETEST.md). A fixture result does not close a release finding. For B01 and B03, VERIFIED means the decision to exclude R2.2 is documented and confirmed. Neither feature is approved for reuse.
 
 ## A01
 
@@ -389,3 +391,27 @@ Severity estimates user impact. Confidence describes evidence for the observed c
 **Independent verification.** VERIFIED in the fixture. All six format transitions passed, with both visible labels and accessible names checked. The original showed word spacing advice in all four raw-mode checks.
 
 **Remaining uncertainty.** Native screen-reader announcements and user comprehension have not been tested.
+
+## C03
+
+**Conflicting instructions about signing and device use** · MEDIUM · OPEN · High confidence in the wording conflict
+
+**Scope and evidence.** Experimental PC Build 1 at `96ba0e57d13d3869b6ee3e76fa11233689cbba96`. The [package check](evidence/experimental-1/launcher.json) confirms the first-run note prohibits connecting a device or signing (EXPERIMENTAL.txt lines 4–5). Line 15 refers to START-HERE.txt. That guide directs the reader into device and signature workflows at lines 61–74. The launcher says “Sign on Sepolia only” at index.html line 143. This is a new packaging conflict, separate from B01 on R2.2.
+
+**Requirement and impact.** The experimental testing boundary should be clear at every entry point. A tester following the guide could believe that signing or connecting a test device is permitted. No device interaction or signature was attempted. The observation concerns instructions and does not establish an unintended transaction.
+
+**Remediation and acceptance.** Make the launcher, first-run note, guide and edition entry points consistent. Direct testers to the built-in public example. Separate any capability descriptions from permitted tests. If the package promises technically restricted operation, independently demonstrate those restrictions before making the claim. Recheck all entry paths on the next ZIP.
+
+**Disposition.** Auditor reproduced the conflict and [notified the developer](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1#issuecomment-7777467552). No revised implementation verified. Developer owns clarification and correction. Auditor owns the retest.
+
+## C04
+
+**Build 1 cannot be identified by its visible version badge** · IMPROVEMENT · OPEN · High confidence for the launcher
+
+**Scope and evidence.** Experimental PC Build 1 at `96ba0e57d13d3869b6ee3e76fa11233689cbba96`. The [packaged and original launcher](evidence/experimental-1/launcher.json) both show “v2.5.0” and “Experimental” at index.html lines 108–109. EXPERIMENTAL.txt lines 17–19 and the [developer README](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/96ba0e57d13d3869b6ee3e76fa11233689cbba96/experimental/README.md) explain that retaining these labels preserves the reviewed outputs.
+
+**Requirement and impact.** A tester should be able to identify the reviewed version when reporting a result. The current badge alone can lead to testing the original by mistake. The folder, note, exact digest and warning text still allow identification. No cryptographic assurance is inferred from a label.
+
+**Remediation and acceptance.** Give future builds a visible, unique identifier on the launcher and edition pages. Verify it agrees with the package name and review record in a side-by-side check. Preserve Build 1 and supply new hashes for revised pages.
+
+**Disposition.** Auditor confirmed the duplicate badge. Developer owns the next build identifier. Recheck any change independently. No user study or updated artifact was available at this checkpoint.

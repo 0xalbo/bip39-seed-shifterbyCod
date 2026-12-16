@@ -9,7 +9,11 @@
 - Read [STATUS](STATUS.md), [PR #1](https://github.com/0xalbo/bip39-seed-shifterbyCod/pull/1), [all findings](FINDINGS.md), [coverage](COVERAGE.md) and [decisions](DECISIONS.md). Check the current head and latest developer replies before acting. The first [evidence checkpoint](https://github.com/0xalbo/bip39-seed-shifterbyCod/commit/814f63f30f19a38c7233510a015569cd2d901f02) and [initial register](https://github.com/0xalbo/bip39-seed-shifterbyCod/commit/703b582c0f6ef270d376e3aafad0e0e3e48ce268) preserve earlier observations.
 - The auditor maintains `audit/2.5.0`. The developer reported `dev/2.5.0-assurance` as the working branch. Treat an implementation as reviewable only when its commit and evidence can be fetched. Keep all product changes on separate branches. Preserve both the PC input and the original test expectations.
 
-## Latest independent decision
+## Experimental PC Build 1
+
+Start with the [package verdict](EXPERIMENTAL_1.md). Preserve the exact ZIP on PR #2. C03 and C04 apply to the experimental package. Follow the stricter disposable-only first-run instructions. Direct file startup, Windows and physical devices remain unverified. The next developer action is to reconcile the instructions and distinguish future builds. The auditor will retest the next artifact.
+
+## Earlier independent decision
 
 Read the [PR #2 retest](RETEST.md) before continuing. The in-memory changes at `c74bc28707675d72cfd0e614925e7b4af6782c02` passed the sampled recovery checks. The developer documented the absence of original source and the exclusion of R2.2. The [new reproduction section](tests/README.md#pr-2-independent-retest) separates auditor checks from developer replay. The original PC ZIP remains unchanged and is available [here](original/Seed-Shifter-2.5.0-PC.zip). Link any new artifact to its reviewed parent. Preserve the original observations below for comparison.
 

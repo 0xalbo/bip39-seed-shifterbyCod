@@ -90,3 +90,7 @@ The sections above describe the original release. The following results apply on
 | Guidance and passphrase examples | Verified for sampled states | [Labels and guidance](evidence/retest/guidance.json). C02 also reproduced against the original. No user study. |
 | Keyboard and session | Partially reviewed | [Six focus checks and three session paths](evidence/retest/focus.json). Real assistive technology, native visibility and active wallet drafts remain untested. |
 | Windows, permissions and physical peripherals | Blocked | Same limitations as A08. No new release archive. |
+
+## H · Experimental PC Build 1
+
+[Package evidence and exact revision](EXPERIMENTAL_1.md). Verified the ZIP identity, extraction, internal hashes, byte-identical rebuild and seven previously reviewed outputs. Five launcher links, Watch only, four independent auditor suites and the developer tests passed with offline intercepted documents. C03 requires correction and C04 requests clearer build identification. Direct file navigation was blocked by managed Chromium. Native Windows and physical configurations remain untested.
