@@ -1,0 +1,94 @@
+SEED SHIFTER 2.5.0   |   EXPERIMENTAL   |   DISPOSABLE TESTS ONLY
+
+Never enter a live wallet's recovery words or private keys. Never connect
+a funded device. All examples are public. Never fund or broadcast them.
+
+OPEN THE OFFLINE EDITIONS
+
+1. Check the download against a separately trusted record. This release
+   is unsigned and has no independent security audit. A checksum inside
+   the download cannot authenticate its source.
+
+2. On Windows, right-click the ZIP and choose Extract All. Use a new
+   folder outside OneDrive or other sync services.
+   Keep index.html and the release folder together. Opening the
+   ZIP in a preview or moving index.html alone can break the links.
+
+3. Disconnect from networks. Use a trusted computer and a clean browser
+   profile with sync and extensions disabled. Open the extracted folder
+   and double-click index.html. If Windows hides extensions, look for
+   "index" with a browser icon. You can also press Ctrl+O in the browser
+   and select index.html. No installer, server or account is required.
+
+CHOOSE AN EDITION
+
+  Expert       All Workbench tools plus Ethereum mainnet signing in
+               Wallet Lab. Explore addresses can also display one child
+               private key after a separate confirmation.
+
+  Workbench    Practice creating a BIP39 wallet, checking recovery and
+               splitting a backup. Includes Legacy tools and Wallet Lab
+               for Sepolia signing and unsigned mainnet previews only.
+
+  Watch only   Explore public addresses with an account public key or
+               a Bitcoin descriptor. No seed entry or signing. Start
+               with Load public BIP84 example. Account keys are private
+               financial information.
+
+The edition opens in the same tab. From its home screen, use browser
+Back to return to the launcher. The launcher also links to a printable
+recovery card and a wallet settings record. Keep settings private.
+
+If you downloaded Seed-Shifter-2.5.0.html by itself, open it directly.
+It is the same file as release/expert.html and works on its own. You
+can also open any edition directly from the extracted release folder.
+
+TRY WALLET LAB
+
+  Sepolia      Select Wallet Lab, then Try the example to review a
+               sample test transfer without entering a key.
+
+  Mainnet      In Expert, select Wallet Lab, then ETH & ERC-20 transfers.
+               Choose ETH, USDC, USDT or DAI. Hardware paths for Ledger,
+               Trezor and Keystone QR were simulated only. Never enable
+               blind signing, downgrade firmware or weaken security.
+               For a legacy gas price, choose Open Send Offline instead.
+
+  Review       Check sender, network, asset, contract, decimals, recipient,
+               amount, nonce and maximum gas cost. Anyone who obtains a
+               signed transaction can submit it. A mainnet signature can
+               move real funds. Clearing the app cannot revoke it.
+
+  Signer       In Expert, open Wallet Lab, then Open Send Offline.
+               Choose Ledger, Trezor or Keystone QR for EIP-1559 ETH.
+               Unlock only on the device. Legacy gas prices use software.
+               Unlock keystore file accepts a limited set of Ethereum V3
+               JSON files up to 16 KiB. Use only an unfunded test file.
+               Check the full sender against an independent record.
+
+  Keystone QR  Start with the static Ethereum request or choose Animate QR.
+               Pause and step through frames with Previous and Next.
+               Play resumes the sequence. Static QR shows one code.
+               Choose Scan signature QR for a camera or local images,
+               one at a time. The scanner needs every original frame
+               in a sequence of 2 to 12. Paste only a complete reply.
+               Anyone watching can record the transaction or signature.
+
+  Navigation   Screen names such as #send-offline appear in the address
+               bar. A bookmark opens a fresh menu. Back and Forward erase
+               the current draft and credentials. Never put data in a URL.
+
+  Switch tabs  Drafts reappear automatically. Software accounts can stay
+               unlocked. Approvals reset. USB connections, pending signing,
+               QR requests and unfinished unlocks are interrupted.
+               Reject any outstanding prompt on the device.
+
+  Leave        After 10 idle minutes the offline screen requires Resume.
+               At 15 minutes unsaved work clears. Hide now, Escape outside
+               a dialog or leaving Wallet Lab clears that lab immediately.
+               Choose Clear session before stepping away.
+
+Keep the signer offline. It never submits transactions. The PC archive
+excludes the optional online relay. The full source archive includes
+that separate tool, documentation, tests and the unchanged original.
+Never move keys or recovery words to an online device.

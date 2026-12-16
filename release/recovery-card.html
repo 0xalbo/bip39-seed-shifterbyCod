@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; style-src 'sha256-zuiOS4bWMAuSoY9wnpq536Mmt4g53uV7i71WphjqNCE='"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Recovery card</title><style>
+@page{margin:15mm;size:auto}
+*{box-sizing:border-box}
+body{color:#192b28;background:#f5f4ec;font:16px/1.46 Arial,sans-serif;margin:0 auto;max-width:780px}
+main{padding:5%;background:white}
+header{color:#006358;border-block:2px solid;padding-block:10px;letter-spacing:.1em;font:bold 13px/1.4 monospace;text-transform:uppercase}
+h1{font:normal 2.65em/1.1 Georgia,serif;letter-spacing:-.04em;margin:.55em 0}
+h2{color:#00594f;font-size:1.16em;line-height:1.25;margin:1.25em 0 .3em}
+p{margin:0 0 .65em}
+aside{border:1px solid #b38332;padding:1em;color:#603800}
+dl{margin:1em 0}
+dt{font-size:.88em;color:#314943}
+dd{margin:0 0 .9em;border-bottom:1px solid #62726e;height:1.85em}
+dd.long{height:3.5em}
+@media print{body{font:11pt/1.37 Arial,sans-serif;background:white}main{padding:0}}
+</style></head><body><main>
+ <header>Seed Shifter v2 &nbsp; / &nbsp; Public instructions</header>
+ <h1>Recover the intended wallet</h1>
+ <aside>Keep this card free of secrets. Use a trusted recovery device. Never enter a hardware signer’s live words in a browser. This experimental software is for disposable rehearsals only.</aside>
+ <h2>1 &nbsp; Identify the backup</h2>
+ <p><strong>English BIP39 words</strong> &nbsp; Keep the original order. Verify the checksum. Never substitute words to make an error disappear.</p>
+ <p><strong>Legacy shift</strong> &nbsp; For each word, subtract the recorded signed offset from its zero-based English list index and wrap modulo 2,048. Check the restored words separately. This disguise is easy to reverse.</p>
+ <p><strong>BIP39 Entropy EN v1 shares</strong> &nbsp; Use two different members from one recorded set. For 2 of 2, both are essential. For 2 of 3, any pair works. Share labels and profile must come from the original record.</p>
+ <h2>2 &nbsp; Convert shares only if that exact profile was used</h2>
+ <p>Use a compatible SLIP-0039 library. Check the member checksums, identifier, one group, member threshold two, extendable flag 1 and exponent 1. Combine with the SLIP passphrase empty. Preserve all 16 or 32 recovered bytes, including zeros.</p>
+ <p>Encode those bytes as English BIP39 with the standard checksum. Expect 12 or 24 words. Native SLIP-0039 wallet recovery can select a different wallet.</p>
+ <h2>3 &nbsp; Restore with the exact wallet settings</h2>
+ <p>Use the original BIP39 passphrase if required. Preserve case and spaces. Check the network, script, account, receive or change branch, and complete paths. Confirm scan limits. Missing activity can reflect a gap limit.</p>
+ <h2>4 &nbsp; Confirm identity independently</h2>
+ <p>Compare two full addresses from a trusted record at those exact paths. A checksum, fingerprint or matching rehearsal alone cannot establish identity. On any mismatch, stop and recheck the record. Keep prior backups intact.</p></main></body></html>

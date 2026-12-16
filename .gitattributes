@@ -1,0 +1,6 @@
+# Preserve the release bytes on checkout, including on Windows.
+/index.html -text
+/START-HERE.txt -text
+/release/** -text
+/Notices/** -text
+/SHA256SUMS text eol=lf

@@ -1,0 +1,20 @@
+# Local secrets, wallet exports and private test material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.keystore
+UTC--*
+wallet.dat
+keystore/
+*.private.*
+*.local.*
+
+# Local tools and temporary output
+node_modules/
+.venv/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
