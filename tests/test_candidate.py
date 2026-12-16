@@ -1,0 +1,102 @@
+"""Byte boundaries, document policy, and visible guidance on the review fixture."""
+
+import base64
+import hashlib
+import re
+import unittest
+from html.parser import HTMLParser
+
+from playwright.sync_api import expect
+
+from development.fixture import fixture, manifest
+from development.patch import replace_once
+from offline_browser import CandidateBrowserCase
+from verify_baseline import ROOT
+
+
+class InlinePolicy(HTMLParser):
+    def __init__(self, document):
+        super().__init__()
+        self.policies = []
+        self.digests = []
+        self.links = []
+        self.feed(document.decode("utf-8"))
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        fields = dict(attrs)
+        if tag == "meta" and fields.get("http-equiv") == "Content-Security-Policy":
+            self.policies.append(fields["content"])
+        if tag == "a":
+            self.links.append(fields["href"])
+
+    def handle_data(self, data):
+        if self.cdata_elem in ("script", "style"):
+            digest = base64.b64encode(hashlib.sha256(data.encode()).digest()).decode()
+            self.digests.append(f"{self.cdata_elem}-src 'sha256-{digest}'")
+
+
+class ReviewFixtureTests(unittest.TestCase):
+    def test_reproducible_seven_inputs(self):
+        expected = (ROOT / "development" / "REVIEW_SHA256SUMS").read_bytes()
+        files = fixture()
+        self.assertEqual(len(files), 7)
+        self.assertEqual(manifest(files), expected)
+        self.assertEqual(fixture(), files)
+        for path, body in files.items():
+            self.assertNotEqual((ROOT / path).read_bytes(), body)
+
+    def test_all_policies_and_relative_links(self):
+        files = fixture()
+        count = 0
+        for path, body in files.items():
+            if not path.endswith(".html"):
+                continue
+            with self.subTest(path=path):
+                page = InlinePolicy(body)
+                old = InlinePolicy((ROOT / path).read_bytes())
+                self.assertEqual(len(page.policies), 1)
+                self.assertEqual(len(page.digests), len(old.digests))
+                policy = old.policies[0]
+                for before, after in zip(old.digests, page.digests, strict=True):
+                    policy = policy.replace(before, after)
+                    count += 1
+                self.assertEqual(page.policies[0], policy)
+                self.assertIn("connect-src 'none'", policy)
+                if path == "index.html":
+                    self.assertCountEqual(page.links, [p for p in files if p.startswith("release/")])
+        self.assertEqual(count, 9)
+
+    def test_ambiguous_or_missing_anchor_stops_build(self):
+        for text in ("", "xx"):
+            with self.assertRaises(ValueError):
+                replace_once(text, "x", "y")
+
+
+class CandidateGuidance(CandidateBrowserCase):
+    def test_default_creation_count(self):
+        for edition in ("workbench", "expert"):
+            with self.subTest(edition=edition):
+                page = self.open_page(f"release/{edition}.html")
+                page.locator("#create").click()
+                page.locator("main input[type=checkbox]").check()
+                page.get_by_role("button", name="Start private session").click()
+                expect(page.locator("#count")).to_have_value("2")
+                page.locator("#count").select_option("1")
+                expect(page.locator("#count")).to_have_value("1")
+
+    def test_restore_format_labels_and_separate_path_checks(self):
+        for edition in ("workbench", "expert"):
+            page = self.open_page(f"release/{edition}.html")
+            page.locator("#restore").click()
+            expect(page.locator("main")).to_contain_text("For nonconsecutive paths")
+            words = page.locator("#words")
+            for mode, label in (("hex", "hexadecimal digits without spaces"),
+                                ("binary", "binary digits (0 or 1) without spaces"),
+                                ("words", "single spaces between words")):
+                with self.subTest(edition=edition, mode=mode):
+                    words.fill("disposable marker")
+                    page.locator("#inputMode").select_option(mode)
+                    expect(words).to_have_value("")
+                    expect(words).to_have_accessible_name(re.compile(re.escape(label)))
+                    expect(words.locator("..")).to_contain_text(label)

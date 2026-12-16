@@ -14,12 +14,16 @@ ORIGIN = "https://seed-shifter.invalid/"
 
 class OfflineBrowserCase(unittest.TestCase):
     @classmethod
-    def setUpClass(cls):
+    def load_pages(cls):
         verify_baseline()
-        cls.pages = {
+        return {
             path.relative_to(ROOT).as_posix(): path.read_bytes()
             for path in [ROOT / "index.html", *(ROOT / "release").glob("*.html")]
         }
+
+    @classmethod
+    def setUpClass(cls):
+        cls.pages = cls.load_pages()
         engine = sync_playwright().start()
         cls.addClassCleanup(engine.stop)
         binary = os.environ.get("TEST_CHROMIUM") or shutil.which("chromium")
@@ -55,3 +59,13 @@ class OfflineBrowserCase(unittest.TestCase):
         self.assertIn(path, self.pages)
         self.page.goto(ORIGIN + path)
         return self.page
+
+
+class CandidateBrowserCase(OfflineBrowserCase):
+    """Explicit selection. Never use this case to characterize the original."""
+
+    @classmethod
+    def load_pages(cls):
+        from development.fixture import fixture
+
+        return {name: body for name, body in fixture().items() if name.endswith(".html")}

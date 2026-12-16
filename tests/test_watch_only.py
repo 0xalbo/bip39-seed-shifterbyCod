@@ -2,10 +2,10 @@
 
 from playwright.sync_api import expect
 
-from offline_browser import OfflineBrowserCase
+from offline_browser import CandidateBrowserCase, OfflineBrowserCase
 
 
-class WatchOnlyTests(OfflineBrowserCase):
+class WatchOnlyCases:
     def test_receive_change_and_clear(self):
         page = self.open_page("release/watch-only.html")
         page.get_by_role("button", name="Load public BIP84 example").click()
@@ -46,3 +46,11 @@ class WatchOnlyTests(OfflineBrowserCase):
         page.get_by_role("button", name="Explore addresses").click()
         expect(page.get_by_role("alert")).to_contain_text("different network")
         expect(page.locator(".address")).to_have_count(0)
+
+
+class WatchOnlyTests(WatchOnlyCases, OfflineBrowserCase):
+    pass
+
+
+class CandidateWatchOnly(WatchOnlyCases, CandidateBrowserCase):
+    pass

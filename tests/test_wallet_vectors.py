@@ -2,7 +2,7 @@
 
 from playwright.sync_api import expect
 
-from offline_browser import OfflineBrowserCase
+from offline_browser import CandidateBrowserCase, OfflineBrowserCase
 
 
 # BIP84 test vectors, account 0, English BIP39 zero entropy and no passphrase.
@@ -24,7 +24,7 @@ TREZOR_RECEIVE = "bc1qv5rmq0kt9yz3pm36wvzct7p3x6mtgehjul0feu"
 TREZOR_SPACE_RECEIVE = "bc1q43mky7ahmlr5cuakvauexgmeflu9gmt03yztyu"
 
 
-class WalletVectorTests(OfflineBrowserCase):
+class WalletVectors:
     def restore(self, edition, *, empty_passphrase=True):
         page = self.open_page(f"release/{edition}.html")
         page.get_by_role("button", name="Restore & verify").click()
@@ -87,7 +87,7 @@ class WalletVectorTests(OfflineBrowserCase):
 
         page.get_by_label("Reference source").select_option("trusted")
         self.verify()
-        match = page.get_by_text("Full reference match")
+        match = page.get_by_text(self.trusted_message)
         expect(match).to_be_visible()
         second.fill(CHANGE)
         expect(match).to_have_count(0)
@@ -96,17 +96,26 @@ class WalletVectorTests(OfflineBrowserCase):
         expect(match).to_have_count(0)
 
     def test_bip39_nfkd_preserves_trailing_space(self):
-        page = self.restore("workbench", empty_passphrase=False)
-        page.locator("#words").fill(WORDS)
-        page.get_by_label("Address count").select_option(label="1")
         cases = [
             ("TREZOR", TREZOR_RECEIVE),
             ("ＴＲＥＺＯＲ", TREZOR_RECEIVE),
             ("TREZOR ", TREZOR_SPACE_RECEIVE),
         ]
-        for index, (passphrase, address) in enumerate(cases):
-            with self.subTest(example=index):
-                page.get_by_label("Passphrase", exact=True).fill(passphrase)
-                expect(page.locator(".address")).to_have_count(0)
-                self.verify()
-                self.expect_addresses(0, [address])
+        for edition in ("workbench", "expert"):
+            page = self.restore(edition, empty_passphrase=False)
+            page.locator("#words").fill(WORDS)
+            page.get_by_label("Address count").select_option(label="1")
+            for index, (passphrase, address) in enumerate(cases):
+                with self.subTest(edition=edition, example=index):
+                    page.get_by_label("Passphrase", exact=True).fill(passphrase)
+                    expect(page.locator(".address")).to_have_count(0)
+                    self.verify()
+                    self.expect_addresses(0, [address])
+
+
+class WalletVectorTests(WalletVectors, OfflineBrowserCase):
+    trusted_message = "Full reference match"
+
+
+class CandidateWalletVectors(WalletVectors, CandidateBrowserCase):
+    trusted_message = "Two addresses match."
