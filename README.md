@@ -1,12 +1,14 @@
 # Seed Shifter · PC
 
-Choose an edition to inspect its application files and test results, or download the same files as a standalone ZIP.
+Seed Shifter 2.5.0 is an experimental offline PC tool for practising BIP39 recovery with public examples. You can compare derived addresses, rehearse combining backup shares and check legacy word shifts. Start with **Lite** for recovery practice.
+
+[Who audited what?](#who-audited-what) · [Testing results](#testing-results) · [Verify the files](#verify-the-files)
 
 | Browse files | What’s included | Developer tests | Independent audit | Download |
 | --- | --- | --- | --- | --- |
-| [B2 · Classic](B2/) | Earlier recovery interface and Wallet Lab | 66/66 passed | Pending | [Classic.zip](B2/Classic.zip) · 3.51 MB |
-| [B3 · Lite](B3/) | Updated recovery, address checks and paper guides, without Wallet Lab | 87/87 passed | Pending | [Lite.zip](B3/Lite.zip) · 2.35 MB |
-| [B4 · Pro](B4/) | Lite’s recovery improvements plus Classic’s Wallet Lab, signing and device controls | 92/92 passed | Pending | [Pro.zip](B4/Pro.zip) · 3.53 MB |
+| [B2 · Classic](B2/) | Earlier recovery interface and Wallet Lab | 66/66 passed | Pending | [Classic.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/605d5c622870c9a52132e36ca139182c0b5cd924/B2/Classic.zip) · 3.51 MB |
+| [B3 · Lite](B3/) | Updated recovery, address checks and paper guides, without Wallet Lab | 87/87 passed | Pending | [Lite.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/605d5c622870c9a52132e36ca139182c0b5cd924/B3/Lite.zip) · 2.35 MB |
+| [B4 · Pro](B4/) | Lite’s recovery improvements plus Classic’s Wallet Lab, signing and device controls | 92/92 passed | Pending | [Pro.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/605d5c622870c9a52132e36ca139182c0b5cd924/B4/Pro.zip) · 3.53 MB |
 
 **Offline practice with public examples only.** Keep real recovery words and private keys out of every edition. Leave Wallet Lab closed. Do not sign, connect devices, fund examples or broadcast. Seed shifting is reversible and provides no encryption.
 
@@ -38,12 +40,14 @@ The developer used Linux Chromium and intercepted offline pages. Local-file star
 
 ## Who audited what?
 
+**Independent review is pending for all three downloads.** The earlier reviews informed these builds. The pass counts above come from developer testing.
+
 | Reviewer | Scope and outcome |
 | --- | --- |
-| Separate Codex AI auditor | Reviewed the earlier PC distribution, two development snapshots and the first experimental package. Checked sampled recovery behavior and reported conflicting instructions and indistinct build labels. Classic addressed those issues. |
-| Fable-labeled AI report | Compared the first experimental package with the earlier PC distribution. Its 23 findings informed the recovery changes in Lite and Pro. |
-| Second AI report | Compared the same earlier files and listed 22 findings. It shares earlier analysis with the Fable report. The report does not identify the model, so attribution to Opus remains unconfirmed. |
-| Codex developer | Integrated changes and tested the three editions above. No independent package verdict for Classic, Lite or Pro has been recorded. |
+| Separate Codex AI auditor | Reviewed the original 2.5.0 PC distribution, two development snapshots and the Build 1 ZIP. Checked selected recovery cases and reported conflicting instructions and unclear build labels. The developer revised both in B2 Classic. |
+| Fable-labeled AI report | Compared Build 1 with the original 2.5.0 PC distribution. Its 23 findings informed the recovery changes in Lite and Pro. |
+| Second AI report | Compared Build 1 with the original distribution and listed 22 findings. The two reports share a first-round analysis. This report does not identify its model, so attribution to Opus remains unconfirmed. |
+| Codex developer | Tested B2 Classic, B3 Lite and B4 Pro. See the individual records for [Classic](B2/README.md#test-and-audit-record), [Lite](B3/README.md#test-and-audit-record) and [Pro](B4/README.md#test-and-audit-record). |
 
 The packages are unsigned. Publisher authenticity and independent human security review remain unverified. No edition is certified for real funds.
 

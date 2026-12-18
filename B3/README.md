@@ -24,7 +24,7 @@ Some HTML files are large. Use **Raw** or download the file and open it in a tex
 
 **Codex developer · 87/87 checks passed.** Address formatting, nonconsecutive paths, mismatch restrictions, timed passphrase masking, dice warnings, paper forms and the absence of Wallet Lab. The count includes shared baseline and packaging checks. Lite excludes Wallet Lab, signing and hardware connections. Expert still includes key inspection. Leave it unused. A later 92-test run with Lite selected also included five Pro checks.
 
-**Independent review of B3 · Pending.** The separate Codex AI auditor and the additional AI reports covered earlier builds. See [who reviewed what](../README.md#who-audited-what). No approval for real funds or native Windows qualification is on record.
+**Independent review of B3 · Pending.** The separate Codex AI auditor reviewed the original 2.5.0 PC package, development snapshots and Build 1. The Fable-labeled report and a second AI report compared Build 1 with the original. Attribution of the second report to Opus is unconfirmed. See [who reviewed what](../README.md#who-audited-what). No approval for real funds or native Windows qualification is on record.
 
 ## Verify and download
 
@@ -36,4 +36,4 @@ Compare the ZIP hash with a separately trusted copy. A matching hash alone canno
 
 In Windows PowerShell, run `Get-FileHash .\Lite.zip -Algorithm SHA256` from the download folder. Stop if the hash differs. For a full folder-to-ZIP comparison, see [verify the files](../README.md#verify-the-files).
 
-**[Download Lite.zip · 2.35 MB](Lite.zip?raw=true)** · [Compare all editions](../README.md)
+**[Download Lite.zip · 2.35 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/605d5c622870c9a52132e36ca139182c0b5cd924/B3/Lite.zip)** · [Compare all editions](../README.md)
