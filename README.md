@@ -8,9 +8,9 @@ Seed Shifter 2.5.0 is an experimental offline PC tool for practising BIP39 recov
 
 | Browse files | What’s included | Latest developer tests | Independent audit | Download |
 | --- | --- | --- | --- | --- |
-| **[B3 · Lite](B3/)** | Updated recovery, address checks and paper guides, without Wallet Lab | 19/19 passed | Pending | [Lite.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/main/B3/Lite.zip) · 2.36 MB |
-| [B2 · Classic](B2/) | Earlier recovery interface and Wallet Lab | 15/15 passed | Pending | [Classic.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/main/B2/Classic.zip) · 3.52 MB |
-| [B4 · Pro](B4/) | Lite’s recovery improvements plus Classic’s Wallet Lab, signing and device controls | 19/19 passed | Pending | [Pro.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/main/B4/Pro.zip) · 3.54 MB |
+| **[B3 · Lite](B3/)** | Updated recovery, address checks and paper guides, without Wallet Lab | 19/19 passed | Pending | [Lite.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/008531fbd20e5181ddccdbb9f680693e7464503f/B3/Lite.zip) · 2.36 MB |
+| [B2 · Classic](B2/) | Earlier recovery interface and Wallet Lab | 15/15 passed | Pending | [Classic.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/008531fbd20e5181ddccdbb9f680693e7464503f/B2/Classic.zip) · 3.52 MB |
+| [B4 · Pro](B4/) | Lite’s recovery improvements plus Classic’s Wallet Lab, signing and device controls | 19/19 passed | Pending | [Pro.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/008531fbd20e5181ddccdbb9f680693e7464503f/B4/Pro.zip) · 3.54 MB |
 
 **Offline practice with public examples only.** Keep real recovery words and private keys out of every edition. Leave Wallet Lab closed. Do not sign, connect devices, fund examples or broadcast. Seed shifting is reversible and provides no encryption.
 

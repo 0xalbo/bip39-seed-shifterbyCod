@@ -40,4 +40,4 @@ f5791f0c08c63af5069befc463868427243a18e79dd481743c3338eb984077b8  Pro.zip
 
 In Windows PowerShell, run `Get-FileHash .\Pro.zip -Algorithm SHA256` from the download folder. Stop if the hash differs. For a full folder-to-ZIP comparison, see [verify the files](../README.md#verify-the-files).
 
-**[Download Pro.zip · 3.54 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/main/B4/Pro.zip)** · [Compare all editions](../README.md)
+**[Download Pro.zip · 3.54 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/008531fbd20e5181ddccdbb9f680693e7464503f/B4/Pro.zip)** · [Compare all editions](../README.md)

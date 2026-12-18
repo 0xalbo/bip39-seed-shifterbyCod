@@ -40,4 +40,4 @@ Compare the ZIP hash with a separately trusted copy. A matching hash alone canno
 
 In Windows PowerShell, run `Get-FileHash .\Classic.zip -Algorithm SHA256` from the download folder. Stop if the hash differs. For a full folder-to-ZIP comparison, see [verify the files](../README.md#verify-the-files).
 
-**[Download Classic.zip · 3.52 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/main/B2/Classic.zip)** · [Compare all editions](../README.md)
+**[Download Classic.zip · 3.52 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/008531fbd20e5181ddccdbb9f680693e7464503f/B2/Classic.zip)** · [Compare all editions](../README.md)

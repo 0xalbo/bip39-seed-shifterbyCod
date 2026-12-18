@@ -40,4 +40,4 @@ cb2576bda862c8c59125207660939f42d66401955bbe388da55a3db0fdaafbe8  Lite.zip
 
 In Windows PowerShell, run `Get-FileHash .\Lite.zip -Algorithm SHA256` from the download folder. Stop if the hash differs. For a full folder-to-ZIP comparison, see [verify the files](../README.md#verify-the-files).
 
-**[Download Lite.zip · 2.36 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/main/B3/Lite.zip)** · [Compare all editions](../README.md)
+**[Download Lite.zip · 2.36 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/008531fbd20e5181ddccdbb9f680693e7464503f/B3/Lite.zip)** · [Compare all editions](../README.md)
