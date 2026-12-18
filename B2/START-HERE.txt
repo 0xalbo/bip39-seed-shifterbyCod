@@ -49,3 +49,11 @@ session before stepping away. It cannot guarantee memory erasure.
 Check the ZIP digest against a separately trusted record before use.
 The build label and included checksums cannot identify the publisher.
 Native Windows startup and physical devices remain unverified.
+
+ENGLISH WORD LIST
+
+Choose BIP39 English word list on the launcher. No recovery phrase is
+needed. The list runs from 1 (abandon) to 2048 (zoo). For zero-based
+examples, select 0-2047. Check the numbering before using Legacy tools.
+The same number can refer to different words. SeedQR uses its standard
+encoding regardless of the display setting.

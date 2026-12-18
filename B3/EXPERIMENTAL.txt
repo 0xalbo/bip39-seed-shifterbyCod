@@ -16,3 +16,11 @@ The transaction and hardware wallet workflows have been removed.
 
 Keep index.html beside the release folder. No installation is required.
 See START-HERE.txt for the recovery drill and its limits.
+
+ENGLISH WORD LIST
+
+Choose BIP39 English word list on the launcher. No recovery phrase is
+needed. The list runs from 1 (abandon) to 2048 (zoo). For zero-based
+examples, select 0-2047. Check the numbering before using Legacy tools.
+The same number can refer to different words. SeedQR uses its standard
+encoding regardless of the display setting.

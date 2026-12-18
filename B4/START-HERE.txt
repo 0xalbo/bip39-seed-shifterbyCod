@@ -57,3 +57,11 @@ leaving. Browser memory erasure cannot be guaranteed.
 As in Build 2, leaving Wallet Lab or using Hide now clears its draft.
 The presence of a control does not establish that it is safe to use.
 Native Windows testing and independent review of Pro remain pending.
+
+ENGLISH WORD LIST
+
+Choose BIP39 English word list on the launcher. No recovery phrase is
+needed. The list runs from 1 (abandon) to 2048 (zoo). For zero-based
+examples, select 0-2047. Check the numbering before using Legacy tools.
+The same number can refer to different words. SeedQR uses its standard
+encoding regardless of the display setting.
