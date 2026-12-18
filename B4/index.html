@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-uFarEr5pOGnvE4SfyrKoIaY8ern9w+VS/nB6d5Uq3aw='">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Seed Shifter · Experimental Build 4 Pro · Offline editions</title>
+<style>
+:root {
+  color-scheme:light;
+  --ink:#1b2826; --muted:#505f5a; --paper:#f6f5ef; --surface:#fffefa;
+  --teal:#006d62; --line:#d4d9d2; --risk:#86500c; --gold:#fcf1d9;
+  background:var(--paper); color:var(--ink);
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+@media(prefers-color-scheme:dark) {
+  :root {
+    color-scheme:dark;
+    --ink:#eef5ed; --muted:#b6c4c0; --paper:#111b1b; --surface:#1c2928;
+    --teal:#85e2ca; --line:#425755; --risk:#ffcd88; --gold:#392e1f;
+  }
+}
+* {box-sizing:border-box;min-width:0}
+body,h1,h2,p {margin:0}
+body {overflow-wrap:anywhere}
+header {background:var(--surface);border-bottom:1px solid var(--line)}
+.bar,main {width:min(1060px,92%);margin-inline:auto}
+.bar,.brand,.warning,.open,.guides,.guides a,h2 {display:flex;align-items:center;gap:.6rem}
+.bar {min-height:74px;padding-block:.8rem;flex-wrap:wrap;justify-content:space-between}
+.brand {font-size:1.25rem;font-weight:700;letter-spacing:-.045em;gap:.5rem}
+.icon {width:1.25rem;height:1.25rem;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.brand .icon {width:34px;height:34px;stroke-width:2;color:var(--teal)}
+.version,.flag {font:500 .8rem/1.5 ui-monospace,Consolas,"Liberation Mono",monospace;letter-spacing:0}
+.version {color:var(--muted)}
+.flag {color:var(--risk);background:var(--gold);padding:.25rem .62rem;border-radius:6px}
+main {padding-block:clamp(1.7rem,4vw,3rem) 2rem}
+h1 {font:400 clamp(2.35rem,5.3vw,3.6rem)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.04em;text-wrap:balance}
+.warning {align-items:flex-start;color:var(--risk);margin:.85rem 0 1.7rem;font-size:.96rem}
+.warning .icon {margin-top:.05rem}
+a {text-decoration:none;color:var(--teal)}
+a:focus-visible {outline:3px solid var(--teal);outline-offset:4px}
+nav {display:grid;grid-template-columns:1fr 1fr;gap:1.15rem}
+.edition {
+  display:flex;flex-direction:column;align-items:flex-start;
+  background:var(--surface);border:1px solid var(--line);border-radius:18px;
+  padding:clamp(1.25rem,3vw,2rem);
+}
+h2 {font-size:1.68rem;letter-spacing:-.04em;line-height:1.15;color:var(--ink)}
+h2 .icon {width:1.95rem;height:1.95rem;color:var(--teal);stroke-width:1.5}
+.edition p {margin:.85rem 0 1rem;color:var(--muted);max-width:47ch}
+.open,.guides a {min-height:44px;font-size:.95rem;font-weight:600}
+.open {margin-top:auto}
+.edition:hover {border-color:var(--teal)}
+a:hover .open,.guides a:hover {text-decoration:underline;text-underline-offset:.25em}
+.expert {
+  position:relative;isolation:isolate;overflow:hidden;grid-column:1/-1;
+  background:linear-gradient(110deg,#103e3a 26%,#155a51);
+  color:white;border-color:#326c61;padding:clamp(1.5rem,3.8vw,2.55rem);
+}
+.expert::before {
+  content:"";inset:0;position:absolute;z-index:-2;
+  background-image:linear-gradient(#d4fff115 1px, transparent 1px),linear-gradient(90deg,#d4fff115 1px,transparent 1px);
+  background-size:28px 28px;mask-image:linear-gradient(90deg,transparent 30%,black);
+}
+.dial {width:39%;position:absolute;top:50%;right:3%;transform:translateY(-50%);z-index:-1}
+.expert h2 {font-size:2.2rem;color:white}
+.expert p {max-width:min(54%,46ch);color:#daeee6;margin:.55rem 0 1.4rem}
+.expert strong {display:block;color:#a1ead3;font-size:1.08rem;margin-bottom:.4rem}
+.expert .open {color:#103e3a;background:#d3f6e8;padding:.67rem 1.1rem;border-radius:9px;gap:1rem}
+.expert:hover .open {background:white}
+.guides {margin-top:1.75rem;padding-top:1rem;border-top:1px solid var(--line);flex-wrap:wrap;gap:.4rem 1.8rem}
+.guides h2 {font-size:1rem;letter-spacing:-.02em;margin-right:auto}
+@media(max-width:46rem) {
+  nav {grid-template-columns:1fr;gap:.95rem}
+  .edition {padding:1.35rem}
+  .edition p {max-width:none;margin-bottom:.55rem}
+  .expert {padding:1.55rem 1.35rem}
+  .expert h2 {font-size:2rem;max-width:60%}
+  .expert p {margin:1rem 0}
+  .expert strong {font-size:1rem}
+  .dial {width:7.2rem;right:-1rem;top:1.15rem}
+  .guides {margin-top:1.3rem;gap:.25rem 1.3rem}
+  .guides h2 {width:100%;margin-bottom:.3rem}
+}
+@media(max-width:26rem) {
+  .bar {min-height:64px;gap:.35rem}
+  .brand {font-size:1.08rem;gap:.33rem}
+  .brand .icon {width:29px;height:29px}
+  .flag,.version {font-size:.72rem}
+  .warning {margin:.8rem 0 1.25rem;font-size:.9rem}
+}
+@media(prefers-contrast:more) {
+  :root {--muted:var(--ink);--line:var(--ink);--risk:var(--ink);--gold:var(--surface)}
+  .expert {background:#063530;border-color:currentColor}
+  .expert p,.expert strong {color:white}
+}
+@media(forced-colors:active) {
+  .dial,.expert::before {display:none}
+  .edition,.expert .open {border:2px solid LinkText}
+  a:focus-visible {outline-color:Highlight}
+}</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8l9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>Seed Shifter <span class="version">v2.5.0</span></div>
+    <span class="flag">Experimental Build 4 Pro</span>
+  </div>
+</header>
+<main>
+  <h1>Choose an offline edition</h1>
+  <p class="warning"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 1.8 21h20.4L12 3ZM12 9v5m0 3v.1"/></svg><span><strong>Offline samples only. Do not sign or connect devices.</strong> Start with Watch only and choose Load public BIP84 example. Never enter a live wallet’s recovery words or private keys. This build is unsigned. A bundled checksum cannot identify the publisher. Verify the download against a separately trusted record.</span></p>
+  <nav aria-label="Offline editions">
+    <a class="edition expert" href="release/expert.html" aria-labelledby="expert" aria-describedby="signing">
+      <svg class="dial" viewBox="-200 -200 400 400" aria-hidden="true" fill="none" stroke="#b1f0d6">
+    <g opacity=".44">
+      <circle r="198"/><circle r="192"/><circle r="157"/><circle r="123"/>
+      <circle r="84"/><circle r="64"/><circle r="56"/>
+      <path d="M-198 0H-57M57 0H198M0-198V-57M0 57V198" stroke-dasharray="3 4"/>
+    </g>
+    <circle r="116" fill="#0e403d" stroke="#88c6b4"/>
+    <path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(0)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(2.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(5)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(7.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(10)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(12.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(15)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(17.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(20)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(22.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(25)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(27.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(30)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(32.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(35)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(37.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(40)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(42.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(45)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(47.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(50)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(52.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(55)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(57.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(60)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(62.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(65)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(67.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(70)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(72.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(75)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(77.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(80)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(82.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(85)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(87.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(90)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(92.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(95)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(97.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(100)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(102.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(105)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(107.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(110)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(112.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(115)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(117.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(120)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(122.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(125)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(127.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(130)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(132.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(135)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(137.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(140)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(142.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(145)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(147.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(150)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(152.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(155)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(157.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(160)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(162.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(165)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(167.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(170)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(172.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(175)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(177.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(180)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(182.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(185)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(187.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(190)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(192.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(195)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(197.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(200)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(202.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(205)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(207.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(210)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(212.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(215)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(217.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(220)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(222.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(225)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(227.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(230)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(232.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(235)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(237.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(240)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(242.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(245)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(247.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(250)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(252.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(255)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(257.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(260)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(262.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(265)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(267.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(270)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(272.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(275)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(277.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(280)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(282.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(285)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(287.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(290)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(292.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(295)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(297.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(300)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(302.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(305)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(307.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(310)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(312.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(315)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(317.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(320)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(322.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(325)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(327.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(330)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(332.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(335)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(337.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(340)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(342.5)"/><path d="M0-186v22" stroke-width="2" opacity="1" transform="rotate(345)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(347.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(350)"/><path d="M0-186v13" stroke-width="1" opacity="0.6" transform="rotate(352.5)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(355)"/><path d="M0-186v7" stroke-width="1" opacity="0.6" transform="rotate(357.5)"/>
+    <g fill="#d5f5e8" stroke="none" font-family="monospace" font-size="14" text-anchor="middle">
+      <text y="-135" transform="rotate(0)">00</text><text y="-135" transform="rotate(30)">02</text><text y="-135" transform="rotate(60)">04</text><text y="-135" transform="rotate(90)">06</text><text y="-135" transform="rotate(120)">08</text><text y="-135" transform="rotate(150)">10</text><text y="-135" transform="rotate(180)">12</text><text y="-135" transform="rotate(210)">14</text><text y="-135" transform="rotate(240)">16</text><text y="-135" transform="rotate(270)">18</text><text y="-135" transform="rotate(300)">20</text><text y="-135" transform="rotate(330)">22</text>
+    </g>
+    <path d="M0-109v19" opacity="1" transform="rotate(0)"/><path d="M0-109v9" opacity="0.54" transform="rotate(5)"/><path d="M0-109v9" opacity="0.54" transform="rotate(10)"/><path d="M0-109v9" opacity="0.54" transform="rotate(15)"/><path d="M0-109v9" opacity="0.54" transform="rotate(20)"/><path d="M0-109v9" opacity="0.54" transform="rotate(25)"/><path d="M0-109v19" opacity="1" transform="rotate(30)"/><path d="M0-109v9" opacity="0.54" transform="rotate(35)"/><path d="M0-109v9" opacity="0.54" transform="rotate(40)"/><path d="M0-109v9" opacity="0.54" transform="rotate(45)"/><path d="M0-109v9" opacity="0.54" transform="rotate(50)"/><path d="M0-109v9" opacity="0.54" transform="rotate(55)"/><path d="M0-109v19" opacity="1" transform="rotate(60)"/><path d="M0-109v9" opacity="0.54" transform="rotate(65)"/><path d="M0-109v9" opacity="0.54" transform="rotate(70)"/><path d="M0-109v9" opacity="0.54" transform="rotate(75)"/><path d="M0-109v9" opacity="0.54" transform="rotate(80)"/><path d="M0-109v9" opacity="0.54" transform="rotate(85)"/><path d="M0-109v19" opacity="1" transform="rotate(90)"/><path d="M0-109v9" opacity="0.54" transform="rotate(95)"/><path d="M0-109v9" opacity="0.54" transform="rotate(100)"/><path d="M0-109v9" opacity="0.54" transform="rotate(105)"/><path d="M0-109v9" opacity="0.54" transform="rotate(110)"/><path d="M0-109v9" opacity="0.54" transform="rotate(115)"/><path d="M0-109v19" opacity="1" transform="rotate(120)"/><path d="M0-109v9" opacity="0.54" transform="rotate(125)"/><path d="M0-109v9" opacity="0.54" transform="rotate(130)"/><path d="M0-109v9" opacity="0.54" transform="rotate(135)"/><path d="M0-109v9" opacity="0.54" transform="rotate(140)"/><path d="M0-109v9" opacity="0.54" transform="rotate(145)"/><path d="M0-109v19" opacity="1" transform="rotate(150)"/><path d="M0-109v9" opacity="0.54" transform="rotate(155)"/><path d="M0-109v9" opacity="0.54" transform="rotate(160)"/><path d="M0-109v9" opacity="0.54" transform="rotate(165)"/><path d="M0-109v9" opacity="0.54" transform="rotate(170)"/><path d="M0-109v9" opacity="0.54" transform="rotate(175)"/><path d="M0-109v19" opacity="1" transform="rotate(180)"/><path d="M0-109v9" opacity="0.54" transform="rotate(185)"/><path d="M0-109v9" opacity="0.54" transform="rotate(190)"/><path d="M0-109v9" opacity="0.54" transform="rotate(195)"/><path d="M0-109v9" opacity="0.54" transform="rotate(200)"/><path d="M0-109v9" opacity="0.54" transform="rotate(205)"/><path d="M0-109v19" opacity="1" transform="rotate(210)"/><path d="M0-109v9" opacity="0.54" transform="rotate(215)"/><path d="M0-109v9" opacity="0.54" transform="rotate(220)"/><path d="M0-109v9" opacity="0.54" transform="rotate(225)"/><path d="M0-109v9" opacity="0.54" transform="rotate(230)"/><path d="M0-109v9" opacity="0.54" transform="rotate(235)"/><path d="M0-109v19" opacity="1" transform="rotate(240)"/><path d="M0-109v9" opacity="0.54" transform="rotate(245)"/><path d="M0-109v9" opacity="0.54" transform="rotate(250)"/><path d="M0-109v9" opacity="0.54" transform="rotate(255)"/><path d="M0-109v9" opacity="0.54" transform="rotate(260)"/><path d="M0-109v9" opacity="0.54" transform="rotate(265)"/><path d="M0-109v19" opacity="1" transform="rotate(270)"/><path d="M0-109v9" opacity="0.54" transform="rotate(275)"/><path d="M0-109v9" opacity="0.54" transform="rotate(280)"/><path d="M0-109v9" opacity="0.54" transform="rotate(285)"/><path d="M0-109v9" opacity="0.54" transform="rotate(290)"/><path d="M0-109v9" opacity="0.54" transform="rotate(295)"/><path d="M0-109v19" opacity="1" transform="rotate(300)"/><path d="M0-109v9" opacity="0.54" transform="rotate(305)"/><path d="M0-109v9" opacity="0.54" transform="rotate(310)"/><path d="M0-109v9" opacity="0.54" transform="rotate(315)"/><path d="M0-109v9" opacity="0.54" transform="rotate(320)"/><path d="M0-109v9" opacity="0.54" transform="rotate(325)"/><path d="M0-109v19" opacity="1" transform="rotate(330)"/><path d="M0-109v9" opacity="0.54" transform="rotate(335)"/><path d="M0-109v9" opacity="0.54" transform="rotate(340)"/><path d="M0-109v9" opacity="0.54" transform="rotate(345)"/><path d="M0-109v9" opacity="0.54" transform="rotate(350)"/><path d="M0-109v9" opacity="0.54" transform="rotate(355)"/>
+    <g transform="rotate(45)" fill="#ffc477" stroke="none">
+      <path d="M0-152 -9-88H9ZM0 88 -6 59H6Z"/>
+    </g>
+    <circle r="74" stroke="#7ebba8" stroke-dasharray="1 5"/>
+    <circle r="59" fill="#175e54" stroke="#99d7bf"/>
+    <circle r="52" stroke="#6da996"/>
+    <path d="M3 8l9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5" stroke="#e5fff1" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" transform="scale(3) translate(-12 -12)"/>
+  </svg>
+      <h2 id="expert">Expert</h2>
+      <p id="signing"><strong>Recovery checks</strong>Use public test vectors only. Leave Wallet Lab closed. Ledger, Trezor and Keystone tests used simulations only. Physical device compatibility is unverified. Signing controls remain available but are outside this exercise.</p>
+      <span class="open">Open Expert <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span>
+    </a>
+    <a class="edition" href="release/workbench.html" aria-labelledby="workbench" aria-describedby="backup">
+      <h2 id="workbench"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM6 5v7m4-7v4m4-4v7m4-7v4"/></svg>Workbench</h2>
+      <p id="backup">Rehearse BIP39 recovery with disposable examples. Leave Wallet Lab closed, including Sepolia.</p>
+      <span class="open">Open Workbench <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span>
+    </a>
+    <a class="edition" href="release/watch-only.html" aria-labelledby="watch" aria-describedby="public">
+      <h2 id="watch"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M1.5 12Q12-4 22.5 12Q12 28 1.5 12ZM16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Watch only</h2>
+      <p id="public">Start here with Load public BIP84 example. Explore two public addresses without a seed or a device.</p>
+      <span class="open">Open Watch only <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span>
+    </a>
+  </nav>
+  <section class="guides" aria-labelledby="guides">
+    <h2 id="guides">Printable guides</h2>
+    <a href="release/recovery-card.html"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v5h5M9 12h6m-6 4h4"/></svg>Recovery card</a>
+    <a href="release/wallet-record.html"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v5h5M9 12h6m-6 4h4"/></svg>Wallet settings record</a>
+  </section>
+</main>
+</body>
+</html>

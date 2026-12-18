@@ -1,12 +1,12 @@
 # Seed Shifter · PC
 
-Choose **Lite** to practise recovery, **Pro** for the same recovery improvements with Wallet Lab, or **Classic** to compare the earlier interface. Each download is a self-contained, experimental PC application.
+Choose an edition to inspect its application files and test results, or download the same files as a standalone ZIP.
 
-| Download | Features | Developer checks | Independent audit of this ZIP |
-| --- | --- | --- | --- |
-| [B2 Classic · 3.51 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/211c9d55ae85f400d4451b109a934cd1bf6474ed/B2-Classic.zip) | Recovery and Wallet Lab with the earlier address checks and forms | 66/66 passed | Pending |
-| [B3 Lite · 2.35 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/211c9d55ae85f400d4451b109a934cd1bf6474ed/B3-Lite.zip) | Updated recovery, passphrase masking and paper records. Excludes Wallet Lab | 87/87 passed | Pending |
-| [B4 Pro · 3.53 MB](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/211c9d55ae85f400d4451b109a934cd1bf6474ed/B4-Pro.zip) | Lite’s recovery tools plus the Classic preview, signing and hardware wallet controls | 92/92 passed | Pending |
+| Browse files | What’s included | Developer tests | Independent audit | Download |
+| --- | --- | --- | --- | --- |
+| [B2 · Classic](B2/) | Earlier recovery interface and Wallet Lab | 66/66 passed | Pending | [Classic.zip](B2/Classic.zip) · 3.51 MB |
+| [B3 · Lite](B3/) | Updated recovery, address checks and paper guides, without Wallet Lab | 87/87 passed | Pending | [Lite.zip](B3/Lite.zip) · 2.35 MB |
+| [B4 · Pro](B4/) | Lite’s recovery improvements plus Classic’s Wallet Lab, signing and device controls | 92/92 passed | Pending | [Pro.zip](B4/Pro.zip) · 3.53 MB |
 
 **Offline practice with public examples only.** Keep real recovery words and private keys out of every edition. Leave Wallet Lab closed. Do not sign, connect devices, fund examples or broadcast. Seed shifting is reversible and provides no encryption.
 
@@ -16,7 +16,9 @@ Choose **Lite** to practise recovery, **Pro** for the same recovery improvements
 2. Disconnect from networks. Open the extracted `index.html` in a clean browser profile without sync or extensions. Check the build number.
 3. In **Watch only**, choose **Load public BIP84 example**. Set **Address count** to **2** and choose **Explore addresses**. Expect two receive addresses. Choose **Clear session** when done.
 
-**To compare all three**, choose **Code → Download ZIP** on this repository. Extract the outer ZIP and then extract the three PC ZIPs beside the chooser into `B2-Classic`, `B3-Lite` and `B4-Pro`. Open the top-level [index.html](index.html) offline. Hover over a card, focus its picture or tap it to see its features.
+**To compare all three**, select **Code → Download ZIP** in GitHub, extract the repository once and open the top-level [index.html](index.html) offline. Choose **Open B2**, **Open B3** or **Open B4**. The three application folders are ready to use. The ZIP in each folder is a separate copy for individual download.
+
+**To inspect the files**, open a folder above and read its file guide. Look inside `release/` for the HTML and bundled JavaScript. GitHub may shorten the preview of large files. Download them and open them in a text editor for a complete view. These are the distributed application files. The original development source is unavailable.
 
 **For a website**, publish only the top-level `index.html` as UTF-8 HTML on an HTTPS host. It offers three downloads and a comparison. It has no wallet forms. Keep the applications offline.
 
@@ -43,14 +45,43 @@ The developer used Linux Chromium and intercepted offline pages. Local-file star
 | Second AI report | Compared the same earlier files and listed 22 findings. It shares earlier analysis with the Fable report. The report does not identify the model, so attribution to Opus remains unconfirmed. |
 | Codex developer | Integrated changes and tested the three editions above. No independent package verdict for Classic, Lite or Pro has been recorded. |
 
-The packages are unsigned. Original development source, publisher authenticity and independent human security review remain unverified. No edition is certified for real funds.
+The packages are unsigned. Publisher authenticity and independent human security review remain unverified. No edition is certified for real funds.
 
-## SHA-256
+## Verify the files
 
-Run `Get-FileHash .\B4-Pro.zip -Algorithm SHA256` in Windows PowerShell, substituting the filename you downloaded. Stop if the digest differs. A checksum can detect changes but cannot independently authenticate a publisher.
+Each edition contains its ZIP, the 84 files inside it, a guide (`README.md`) and Git checkout settings (`.gitattributes`) that preserve the original bytes. The included `SHA256SUMS` covers the other 83 files in the ZIP.
+
+For one downloaded ZIP, run `Get-FileHash .\Pro.zip -Algorithm SHA256` in Windows PowerShell, substituting the filename you downloaded. Compare the value with a separately trusted digest. Stop if it differs. The hashes below detect changes but cannot independently identify the publisher.
 
 ```text
-f86e4fac626d25f3c102b0d898444e25b92688bc17b352710be0725cf61d4c9b  B2-Classic.zip
-35113f6028767a029ef184728012f8c87cc5e6eb0203b91abf7cfd3d2d443c3f  B3-Lite.zip
-036bcd94d203c898d5dfe69688fa8deddac9c2efa388be3533f65ba1a989d556  B4-Pro.zip
+f86e4fac626d25f3c102b0d898444e25b92688bc17b352710be0725cf61d4c9b  B2/Classic.zip
+35113f6028767a029ef184728012f8c87cc5e6eb0203b91abf7cfd3d2d443c3f  B3/Lite.zip
+036bcd94d203c898d5dfe69688fa8deddac9c2efa388be3533f65ba1a989d556  B4/Pro.zip
 ```
+
+<details>
+<summary>Compare all 252 files with the three ZIPs using Python 3</summary>
+
+Run this in Python from the top-level folder of a clean repository download. It compares paths and bytes without running the wallet or extracting the ZIPs again. The only extra files allowed in each folder are the ZIP itself, the file guide and Git checkout settings.
+
+```python
+from pathlib import Path
+from zipfile import ZipFile
+
+for path in ("B2/Classic.zip", "B3/Lite.zip", "B4/Pro.zip"):
+    archive = Path(path)
+    folder = archive.parent
+    extra = {archive.name, "README.md", ".gitattributes"}
+    files = {item.relative_to(folder).as_posix(): item
+             for item in folder.rglob("*") if item.is_file()}
+    with ZipFile(archive) as z:
+        names = z.namelist()
+        if len(names) != 84 or len(set(names)) != 84 or set(names) != files.keys() - extra:
+            raise ValueError(f"Unexpected file list in {folder}")
+        for name in names:
+            if z.read(name) != files[name].read_bytes():
+                raise ValueError(f"Different contents in {folder}/{name}")
+    print(f"{path} matches all 84 files")
+```
+
+</details>

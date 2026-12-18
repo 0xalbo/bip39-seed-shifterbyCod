@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; style-src 'sha256-E0VBt7qBjT7x5FHXxpwdbiLdZJ5DKjaAXPWk09lcU6I='"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Recovery card · Experimental Build 4 Pro</title><style>
+@page{size:auto;margin:12mm}
+*{box-sizing:border-box}
+body{color:#192b28;background:#f5f4ec;font:16px/1.46 Arial,sans-serif;margin:0 auto;max-width:820px}
+main{padding:5%;background:white;overflow-wrap:anywhere}
+header{color:#006358;border-block:2px solid;padding-block:.6em;font:bold .9em/1.4 monospace}
+h1{font:normal 2.3em/1.1 Georgia,serif;letter-spacing:-.04em;margin:.5em 0}
+h2{color:#00594f;font-size:1.14em;line-height:1.24;margin:1.25em 0 .32em}
+p{margin:.48em 0}
+aside{border:1px solid #b38332;padding:.65em;color:#603800}
+dl{margin:.8em 0}
+dt{font-size:.92em;color:#314943}
+dd{margin:0 0 .65em;border-bottom:1px solid #62726e;height:2em}
+dd.long{height:3.6em}
+section{margin-top:1.1em;padding:1em;border:1px solid #006358;background:#f4f9f7}
+section h2{margin:0}
+ol{margin:.4em 0;padding-left:1.65em}
+li+li{margin-top:.3em}
+li::marker{font-weight:bold;color:#00594f}
+code{display:block}
+code:nth-of-type(odd){color:#00594f;font-weight:bold;margin-top:.5em}
+@media (min-width:680px),print{
+ .addresses,.plan,.legacy{display:grid;column-gap:1em}
+ .addresses{grid-template-columns:auto 1fr}
+ .addresses code{margin:0}
+ .plan{grid-template-columns:repeat(3,1fr)}
+ .legacy{grid-template-columns:1.5fr .8fr 1.1fr}
+ .pairs{grid-column:1/-1}
+}
+@media print{
+ body{font:10.5pt/1.23 Arial,sans-serif;background:white}
+ main{padding:0 2px}
+ header{padding-block:.28em}
+ h1{font-size:1.85em;margin:.3em 0}
+ h2{margin:.62em 0 .22em}
+ aside{padding:.45em}
+ p,dl{margin:.32em 0}
+ dd{height:1.58em;margin-bottom:.28em}
+ dd.long{height:3em}
+ section{padding:.66em;margin-top:.65em}
+}
+</style></head><body><main>
+<header>Seed Shifter 2.5.0 &nbsp; / &nbsp; Experimental Build 4 Pro</header>
+<h1>Recover the intended wallet</h1>
+<aside><strong>Offline practice with disposable examples only.</strong> Keep this card free of secrets.
+Never use a live backup in a browser. Do not sign or connect devices.</aside>
+<h2>1 &nbsp; Identify the backup</h2>
+<p><strong>English BIP39 words</strong> &nbsp; Keep the original order. Check the checksum. Never replace a word just to make the checksum pass.</p>
+<p><strong>Legacy shift</strong> &nbsp; Only undo a shift if the record says the words are disguised.
+Number the English list from 0 to 2,047. Subtract 1 from any one-based index first. Subtract the signed shift used to disguise each word and wrap modulo 2,048. A negative shift means you add its magnitude.
+Check the restored words. A shift is easy to reverse and offers no security.</p>
+<h2>2 &nbsp; Convert shares only for BIP39 Entropy EN v1</h2>
+<p>Check the set label and original member count. Use both shares for 2 of 2, or any two different members for 2 of 3. Two shares cannot prove the set size.</p>
+<p>Check SLIP-0039 checksums, matching identifiers, one group, member threshold 2, extendable flag 1 and exponent 1.
+Combine with an <strong>empty SLIP-0039 passphrase</strong>. Keep every byte, even leading zeros.
+Encode the 16 or 32 bytes as 12 or 24 English BIP39 words with checksum.
+Native SLIP-0039 wallet recovery can produce a different wallet.</p>
+<p>Tested offline with Python libraries <strong>shamir-mnemonic 0.3.0</strong> for combining shares
+and <strong>embit 0.8.0</strong> for BIP39 conversion and address checks.</p>
+<h2>3 &nbsp; Restore with the exact wallet settings</h2>
+<p>If required, locate the separate BIP39 passphrase backup using the custody label.
+<strong>Losing the passphrase makes recovery impossible.</strong> Preserve case and spaces.
+A typo can open a different wallet. Check network, script, account, branch, paths and scan limits.</p>
+<h2>4 &nbsp; Confirm identity independently</h2>
+<p>Check two full addresses at their exact paths against an independent, trusted record.
+For nonconsecutive paths in the displayed range, select the second path explicitly.
+Otherwise check each separately. Single checks cannot clear a failed pair in the same form.
+A checksum, fingerprint or rehearsal cannot establish identity.
+Stop on any mismatch. Keep prior backups intact.</p>
+<section aria-labelledby="example">
+<h2 id="example">Public example &nbsp; / &nbsp; Never fund these addresses</h2>
+<p>Two ways to reach the same test wallet. Use one route at a time.</p>
+<p><strong>Legacy route</strong> &nbsp; Undo <b id="shift">+1</b> on <b id="disguised">ability × 11, then above</b>.</p>
+<p><strong>Share route</strong> &nbsp; Combine these two members of a 2 of 2 set using step 2.</p>
+<ol>
+<li>alarm penalty academic acid darkness hairy hairy wrist length reward admit scared aspect junk gesture entrance presence junior alto payment</li>
+<li>alarm penalty academic agency deliver makeup center best campus desire frequent sniff swing amuse daughter emission usher become memory kidney</li>
+</ol>
+<p><strong>Expected</strong> &nbsp; 16 zero bytes yield <b id="expected">abandon × 11, then about</b>. Leave the BIP39 passphrase empty.
+For Bitcoin mainnet BIP84, check two receive addresses and one change address.</p>
+<div class="addresses">
+<code>m/84'/0'/0'/0/0</code><code>bc1qcr8te4kr609gcawutmrza0j4xv80jy8z306fyu</code>
+<code>m/84'/0'/0'/0/1</code><code>bc1qnjg0jd8228aq7egyzacy8cys3knf9xvrerkf9g</code>
+<code>m/84'/0'/0'/1/0</code><code>bc1q8c6fshw2dlwun7ekn9qwf37cu2rn755upcp6el</code>
+</div>
+</section>
+</main></body></html>

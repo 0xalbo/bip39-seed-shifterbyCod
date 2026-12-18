@@ -1,0 +1,4 @@
+# Preserve the exact distributed bytes across platforms.
+* -text
+*.zip binary
+README.md text eol=lf

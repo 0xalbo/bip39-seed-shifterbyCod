@@ -2,7 +2,7 @@
 <html lang="en" data-mode="download">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-7XJ5ha5TQi+bULPQ1oZFCT8LvjUVZcL8tZHpo/GSeQM='; script-src 'sha256-jzaorRZRzYyQUV1iy4WjoYw4uLqtyvY5vII7xNinwAI='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-dFi1aHMLs49bnmuU5zwwq+lQvVlJ+RYlTcKyePhxhSc='; script-src 'sha256-nKItum5rn7nBja/yWK0VR/Euig15VDSRbKmDJKMadyg='">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <title>Seed Shifter · Choose your edition</title>
@@ -70,7 +70,11 @@ article.active .drawing{opacity:.035}
 h2{font-size:1.825rem;line-height:1.1;letter-spacing:-.045em}
 .item{gap:7px;flex-wrap:wrap}
 .meta{white-space:nowrap;color:var(--sub);font-size:.75rem;letter-spacing:.01em}
-.content p{margin:12px 0 23px;color:var(--sub);text-wrap:pretty}
+.content p{margin:12px 0 22px;color:var(--sub);text-wrap:pretty}
+.inspect{display:flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding-top:9px;font-size:.9rem;font-weight:600;text-decoration:none}
+.inspect:hover{text-decoration:underline}
+.inspect .ico{width:17px;height:17px}
+.content{padding-bottom:16px}
 .main-link{margin-top:auto;justify-content:space-between;min-height:47px;padding:10px 16px;gap:12px;border-radius:9px;background:#f3f7f2;border:1px solid #bbd1c8;color:#0d554c;text-decoration:none;font-weight:600;font-size:.96rem}
 #b3 .main-link{background:#d8f3e8;border-color:#c1e8d9}
 #b4 .main-link{background:#07594e;border-color:#07594e;color:#fff}
@@ -133,6 +137,7 @@ footer a{color:inherit}
 <symbol id="flask" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v7L3.5 19a1.4 1.4 0 0 0 1 2h15a1.4 1.4 0 0 0 1-2L14 10V3M7 14h10"/></symbol>
 <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.5"/></symbol>
 <symbol id="close" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m9 9 6 6m0-6-6 6"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zM2 10h20"/></symbol>
 <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
 <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 9 4v6q-1 6-9 10-8-4-9-10V6zM12 8v5m0 3v.2"/></symbol>
@@ -163,8 +168,8 @@ footer a{color:inherit}
  <div class="headline">
    <div>
      <h1>Choose your edition</h1>
-     <p class="web">Download a PC build for offline practice. Hover or tap the artwork to see what’s inside.</p>
-     <p class="offline">Extract the ZIPs beside this page into B2-Classic, B3-Lite and B4-Pro. Hover or tap a picture for details.</p>
+     <p class="web">Inspect the files or download a PC build for offline practice. Hover or tap for details.</p>
+     <p class="offline">Open a build directly from its folder. Hover or tap the artwork to see what’s inside.</p>
    </div>
    <span class="pill"><svg class="ico" aria-hidden="true"><use href="#flask"/></svg>Experimental</span>
  </div>
@@ -205,7 +210,9 @@ footer a{color:inherit}
    <div class="content">
     <div class="item"><h2 id="name2">Classic</h2><span class="meta">Build 2<span class="size"> · 3.51 MB</span></span></div>
     <p>The earlier full build. Compare the original Wallet Lab and recovery tools with Pro.</p>
-    <a class="main-link" data-folder="B2-Classic" href="https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/211c9d55ae85f400d4451b109a934cd1bf6474ed/B2-Classic.zip"><span>Download B2</span><svg class="ico" aria-hidden="true"><use href="#download"/></svg></a>
+    <a class="main-link" data-folder="B2" href="https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/211c9d55ae85f400d4451b109a934cd1bf6474ed/B2-Classic.zip"><span>Download B2</span><svg class="ico" aria-hidden="true"><use href="#download"/></svg></a>
+    <a class="inspect web" href="#file-guide"><svg class="ico" aria-hidden="true"><use href="#folder"/></svg>What’s in the ZIP?</a>
+    <a class="inspect offline" href="./B2/Classic.zip" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Save Classic.zip</a>
    </div>
   </article>
   <article id="b3" aria-labelledby="name3">
@@ -249,7 +256,9 @@ footer a{color:inherit}
    <div class="content">
     <div class="item"><h2 id="name3">Lite</h2><span class="meta">Build 3<span class="size"> · 2.35 MB</span></span></div>
     <p>Practise recovery with improved address checks and printable guides. Wallet Lab is excluded.</p>
-    <a class="main-link" data-folder="B3-Lite" href="https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/211c9d55ae85f400d4451b109a934cd1bf6474ed/B3-Lite.zip"><span>Download B3</span><svg class="ico" aria-hidden="true"><use href="#download"/></svg></a>
+    <a class="main-link" data-folder="B3" href="https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/211c9d55ae85f400d4451b109a934cd1bf6474ed/B3-Lite.zip"><span>Download B3</span><svg class="ico" aria-hidden="true"><use href="#download"/></svg></a>
+    <a class="inspect web" href="#file-guide"><svg class="ico" aria-hidden="true"><use href="#folder"/></svg>What’s in the ZIP?</a>
+    <a class="inspect offline" href="./B3/Lite.zip" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Save Lite.zip</a>
    </div>
   </article>
   <article id="b4" aria-labelledby="name4">
@@ -298,7 +307,9 @@ footer a{color:inherit}
    <div class="content">
     <div class="item"><h2 id="name4">Pro</h2><span class="meta">Build 4<span class="size"> · 3.53 MB</span></span></div>
     <p>Lite’s recovery improvements plus Wallet Lab, signing and hardware wallet controls from B2.</p>
-    <a class="main-link" data-folder="B4-Pro" href="https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/211c9d55ae85f400d4451b109a934cd1bf6474ed/B4-Pro.zip"><span>Download B4</span><svg class="ico" aria-hidden="true"><use href="#download"/></svg></a>
+    <a class="main-link" data-folder="B4" href="https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/211c9d55ae85f400d4451b109a934cd1bf6474ed/B4-Pro.zip"><span>Download B4</span><svg class="ico" aria-hidden="true"><use href="#download"/></svg></a>
+    <a class="inspect web" href="#file-guide"><svg class="ico" aria-hidden="true"><use href="#folder"/></svg>What’s in the ZIP?</a>
+    <a class="inspect offline" href="./B4/Pro.zip" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Save Pro.zip</a>
    </div>
   </article>
  </div>
@@ -322,6 +333,21 @@ footer a{color:inherit}
    </table>
    <p>Lite still includes Expert key inspection. A shift is reversible and provides no encryption. Signing can put funds at risk. Leave Wallet Lab closed.</p>
    <p><strong>First exercise</strong> &nbsp; <span class="web">Extract the entire ZIP, disconnect from the network and open <code>index.html</code>. </span>Choose Watch only, load the public BIP84 example and explore two addresses. Clear the session afterward.</p>
+  </div>
+ </details>
+ <details id="file-guide">
+  <summary><svg class="ico" aria-hidden="true"><use href="#folder"/></svg>What’s in each ZIP?</summary>
+  <div class="panel">
+   <p>Each ZIP includes 84 files. The application logic is bundled inside the HTML pages. Use a text editor to inspect it without running it.</p>
+   <dl>
+    <dt>Getting started</dt>
+    <dd><code>EXPERIMENTAL.txt</code> and <code>START-HERE.txt</code> explain usage and safety limits. <code>index.html</code> opens the edition.</dd>
+    <dt>Application and forms</dt>
+    <dd><code>release/</code> contains Watch only, Workbench, Expert, a printable recovery card and a settings record.</dd>
+    <dt>Licenses and integrity</dt>
+    <dd><code>Notices/</code> holds 75 third-party files. <code>SHA256SUMS</code> lists digests for all 83 other files.</dd>
+   </dl>
+   <p>The folders include the distributed application files. The original development source is unavailable.</p>
   </div>
  </details>
  <details id="audit">
@@ -352,7 +378,7 @@ footer a{color:inherit}
  <details id="checksums">
   <summary><svg class="ico" aria-hidden="true"><use href="#hash"/></svg>Verify the downloads</summary>
   <div class="panel">
-   <p>These SHA-256 values cover the individual PC ZIPs. Use a separately trusted copy of the digest to check your file. A matching checksum alone cannot identify the publisher.</p>
+   <p>These SHA-256 values cover the individual Classic, Lite and Pro ZIPs. Use a separately trusted copy of the digest to check your file. A matching checksum alone cannot identify the publisher.</p>
    <dl>
     <dt>B2 Classic</dt><dd><code>f86e4fac626d25f3c102b0d898444e25b92688bc17b352710be0725cf61d4c9b</code></dd>
     <dt>B3 Lite</dt><dd><code>35113f6028767a029ef184728012f8c87cc5e6eb0203b91abf7cfd3d2d443c3f</code></dd>
@@ -413,7 +439,7 @@ function revealSection() {
     section.scrollIntoView({block:"start"});
   }
 }
-for (const link of document.querySelectorAll("nav a")) {
+for (const link of document.querySelectorAll('a[href^="#"]')) {
   link.addEventListener("click", () => {
     if (location.hash === link.hash) revealSection();
   });
