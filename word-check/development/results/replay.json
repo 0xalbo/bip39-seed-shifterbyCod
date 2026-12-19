@@ -1,0 +1,31 @@
+{
+  "zip_sha256": "6f52a3f5f4ce6a8163618018309e140fcb107fa6a1d0036b1d5c5a5fcd24aabc",
+  "expert_sha256": "301b7ad2c91e6fe0f07ed87adb77b1440c7b01bfb7caaa4bb5525a14a392e31f",
+  "checks": 24,
+  "passed": [
+    "reference fixture",
+    "restore 128 bits",
+    "restore 160 bits",
+    "restore 192 bits",
+    "restore 224 bits",
+    "restore 256 bits",
+    "restore invalid input",
+    "create 128 bits",
+    "create 160 bits",
+    "create 192 bits",
+    "create 224 bits",
+    "create 256 bits",
+    "create invalid input",
+    "55 rolls including sixes",
+    "one roll",
+    "maximum input",
+    "24 words from 50 rolls",
+    "actual mapped hash with a leading zero byte",
+    "native source distinction",
+    "theme, transitions and clear",
+    "native rejection boundary",
+    "equivalent EVM addresses and test passphrase",
+    "reference mismatch latch",
+    "explicit source and mask controls"
+  ]
+}

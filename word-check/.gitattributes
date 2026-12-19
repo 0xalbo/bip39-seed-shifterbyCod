@@ -1,0 +1,3 @@
+# Preserve the tested files and inline CSP hashes on Windows.
+* -text
+*.zip binary

@@ -1,0 +1,4 @@
+4195d60ac745ac155b9c9c211840f116bd224d765f95779a5a58ad8ae44d4a51  Seed-Shifter-B2-Classic-Word-Check.zip
+3eafded04c3dc01e9c67711379f61d84f4979e5ddce08478cabcb245575e346a  Seed-Shifter-B3-Lite-Word-Check.zip
+6f52a3f5f4ce6a8163618018309e140fcb107fa6a1d0036b1d5c5a5fcd24aabc  Seed-Shifter-B4-Pro-Word-Check.zip
+ecd0c7fe5b86e3f3337f21d62c1d18aeb51a116e0c161112b64834bfc3b4cf64  Seed-Shifter-Word-Check-All.zip

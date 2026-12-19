@@ -1,0 +1,19 @@
+Seed Shifter | English word check | Experimental offline practice only
+
+Use only disposable public examples on a disconnected PC. Do not enter a
+real wallet backup. Do not connect devices, sign, or transact. This is an
+unsigned modification of the Dice Replay portable package. The new controls
+have no independent security audit. Previous results apply to older builds.
+
+In B2, B3 and B4, open Restore & verify and choose English mnemonic.
+An unfinished word can show up to five local matches. Choose one yourself
+or keep typing. Edit word selects the first unrecognized word for correction.
+No automatic correction. A checksum cannot tell which word was mistyped or
+prove that you opened the intended wallet. Compare known full addresses at
+their original paths. B2 and Wallet Lab require lowercase. Passphrases are
+separate free text and can change the result even if the words are correct.
+
+Also covers the original English phrase in Split backup, seed mode in
+Explore addresses and mnemonic mode in B2 and B4 Wallet Lab. Masked fields
+do not give suggestions. Dice replay, raw entropy, passphrases, shares,
+numbered legacy inputs and public keys have their own input rules.

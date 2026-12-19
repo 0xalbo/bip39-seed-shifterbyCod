@@ -1,0 +1,28 @@
+@media screen {
+  #word-check {
+    display: grid; grid-template-columns: minmax(0,1fr); gap: 8px;
+    margin: 8px 0 14px; min-width: 0; color: var(--muted);
+  }
+  #word-check[hidden], #word-check .word-actions:empty { display: none !important }
+  #word-status {
+    color: inherit; line-height: 1.45; font-size: .9rem;
+    padding-inline-start: 11px; border-inline-start: 3px solid var(--line);
+  }
+  #word-check[data-state="valid"] #word-status,
+  #word-check[data-state="pending"] #word-status {
+    border-color: var(--teal); color: var(--teal); font-weight: 550;
+  }
+  #word-check[data-state="error"] #word-status {
+    border-color: var(--error); color: var(--error); font-weight: 600;
+  }
+  :is(#words,#original,#secret)[aria-invalid="true"] {border-color:var(--error)}
+  #word-check .word-actions { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0 }
+  #word-check button {
+    width: auto; margin: 0; flex: 0 1 auto; min-height: 44px; max-width: 100%;
+    padding: 7px 13px; font-size: .92rem; font-weight: 600;
+    color: var(--teal); background: var(--wash); border: 1px solid transparent;
+  }
+  #word-check button:hover, #word-check button:focus-visible { border-color: currentColor }
+  #word-check .word-choice {font-family: var(--mono); letter-spacing: 0}
+}
+@media print { #word-check {display:none!important} }

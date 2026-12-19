@@ -1,0 +1,59 @@
+Seed Shifter 2.5.0 PC  |  Experimental Build 2
+Offline testing with disposable examples only
+
+Do not sign or connect devices. Never use a real backup or private key.
+Do not fund any example or broadcast anything. This build is unsigned.
+
+1. Extract the whole ZIP into a new local folder outside cloud sync.
+2. Disconnect from networks. Open index.html in a clean browser profile
+   with sync and extensions disabled. Check for Experimental Build 2.
+3. Choose Watch only, then Load public BIP84 example. Set Address count
+   to 2 and choose Explore addresses. Expect two receive addresses.
+   Choose Clear session afterward.
+
+No installation, server or account is required. Keep index.html beside
+the release folder. The app still contains signing and device controls.
+Leave Wallet Lab closed.
+
+OFFLINE RECOVERY PRACTICE
+
+Watch only    Start here. Use only the built-in public example. Keep
+              personal addresses, account keys and descriptors out.
+
+Workbench     To check a public BIP39 example, select Restore & verify.
+              Compare two full addresses with independent records for
+              the same network, account, branch and paths.
+
+Expert        For the same check, select Restore & verify. Leave private
+              key, transfer and device controls alone.
+
+The second reference checks the next consecutive path. For a separate,
+nonconsecutive record, check its exact path on its own. A partial match
+does not check another path. On any mismatch, stop. Check the backup,
+passphrase and settings. A failed pair requires a fresh trusted pair.
+
+Use browser Back from an edition home screen to return to the launcher.
+The two printable forms are blank examples. Do not record live data.
+The exercise excludes signing on every network, including Sepolia,
+device connections, account unlocks, transfers and broadcasts.
+These instructions describe the test scope. The controls remain present.
+
+BEFORE LEAVING
+
+Hide now masks the screen. Anyone can resume without a password. Ordinary
+inputs can reappear after a tab change. Manually hiding or leaving Wallet
+Lab clears its draft. At 10 idle minutes the screen hides. At 15 idle
+minutes unsaved work clears. Resume restarts the timer. Choose Clear
+session before stepping away. It cannot guarantee memory erasure.
+
+Check the ZIP digest against a separately trusted record before use.
+The build label and included checksums cannot identify the publisher.
+Native Windows startup and physical devices remain unverified.
+
+ENGLISH WORD LIST
+
+Choose BIP39 English word list on the launcher. No recovery phrase is
+needed. The list runs from 1 (abandon) to 2048 (zoo). For zero-based
+examples, select 0-2047. Check the numbering before using Legacy tools.
+The same number can refer to different words. SeedQR uses its standard
+encoding regardless of the display setting.
