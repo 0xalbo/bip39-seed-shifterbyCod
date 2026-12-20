@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" translate="no"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; style-src 'sha256-7VgBARUIanEVP7lRFSTuj+BM2zY767yvNqPOu+EdigM='; script-src 'sha256-vrbn8qQdOsayzlZ33T+o8VDHDWeiHtdUts/6b905raQ='"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Seed Shifter · B2 Classic · Recovery card · R3.1 · Design 1</title><style>
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; style-src 'sha256-SY/zQS3WCc43OlDdmTOQzs2Z4k8Pb7uhqjtIIjr+Dxo='; script-src 'sha256-+rxzlnQpRdHopAJ6qFQpp/OAnIBfXnEh7ZqZNLW2L/g='"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Seed Shifter · B2 Classic · Recovery card · R3.1 · Design 1</title><style>
 /* The sheet mimics warm stock on screen, and prints with black ink only. */
 @page{size:auto;margin:12mm 13mm}
 .paper{
@@ -300,6 +300,19 @@ body{margin:0}
   .skin .skin-name {color:ButtonText}
   .skin #theme:focus-visible {outline-color:Highlight}
 }
+
+.collection-nav{display:none}
+@media screen {
+ .collection-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 12px;margin:0 auto;padding-top:7px}
+ .collection-nav a{display:inline-flex;align-items:center;gap:8px;min-height:38px;color:var(--teal,var(--accent,var(--ink)));text-decoration:none;font:600 .91rem/1.35 "Segoe UI",Arial,sans-serif}
+ .collection-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+ .collection-nav a:focus-visible{outline:3px solid var(--focus,Highlight);outline-offset:2px}
+ .collection-nav a:last-child{margin-left:auto}
+ .collection-nav a:first-child:before{content:"←" / "";font-size:1.14rem}
+ .collection-nav a:last-child:after{content:"↗︎" / "";font-size:1.1rem}
+ .collection-nav+.strip.wrap{padding-top:4px}
+ @media(max-width:420px){.collection-nav a{font-size:.83rem;gap:4px}.collection-nav{column-gap:5px}}
+}
 </style><script>(() => {
   "use strict";
   const root = document.documentElement;
@@ -317,10 +330,25 @@ body{margin:0}
     }
     // Only carry the chosen appearance to known application pages.
     const destination = /^((?:(?:\.\/)?B[234]\/index|release\/(?:workbench|expert|watch-only|recovery-card|wallet-record))\.html)(?:\?theme=(?:light|classic|dark|contrast))?(#word-list)?$/;
+    const nav = document.createElement("nav");
+    nav.className = "collection-nav pf-wrap";
+    nav.setAttribute("aria-label", "Collection");
+    const home = document.createElement("a");
+    home.textContent = "All editions";
+    const companion = document.createElement("a");
+    companion.href = "../../../../Ethereum-Broadcaster/0.1.1/Seed-Shifter-Broadcast.html";
+    companion.textContent = "Broadcaster";
+    companion.title = "Open Ethereum Broadcaster in a separate tab. Use Try example only.";
+    companion.target = "_blank";
+    companion.rel = "noopener noreferrer";
+    companion.referrerPolicy = "no-referrer";
+    nav.append(home, companion);
+    document.querySelector(".pf-mast").after(nav);
     function updateLinks() {
-      if (!landing) return;
       const mode = allow(picker.value);
       const query = mode === "auto" ? "" : "?theme=" + mode;
+      home.href = "../../index.html" + query;
+      if (!landing) return;
       for (const link of document.querySelectorAll("a[href]:not([download])")) {
         const match = destination.exec(link.getAttribute("href"));
         if (match) link.setAttribute("href", match[1] + query + (match[2] || ""));

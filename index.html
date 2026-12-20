@@ -2,9 +2,10 @@
 <html lang="en" data-mode="download" translate="no">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-56k/2xdwNhKSCxAh5qik0OPSeWN30nJ9AMewWzb4vlw='; script-src 'sha256-OlXjHhYqWR2Y/Z0Y2du6gyBgOUgklzZ3E9H8xw7Nsp4='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-0VZI16pU+JeqYHYOcgYDTUdYeirUj8Z1RpnJRPDSugE='; script-src 'sha256-OlXjHhYqWR2Y/Z0Y2du6gyBgOUgklzZ3E9H8xw7Nsp4='">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<meta http-equiv="x-dns-prefetch-control" content="off">
 <title>Seed Shifter · Choose your edition</title>
 <meta name="description" content="Download Seed Shifter for offline BIP39 recovery practice on a disconnected PC. Compare editions and check the files before opening them.">
 <style>
@@ -331,6 +332,20 @@ footer a .icon {width:17px;height:17px}
  a:focus-visible,button:focus-visible {outline-color:Highlight}
 }
 @media(prefers-reduced-motion:reduce) {* {transition:none!important}}
+
+.eth-download{--eth:var(--accent,var(--teal));display:flex;align-items:center;gap:16px;margin:18px 0 0;padding:16px 20px;background:var(--surface);border:1px solid var(--line);border-radius:15px;color:var(--ink)}
+.eth-download .eth-symbol{display:block;flex:none;width:44px;height:44px;color:var(--eth);background:var(--wash);border-radius:12px;padding:7px}
+.eth-download h2{display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px;margin:0;color:inherit;letter-spacing:-.02em;font-family:inherit;font-size:1.08rem;font-weight:600;line-height:1.35}
+.eth-download h2 span{font:500 .76rem/1.4 var(--mono);letter-spacing:0;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+.eth-download p{margin:4px 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.eth-download a{display:inline-flex;flex:none;align-items:center;justify-content:center;gap:9px;margin-left:auto;min-height:44px;padding:9px 16px;border:1px solid currentColor;border-radius:9px;color:var(--eth);font-weight:600;font-size:.92rem;text-decoration:none}
+.eth-download a:hover{background:var(--wash);text-decoration:underline;text-underline-offset:3px}
+.eth-download a svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){
+ .eth-download{display:grid;grid-template-columns:36px 1fr;gap:12px;padding:16px;align-items:start}
+ .eth-download .eth-symbol{width:36px;height:36px;padding:4px}
+ .eth-download a{grid-column:1/-1;width:100%}
+}
 </style>
 </head>
 <body>
@@ -567,6 +582,16 @@ footer a .icon {width:17px;height:17px}
    </div>
   </article>
  </section>
+ <aside class="eth-download" aria-labelledby="eth-title">
+  <svg class="eth-symbol" aria-hidden="true" viewBox="0 0 32 32" fill="currentColor">
+   <path d="M16 1 7 16l9-4zM16 21l9-5-9-4zM16 31V23L7 18z" opacity=".66"/>
+   <path d="M16 1v11l9 4zM16 12l-9 4 9 5zM16 31l9-13-9 5z"/>
+  </svg>
+  <div><h2 id="eth-title">Ethereum Broadcaster <span>v0.1.1</span></h2>
+   <p><strong>Separate app.</strong> Download on another computer. Use “Try example” only and keep Seed Shifter offline.</p>
+  </div>
+  <a href="https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/Ethereum-Broadcaster/downloads/Seed-Shifter-Broadcast-0.1.1.zip" download="Seed-Shifter-Broadcast-0.1.1.zip" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="Download Ethereum Broadcaster 0.1.1 ZIP from GitHub"><svg aria-hidden="true"><use href="#download"/></svg>Download ZIP</a>
+ </aside>
  <div class="under">
   <p>All builds are unsigned. Independent review is pending.</p>
   <a href="#compare-editions"><svg class="icon" aria-hidden="true"><use href="#compare"/></svg>Compare editions</a>

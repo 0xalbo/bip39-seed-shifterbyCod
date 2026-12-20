@@ -1,4 +1,5 @@
 9d5edccbc30a487251eb3cb89455681cd539a7acf5ccb9f0ab81d79b1d40ad59  Seed-Shifter-B2-Classic-R3.1-Design-1.zip
 2a91a3a7ffdb4cce089e367daf2d9d916d231f9d810f1f0b9e82e60eabf257cd  Seed-Shifter-B3-Lite-R3.1-Design-1.zip
 6ce811012acc23e06532041d3e4722c25de2bc4ad9024e1f7581aca09bf899a9  Seed-Shifter-B4-Pro-R3.1-Design-1.zip
-7427772362bd1b7bd9d578ed1a60e0ee311b9061bf58d12f2dd384953ed0879c  Seed-Shifter-R3.1-Design-1-All.zip
+ad04926d1aaea8851a112317c259b7a8a8c13d0a6ba271bcf1b9d35221ef22a8  Seed-Shifter-R3.1-D1-Collection.zip
+5494e9deae456a62e87f28507631f4580309819ffbacd0ce0370b8f07cdaaeb1  Seed-Shifter-R3.1-Design-1-All.zip

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" translate="no"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; script-src 'sha256-vrbn8qQdOsayzlZ33T+o8VDHDWeiHtdUts/6b905raQ=' 'sha256-jZ1d/Vx6v+SOtZcWfzdU3nTTSVIdeAtGnS+juee6ILw='; style-src 'sha256-Xcxx/stYObaMNXMzLjdNW8F/8ZrtioBLYB9PizW8fEY='; worker-src blob:"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Seed Shifter · B3 Lite · Expert · R3.1 · Design 1</title><style>:root {
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; script-src 'sha256-Id8gDs+VzsLvvvqg+QeY1n3E246pg9k9YbW9LWhwmvs=' 'sha256-jZ1d/Vx6v+SOtZcWfzdU3nTTSVIdeAtGnS+juee6ILw='; style-src 'sha256-w+FE/sRNJuZe/v81D0dfVuoraYm47/GB7J2PlgBO1U8='; worker-src blob:"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Seed Shifter · B3 Lite · Expert · R3.1 · Design 1</title><style>:root {
   --ink: #1b2826;
   --muted: #586460;
   --paper: #f6f5ef;
@@ -1722,6 +1722,19 @@ main .card:has(#first) .roll-review{border-radius:12px}
  main:has(>.intro) button.tile#walletLab{grid-column:1/-1;min-height:88px;background:transparent}
  main:has(>.intro) button.tile#walletLab:hover{background:var(--wash)}
 }
+
+.collection-nav{display:none}
+@media screen {
+ .collection-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 12px;margin:0 auto;padding-top:7px}
+ .collection-nav a{display:inline-flex;align-items:center;gap:8px;min-height:38px;color:var(--teal,var(--accent,var(--ink)));text-decoration:none;font:600 .91rem/1.35 "Segoe UI",Arial,sans-serif}
+ .collection-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+ .collection-nav a:focus-visible{outline:3px solid var(--focus,Highlight);outline-offset:2px}
+ .collection-nav a:last-child{margin-left:auto}
+ .collection-nav a:first-child:before{content:"←" / "";font-size:1.14rem}
+ .collection-nav a:last-child:after{content:"↗︎" / "";font-size:1.1rem}
+ .collection-nav+.strip.wrap{padding-top:4px}
+ @media(max-width:420px){.collection-nav a{font-size:.83rem;gap:4px}.collection-nav{column-gap:5px}}
+}
 </style><script>(() => {
   "use strict";
   const root = document.documentElement;
@@ -1739,10 +1752,31 @@ main .card:has(#first) .roll-review{border-radius:12px}
     }
     // Only carry the chosen appearance to known application pages.
     const destination = /^((?:(?:\.\/)?B[234]\/index|release\/(?:workbench|expert|watch-only|recovery-card|wallet-record))\.html)(?:\?theme=(?:light|classic|dark|contrast))?(#word-list)?$/;
+    const nav = document.createElement("nav");
+    nav.className = "collection-nav wrap";
+    nav.setAttribute("aria-label", "Collection");
+    const home = document.createElement("a");
+    home.textContent = "All editions";
+    const companion = document.createElement("a");
+    companion.href = "../../../../Ethereum-Broadcaster/0.1.1/Seed-Shifter-Broadcast.html";
+    companion.textContent = "Broadcaster";
+    companion.title = "Open Ethereum Broadcaster in a separate tab. Use Try example only.";
+    companion.target = "_blank";
+    companion.rel = "noopener noreferrer";
+    companion.referrerPolicy = "no-referrer";
+    nav.append(home, companion);
+    document.querySelector("header").after(nav);
+    home.addEventListener("click", event => {
+      if (event.ctrlKey || event.shiftKey || event.metaKey || event.altKey) return;
+      const privateSession = document.getElementById("session") && !document.body.classList.contains("demo");
+      if ((privateSession || document.body.classList.contains("lab")) &&
+          !window.confirm("Return to all editions? Leaving clears this session and any unsaved work.")) event.preventDefault();
+    });
     function updateLinks() {
-      if (!landing) return;
       const mode = allow(picker.value);
       const query = mode === "auto" ? "" : "?theme=" + mode;
+      home.href = "../../index.html" + query;
+      if (!landing) return;
       for (const link of document.querySelectorAll("a[href]:not([download])")) {
         const match = destination.exec(link.getAttribute("href"));
         if (match) link.setAttribute("href", match[1] + query + (match[2] || ""));
