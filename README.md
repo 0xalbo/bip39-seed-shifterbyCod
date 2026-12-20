@@ -1,30 +1,47 @@
 # Seed Shifter · PC
 
-Seed Shifter 2.5.0 is an experimental offline PC tool for practising BIP39 recovery with public examples. You can compare derived addresses, rehearse combining backup shares and check legacy word shifts.
+Practise BIP39 recovery and compare addresses using disposable public examples. **Start with B3 Lite R3.1** for offline practice. It excludes Wallet Lab, signing and hardware connections.
 
-**[Start with B3 Lite](B3/) for offline practice.** It includes the updated recovery checks and leaves out transaction signing and device connections. Use public examples only.
+## Latest downloads
 
-[2,048 English words](#english-word-list) · [Who audited what?](#who-audited-what) · [Testing results](#testing-results) · [Verify the files](#verify-the-files)
+| Edition | What’s inside | Download |
+| --- | --- | --- |
+| [B3 Lite](R3.1/Flexible-Dice/B3/) | Recovery practice, address comparisons and printable guides | **[B3 Lite R3.1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/R3.1/downloads/Seed-Shifter-B3-Lite-R3.1.zip)** |
+| [B2 Classic](R3.1/Flexible-Dice/B2/) | The classic interface and Wallet Lab | [B2 Classic R3.1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/R3.1/downloads/Seed-Shifter-B2-Classic-R3.1.zip) |
+| [B4 Pro](R3.1/Flexible-Dice/B4/) | Flexible dice in Expert, recovery tools and Wallet Lab | [B4 Pro R3.1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/R3.1/downloads/Seed-Shifter-B4-Pro-R3.1.zip) |
+| [All three editions](R3.1/Flexible-Dice/) | Offline edition chooser, all three apps and individual ZIPs | **[All three R3.1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/R3.1/downloads/Seed-Shifter-Flexible-Dice-R3.1-All.zip)** |
 
-| Browse files | What’s included | Latest developer tests | Independent audit | Download |
-| --- | --- | --- | --- | --- |
-| **[B3 · Lite](B3/)** | Updated recovery, address checks and paper guides, without Wallet Lab | 19/19 passed | Pending | [Lite.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/008531fbd20e5181ddccdbb9f680693e7464503f/B3/Lite.zip) · 2.36 MB |
-| [B2 · Classic](B2/) | Earlier recovery interface and Wallet Lab | 15/15 passed | Pending | [Classic.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/008531fbd20e5181ddccdbb9f680693e7464503f/B2/Classic.zip) · 3.52 MB |
-| [B4 · Pro](B4/) | Lite’s recovery improvements plus Classic’s Wallet Lab, signing and device controls | 19/19 passed | Pending | [Pro.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/008531fbd20e5181ddccdbb9f680693e7464503f/B4/Pro.zip) · 3.54 MB |
+**Experimental and unsigned.** Use the ZIPs above on a disconnected PC. Never enter real wallet data, private keys or recovery phrases. Leave Wallet Lab and private key inspection closed. Do not sign, connect hardware wallets, fund examples or broadcast. Word shifting is reversible and provides no encryption.
 
-**Offline practice with public examples only.** Keep real recovery words and private keys out of every edition. Leave Wallet Lab closed. Do not sign, connect devices, fund examples or broadcast. Seed shifting is reversible and provides no encryption.
+1. Compare the ZIP with [SHA-256 checksums for all five downloads](SHA256SUMS.txt). Extract the entire ZIP into a fresh local folder outside cloud sync.
+2. Disconnect from the internet. Open `index.html` in a clean browser profile without extensions or sync. Check that the title shows **R3.1**.
+3. Choose **Watch only** and load the public BIP84 example. Clear the session when finished.
 
-## Open an edition
+If you downloaded the whole repository, open [R3.1/Flexible-Dice/index.html](R3.1/Flexible-Dice/index.html) after extraction. The top-level `index.html`, `B2`, `B3` and `B4` retain the [earlier PC editions](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/0b140ccd0645473d56a5e8ca503342ff9831cfe7).
 
-1. Check the ZIP against a trusted copy of its SHA-256 below. Extract all files to a new local folder outside cloud sync.
-2. Disconnect from networks. Open the extracted `index.html` in a clean browser profile without sync or extensions. Check the build number.
-3. In **Watch only**, choose **Load public BIP84 example**. Set **Address count** to **2** and choose **Explore addresses**. Expect two receive addresses. Choose **Clear session** when done.
+### Ethereum Broadcaster 0.1.1 · separate download
 
-**To compare all three**, select **Code → Download ZIP** in GitHub, extract the repository once and open the top-level [index.html](index.html) offline. Choose **Open B3**, **Open B2** or **Open B4**. The three application folders are ready to use. The ZIP in each folder is a separate copy for individual download.
+[Download the Broadcaster ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/Ethereum-Broadcaster/downloads/Seed-Shifter-Broadcast-0.1.1.zip) · [Browse files and limits](Ethereum-Broadcaster/0.1.1/)
 
-**To inspect the files**, open a folder above and read its file guide. Look inside `release/` for the HTML and bundled JavaScript. GitHub may shorten the preview of large files. Download them and open them in a text editor for a complete view. These are the distributed application files. The original development source is unavailable.
+**Simulation only.** On a separate computer open `Seed-Shifter-Broadcast.html` and choose **Try example**. Keep the offline editions disconnected. The broadcaster contains a live submission path that can spend funds. Never load a real transaction or wallet secret.
 
-**For a website**, publish only the top-level `index.html` as UTF-8 HTML on an HTTPS host. It offers three downloads, a comparison and a read-only English word list. It has no wallet forms. Keep the applications offline.
+## What changed
+
+- **Hybrid dice.** Review, copy and result screens explain that device randomness also contributes. Rolls alone cannot restore this wallet. Keep the generated words and any passphrase separately.
+- **Restore.** After switching tabs, focus can return to the Show button while the input stays concealed. A newer focus choice takes priority.
+- **Broadcaster.** A delayed clipboard response can no longer report success or failure for an older result or copy request.
+
+The broadcaster still rejects a synthetic 32-byte legacy transaction because that length can also represent a hash or private key. The protective filter and wallet calculations are unchanged.
+
+## Verify the files
+
+Use Windows PowerShell in the download folder, substituting the filename you downloaded.
+
+```powershell
+Get-FileHash .\Seed-Shifter-B3-Lite-R3.1.zip -Algorithm SHA256
+```
+
+Stop if the value differs from a separately trusted digest. A bundled checksum cannot authenticate the publisher.
 
 ## English word list
 
@@ -41,68 +58,12 @@ The developer compared all 2,048 entries with the [BIP39 English list](https://g
 
 ## Testing results
 
-**Current ZIPs · Word list update.** The Codex developer ran 15 tests on each revised ZIP with public examples. These covered the launcher, both numbering systems, every word in order, invalid numbers, resetting the example, signed shifts, standard and compact SeedQR image imports, passphrases, address derivation and Watch only. B3 and B4 each passed four additional tests for address comparisons and printable guides.
-
-**Earlier builds.** The following results come from the previous ZIPs, before the word list update. Those runs included shared baseline and packaging checks. The totals overlap.
-
-| Previous edition and developer result | What the checks covered |
-| --- | --- |
-| B3 Lite · 87/87 | Address formats, nonconsecutive path pairs, mismatch restrictions, passphrase masking, dice warnings, printed form layout and absence of Wallet Lab. |
-| B2 Classic · 66/66 | Build labels, first-run instructions, recovery, address comparisons, share recovery, public wallet examples and offline navigation. |
-| B4 Pro · 92/92 | Lite recovery regressions plus five checks of the preserved Classic Wallet Lab code, menus, blank preview, session clearing and Watch only separation. |
-
-During Pro development, a second run with Lite selected passed 92/92. It included the same five Pro-specific checks. The developer also rebuilt all three current PC ZIPs byte for byte under Python 3.12 and 3.13 from the prior distributed files and the word list changes. Each ZIP contains 84 entries, including a checksum manifest and 75 third-party notice files.
-
-The developer used Linux Chromium and intercepted offline pages. Local-file startup was blocked by that environment’s browser policy. Direct Windows startup, real devices, transaction signing, physical printing and human recovery exercises remain unverified.
+R3.1 received focused offline Chromium checks of hybrid notices and simulated tab returns in Expert and Workbench across all three editions. Broadcaster 0.1.1 received ten offline mock clipboard checks. The ZIP contents and hashes were checked separately. These were developer checks. No native Windows or real-funds approval is implied.
 
 ## Who audited what?
 
-**Fable reviewed the original 2.5.0 PC app and experimental Build 1.** The original came first. B2 Classic, B3 Lite and B4 Pro are later builds based on 2.5.0. Fable’s findings informed Lite and Pro. None of the three downloads has an independent package audit on record.
+The independent Windows reports cover [R3](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/a7abedf7c2281b907d374be863c00f54fc3042f5/R3/windows/results/20261220T121225Z/REPORT.md) and [Broadcaster 0.1.0](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/03ee3c77374d2199cd17a58552f0387ce1bc8c37/Ethereum-Broadcaster/windows/results/20261220T121225Z/REPORT.md). Both reviews had incomplete coverage. The broadcaster review identified the clipboard issue corrected here.
 
-| Reviewer | Scope and outcome |
-| --- | --- |
-| Separate Codex AI auditor | Reviewed the original 2.5.0 PC distribution, two development snapshots and the Build 1 ZIP. Checked selected recovery cases and reported conflicting instructions and unclear build labels. The developer revised both in B2 Classic. |
-| Fable-labeled AI report | Compared Build 1 with the original PC distribution and listed 23 findings. The report recommended disposable test data only. |
-| Second AI report | Compared Build 1 with the original distribution and listed 22 findings. The two reports share a first-round analysis. This report does not identify its model, so attribution to Opus remains unconfirmed. |
-| Codex developer | Tested B2 Classic, B3 Lite and B4 Pro. See the individual records for [Lite](B3/README.md#test-and-audit-record), [Classic](B2/README.md#test-and-audit-record) and [Pro](B4/README.md#test-and-audit-record). |
+[Previous R3 packages](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/4f197b7e4a10f761404bb6fdd7c198e1f6a76310/R3/downloads) · [Broadcaster 0.1.0](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/ec1d05efed367ced2d3050f1ef1539b1bde037ea/Ethereum-Broadcaster) · [Earlier developer results and audit history](https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/0b140ccd0645473d56a5e8ca503342ff9831cfe7/README.md#who-audited-what)
 
-The packages are unsigned. Publisher authenticity and independent human security review remain unverified. No edition is certified for real funds.
-
-## Verify the files
-
-Each edition contains its ZIP, the 84 files inside it, a guide (`README.md`) and Git checkout settings (`.gitattributes`) that preserve the original bytes. The included `SHA256SUMS` covers the other 83 files in the ZIP.
-
-For one downloaded ZIP, run `Get-FileHash .\Lite.zip -Algorithm SHA256` in Windows PowerShell, substituting the filename you downloaded. Compare the value with a separately trusted digest. Stop if it differs. The hashes below detect changes but cannot independently identify the publisher.
-
-```text
-cb2576bda862c8c59125207660939f42d66401955bbe388da55a3db0fdaafbe8  B3/Lite.zip
-718e6001d42b28b850ab319866693ec9f32e2ad038d344d10d6d0e73a35d864e  B2/Classic.zip
-f5791f0c08c63af5069befc463868427243a18e79dd481743c3338eb984077b8  B4/Pro.zip
-```
-
-<details>
-<summary>Compare all 252 files with the three ZIPs using Python 3</summary>
-
-Run this in Python from the top-level folder of a clean repository download. It compares paths and bytes without running the wallet or extracting the ZIPs again. The only extra files allowed in each folder are the ZIP itself, the file guide and Git checkout settings.
-
-```python
-from pathlib import Path
-from zipfile import ZipFile
-
-for path in ("B2/Classic.zip", "B3/Lite.zip", "B4/Pro.zip"):
-    archive = Path(path)
-    folder = archive.parent
-    extra = {archive.name, "README.md", ".gitattributes"}
-    files = {item.relative_to(folder).as_posix(): item
-             for item in folder.rglob("*") if item.is_file()}
-    with ZipFile(archive) as z:
-        names = z.namelist()
-        if len(names) != 84 or len(set(names)) != 84 or set(names) != files.keys() - extra:
-            raise ValueError(f"Unexpected file list in {folder}")
-        for name in names:
-            if z.read(name) != files[name].read_bytes():
-                raise ValueError(f"Different contents in {folder}/{name}")
-    print(f"{path} matches all 84 files")
-```
-
-</details>
+The offline editions are based on the distributed application files. The original development source is unavailable. The software remains experimental.
