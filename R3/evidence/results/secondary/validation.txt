@@ -1,0 +1,16 @@
+pilot-r2 4 reproduced
+pilot-all-r2 24 reproduced
+pilot-rc2 4 corrected
+pilot-all-rc2 24 corrected
+extra-pilot 153.0.8010.12 24 complete
+extra-final-chromium 153.0.8010.12 144 complete
+extra-final-webkit 26.6 144 complete
+extra-final-firefox 155.0 144 complete
+Retained first elapsed run: 23/24 in timing window, one FAIL. All reviews closed at follow-up.
+Control busy 30000 30011 30047
+Control repeat 30068 30082 30083
+manual-elapsed 24 complete, retirement range ms 30002 30024
+combined 239 dice, 39 option observations, 268 restore, 194 rows, 37 conversion, 30 import, six race/layout and six notation groups validated.
+standalone 239 dice, 39 option observations, 268 restore, 194 rows, 37 conversion, 30 import, six race/layout and six notation groups validated.
+Historical checks 265/265
+All seven combined and standalone observation sets match.

@@ -1,0 +1,41 @@
+{
+  "chromium": {
+    "B2:expert": [],
+    "B2:workbench": [],
+    "B2:watch-only": [],
+    "B3:expert": [],
+    "B3:workbench": [
+      "word-edit"
+    ],
+    "B3:watch-only": [],
+    "B4:expert": [],
+    "B4:workbench": [],
+    "B4:watch-only": []
+  },
+  "webkit": {
+    "B2:expert": [],
+    "B2:workbench": [],
+    "B2:watch-only": [],
+    "B3:expert": [],
+    "B3:workbench": [],
+    "B3:watch-only": [],
+    "B4:expert": [],
+    "B4:workbench": [],
+    "B4:watch-only": []
+  },
+  "firefox": {
+    "B2:expert": [],
+    "B2:workbench": [],
+    "B2:watch-only": [],
+    "B3:expert": [
+      "word-edit"
+    ],
+    "B3:workbench": [],
+    "B3:watch-only": [],
+    "B4:expert": [
+      "header"
+    ],
+    "B4:workbench": [],
+    "B4:watch-only": []
+  }
+}

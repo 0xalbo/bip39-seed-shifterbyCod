@@ -1,0 +1,27 @@
+{
+  "layout": "historical",
+  "bind": {
+    "combined": "18d93031b8293e797d63eb1a5d79131f5a497c39881b7848160c5ec0f1d0e728",
+    "editions": {
+      "B2": "4484a5e4142712be683686f2d7dc0881455e81f132cc2653a21f7f99791254b6",
+      "B3": "419cb75519465f1543b760eade0a4e15da344f00ea026b546b4144296166044c",
+      "B4": "f83e73f5887a53ef8e24cb4e82156ba63e45b5ac3e6146161bb6367c94a144fa"
+    },
+    "html": {
+      "B2/release/expert.html": "60be4d4f81bab089d6067c8c4c2677fa5aa814a2a32d903b73faaf8f1603fe74",
+      "B2/release/workbench.html": "99387cb956de9da3cecb354a1904fe4e1aef48e47b5cefbd913391c06824ffee",
+      "B3/release/expert.html": "f16e15801e89edd7a22340192c9474c28255baba547b5c074cb5dcc3d76a6670",
+      "B3/release/workbench.html": "b2b81cb6e8bacb62df5b847b8e9bb8047cbc0132345e8c07a1e7f6b4d7965805",
+      "B4/release/expert.html": "8b19fe263dc6153c15d954d5581a65376fc232db68a2fb6fdfb2b96546eb0fc4",
+      "B4/release/workbench.html": "9d09e7fcf50879dc7e9dd6c1fd7b14450659cf5e088885c90734c5ebb42e070c"
+    }
+  },
+  "jobs": {
+    "historical": {
+      "exit": 0,
+      "elapsedSeconds": 668.0,
+      "driverSHA256": "5c0ba162503a422fe8055437b421770d6276987609be62a0eed6aeac49c0bb1f",
+      "captured": true
+    }
+  }
+}

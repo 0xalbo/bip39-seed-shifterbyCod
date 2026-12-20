@@ -1,0 +1,81 @@
+{
+  "engine": "Chrome for Testing",
+  "events": {
+    "unexpected": 0,
+    "exceptions": 0,
+    "sockets": 0
+  },
+  "rows": [
+    {
+      "ed": "B2",
+      "form": "expert",
+      "observations": [
+        {
+          "kind": "tab",
+          "held": false,
+          "ready": true,
+          "away": true,
+          "cover": true,
+          "returned": true,
+          "events": [
+            true,
+            false
+          ],
+          "retired": true,
+          "privateAx": true,
+          "status": "PASS"
+        },
+        {
+          "kind": "tab",
+          "held": true,
+          "ready": true,
+          "away": true,
+          "cover": true,
+          "returned": true,
+          "events": [
+            true,
+            false
+          ],
+          "retired": true,
+          "privateAx": true,
+          "status": "PASS"
+        },
+        {
+          "kind": "minimize",
+          "held": false,
+          "ready": true,
+          "away": true,
+          "cover": true,
+          "returned": true,
+          "events": [
+            true,
+            false
+          ],
+          "retired": true,
+          "privateAx": true,
+          "status": "PASS"
+        },
+        {
+          "kind": "minimize",
+          "held": true,
+          "ready": true,
+          "away": true,
+          "cover": true,
+          "returned": true,
+          "events": [
+            true,
+            false
+          ],
+          "retired": true,
+          "privateAx": true,
+          "status": "PASS"
+        }
+      ],
+      "loaded": true,
+      "start": true,
+      "offline": true,
+      "complete": true
+    }
+  ],
+  "version": "Chrome/153.0.8010.12"
+}

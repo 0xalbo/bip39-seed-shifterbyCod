@@ -1,0 +1,680 @@
+{
+  "engine": "chromium",
+  "version": "153.0.8010.12",
+  "blocked": 0,
+  "errors": 0,
+  "rows": [
+    {
+      "edition": "B2",
+      "form": "expert",
+      "digest": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+      "method": "physical",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "digest": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+      "method": "physical",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "digest": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+      "method": "hybrid",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "digest": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+      "method": "hybrid",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "digest": "066be15e6ff75238df633bc66fbe1afeba02ddfbae2a04f0fc7295cee963326b",
+      "method": "physical",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "digest": "066be15e6ff75238df633bc66fbe1afeba02ddfbae2a04f0fc7295cee963326b",
+      "method": "physical",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "digest": "066be15e6ff75238df633bc66fbe1afeba02ddfbae2a04f0fc7295cee963326b",
+      "method": "hybrid",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "digest": "066be15e6ff75238df633bc66fbe1afeba02ddfbae2a04f0fc7295cee963326b",
+      "method": "hybrid",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "digest": "7bc7ab6d2e63a12ba353b987b16d45dd0540f1d33be692801be5aa8bae05deb4",
+      "method": "physical",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "digest": "7bc7ab6d2e63a12ba353b987b16d45dd0540f1d33be692801be5aa8bae05deb4",
+      "method": "physical",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "digest": "7bc7ab6d2e63a12ba353b987b16d45dd0540f1d33be692801be5aa8bae05deb4",
+      "method": "hybrid",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "digest": "7bc7ab6d2e63a12ba353b987b16d45dd0540f1d33be692801be5aa8bae05deb4",
+      "method": "hybrid",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "digest": "97ffa31edc7402ed840f2787764557a152f98c791b55ad9985c2dc9bedc56ce4",
+      "method": "physical",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "digest": "97ffa31edc7402ed840f2787764557a152f98c791b55ad9985c2dc9bedc56ce4",
+      "method": "physical",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "digest": "97ffa31edc7402ed840f2787764557a152f98c791b55ad9985c2dc9bedc56ce4",
+      "method": "hybrid",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "digest": "97ffa31edc7402ed840f2787764557a152f98c791b55ad9985c2dc9bedc56ce4",
+      "method": "hybrid",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "digest": "9d65b41f877c9b4fdb12eb8d5aedf0a67be0036ec3ea295f06e4e4b35c17f648",
+      "method": "physical",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "digest": "9d65b41f877c9b4fdb12eb8d5aedf0a67be0036ec3ea295f06e4e4b35c17f648",
+      "method": "physical",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "digest": "9d65b41f877c9b4fdb12eb8d5aedf0a67be0036ec3ea295f06e4e4b35c17f648",
+      "method": "hybrid",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "digest": "9d65b41f877c9b4fdb12eb8d5aedf0a67be0036ec3ea295f06e4e4b35c17f648",
+      "method": "hybrid",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "digest": "c714eb7bc682758fd595b636fe4e27a45778567719f371490c773d966a062ac7",
+      "method": "physical",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "digest": "c714eb7bc682758fd595b636fe4e27a45778567719f371490c773d966a062ac7",
+      "method": "physical",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "digest": "c714eb7bc682758fd595b636fe4e27a45778567719f371490c773d966a062ac7",
+      "method": "hybrid",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "digest": "c714eb7bc682758fd595b636fe4e27a45778567719f371490c773d966a062ac7",
+      "method": "hybrid",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    }
+  ]
+}

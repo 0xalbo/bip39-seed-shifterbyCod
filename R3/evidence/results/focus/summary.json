@@ -1,0 +1,248 @@
+{
+  "chromium": {
+    "R2": {
+      "legacy": [
+        6,
+        4,
+        6,
+        6,
+        0
+      ],
+      "input": [
+        9,
+        9,
+        9,
+        9,
+        0
+      ],
+      "header": [
+        9,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    "isolated": {
+      "legacy": [
+        6,
+        0,
+        0,
+        0,
+        6
+      ],
+      "input": [
+        9,
+        0,
+        0,
+        0,
+        9
+      ],
+      "header": [
+        9,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    "packaged": {
+      "version": "153.0.8010.12",
+      "elapsedMs": [
+        [
+          1,
+          291
+        ],
+        [
+          503,
+          1659
+        ],
+        [
+          1254,
+          2142
+        ]
+      ],
+      "totals": {
+        "observations": 2508,
+        "passed": 2508,
+        "direct": 108,
+        "directSafe": 108,
+        "tabRedirect": 0,
+        "resume": 132,
+        "qrResume": 36,
+        "body": 0,
+        "safeButton": 396,
+        "tab": 132,
+        "reverse": 132,
+        "forwardBack": 132,
+        "reverseBack": 132,
+        "warn": 144,
+        "reveal": 108
+      }
+    }
+  },
+  "webkit": {
+    "R2": {
+      "legacy": [
+        6,
+        3,
+        6,
+        6,
+        0
+      ],
+      "input": [
+        9,
+        6,
+        9,
+        9,
+        0
+      ],
+      "header": [
+        9,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    "isolated": {
+      "legacy": [
+        6,
+        0,
+        0,
+        0,
+        6
+      ],
+      "input": [
+        9,
+        0,
+        0,
+        0,
+        9
+      ],
+      "header": [
+        9,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    "packaged": {
+      "version": "26.6",
+      "elapsedMs": [
+        [
+          1,
+          98
+        ],
+        [
+          502,
+          2170
+        ],
+        [
+          1252,
+          2513
+        ]
+      ],
+      "totals": {
+        "observations": 2508,
+        "passed": 2508,
+        "direct": 108,
+        "directSafe": 108,
+        "tabRedirect": 0,
+        "resume": 132,
+        "qrResume": 36,
+        "body": 0,
+        "safeButton": 396,
+        "tab": 132,
+        "reverse": 132,
+        "forwardBack": 132,
+        "reverseBack": 132,
+        "warn": 144,
+        "reveal": 108
+      }
+    }
+  },
+  "firefox": {
+    "R2": {
+      "legacy": [
+        6,
+        6,
+        6,
+        6,
+        0
+      ],
+      "input": [
+        9,
+        9,
+        9,
+        9,
+        0
+      ],
+      "header": [
+        9,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    "isolated": {
+      "legacy": [
+        6,
+        0,
+        0,
+        0,
+        6
+      ],
+      "input": [
+        9,
+        0,
+        0,
+        0,
+        9
+      ],
+      "header": [
+        9,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    "packaged": {
+      "version": "155.0",
+      "elapsedMs": [
+        [
+          2,
+          892
+        ],
+        [
+          503,
+          4648
+        ],
+        [
+          1254,
+          6512
+        ]
+      ],
+      "totals": {
+        "observations": 2508,
+        "passed": 2508,
+        "direct": 108,
+        "directSafe": 108,
+        "tabRedirect": 0,
+        "resume": 132,
+        "qrResume": 36,
+        "body": 0,
+        "safeButton": 396,
+        "tab": 132,
+        "reverse": 132,
+        "forwardBack": 132,
+        "reverseBack": 132,
+        "warn": 144,
+        "reveal": 108
+      }
+    }
+  }
+}

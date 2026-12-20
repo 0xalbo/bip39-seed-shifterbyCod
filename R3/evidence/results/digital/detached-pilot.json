@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "ed": "B2",
+      "f": "expert",
+      "ready": true,
+      "rejected": true,
+      "present": false,
+      "oldVisible": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true
+    }
+  ],
+  "external": 0,
+  "exceptions": 0,
+  "engine": "153.0.8010.12"
+}

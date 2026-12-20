@@ -1,0 +1,25 @@
+{
+  "engine": "chromium",
+  "version": "153.0.8010.12",
+  "edition": "B3",
+  "form": "workbench",
+  "digest": "b2b81cb6e8bacb62df5b847b8e9bb8047cbc0132345e8c07a1e7f6b4d7965805",
+  "method": "hybrid",
+  "field": "first",
+  "clock": "real elapsed, performance.now milliseconds",
+  "blocked": 0,
+  "errors": 0,
+  "observation": {
+    "clickCostMs": 23,
+    "review": true,
+    "deniedMs": 10000,
+    "selected": true,
+    "beforeMs": 28000,
+    "visibleBefore": true,
+    "beforeControlMs": 30068,
+    "retiredMs": 30082,
+    "afterControlMs": 30083,
+    "afterMs": 31500,
+    "clean": true
+  }
+}

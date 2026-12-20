@@ -1,0 +1,27 @@
+{
+ "engine": "firefox",
+ "external": 0,
+ "errors": 0,
+ "rows": [
+  {
+   "ed": "B2",
+   "form": "expert",
+   "checks": [],
+   "sha256": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7"
+  },
+  {
+   "ed": "B2",
+   "form": "workbench",
+   "checks": [],
+   "sha256": "066be15e6ff75238df633bc66fbe1afeba02ddfbae2a04f0fc7295cee963326b"
+  },
+  {
+   "ed": "B2",
+   "form": "watch-only",
+   "checks": [],
+   "sha256": "409721d533cddda9d8bb9fd6c0c3982e74a975f2b7cb9e80691fbaed2a5653d1"
+  }
+ ],
+ "version": "155.0",
+ "issue": "Error"
+}

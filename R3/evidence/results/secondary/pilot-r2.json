@@ -1,0 +1,120 @@
+{
+  "engine": "chromium",
+  "version": "153.0.8010.12",
+  "blocked": 0,
+  "errors": 0,
+  "rows": [
+    {
+      "edition": "B2",
+      "form": "expert",
+      "digest": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+      "method": "physical",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "digest": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+      "method": "physical",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "digest": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+      "method": "hybrid",
+      "field": "first",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": true
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "digest": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+      "method": "hybrid",
+      "field": "second",
+      "reviewStarted": true,
+      "at10": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at31": {
+        "manual": true,
+        "visible": true,
+        "review": true,
+        "clearField": false
+      },
+      "at42": {
+        "manual": false,
+        "visible": false,
+        "review": false,
+        "clearField": false
+      },
+      "retired": false,
+      "complete": true
+    }
+  ]
+}

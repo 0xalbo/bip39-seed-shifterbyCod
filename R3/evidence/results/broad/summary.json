@@ -1,0 +1,489 @@
+{
+  "combined-chromium": {
+    "mode": "combined",
+    "engine": "chromium",
+    "drivers": [
+      {
+        "driver": "pc05",
+        "files": [
+          "pc05-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 150
+      },
+      {
+        "driver": "imports",
+        "files": [
+          "imports-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 382
+      },
+      {
+        "driver": "dice",
+        "files": [
+          "results.json"
+        ],
+        "passed": true,
+        "assertions": 26
+      },
+      {
+        "driver": "shift",
+        "files": [
+          "pc07-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 114
+      },
+      {
+        "driver": "roll",
+        "files": [
+          "roll.json"
+        ],
+        "passed": true,
+        "assertions": 1058
+      },
+      {
+        "driver": "digital",
+        "files": [
+          "digital.json"
+        ],
+        "passed": true,
+        "assertions": 204
+      },
+      {
+        "driver": "pairs",
+        "files": [
+          "pairs.json"
+        ],
+        "passed": true,
+        "assertions": 424
+      },
+      {
+        "driver": "limits",
+        "files": [
+          "limits.json"
+        ],
+        "passed": true,
+        "assertions": 78
+      },
+      {
+        "driver": "extended",
+        "files": [
+          "extended.json"
+        ],
+        "passed": true,
+        "assertions": 1726
+      },
+      {
+        "driver": "make",
+        "files": [
+          "make.json"
+        ],
+        "passed": true,
+        "assertions": 1958
+      },
+      {
+        "driver": "qr",
+        "files": [
+          "qr.json"
+        ],
+        "passed": true,
+        "assertions": 684
+      },
+      {
+        "driver": "words",
+        "files": [
+          "shift/Flexible-Dice-chromium.json"
+        ],
+        "passed": true,
+        "assertions": 426
+      },
+      {
+        "driver": "watch",
+        "files": [
+          "watch/Flexible-Dice-B2.json",
+          "watch/Flexible-Dice-B3.json",
+          "watch/Flexible-Dice-B4.json"
+        ],
+        "passed": true,
+        "assertions": 102
+      },
+      {
+        "driver": "guides",
+        "files": [
+          "guides/checks.json"
+        ],
+        "passed": true,
+        "assertions": 0
+      },
+      {
+        "driver": "extra",
+        "files": [
+          "extra.json"
+        ],
+        "passed": true,
+        "assertions": 87
+      },
+      {
+        "driver": "privacy",
+        "files": [
+          "privacy.json"
+        ],
+        "passed": true,
+        "assertions": 0
+      },
+      {
+        "driver": "launch",
+        "files": [
+          "launch-chromium-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 0
+      },
+      {
+        "driver": "webkit",
+        "files": [
+          "guarded-launch-webkit-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 0
+      },
+      {
+        "driver": "split",
+        "files": [
+          "split.json"
+        ],
+        "passed": true,
+        "assertions": 2784
+      }
+    ],
+    "assertions": 10203
+  },
+  "combined-firefox": {
+    "mode": "combined",
+    "engine": "firefox",
+    "drivers": [
+      {
+        "driver": "pc05",
+        "files": [
+          "pc05-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 150
+      },
+      {
+        "driver": "imports",
+        "files": [
+          "imports-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 382
+      },
+      {
+        "driver": "dice",
+        "files": [
+          "results.json"
+        ],
+        "passed": true,
+        "assertions": 26
+      },
+      {
+        "driver": "shift",
+        "files": [
+          "pc07-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 114
+      },
+      {
+        "driver": "pairs",
+        "files": [
+          "pairs.json"
+        ],
+        "passed": true,
+        "assertions": 424
+      },
+      {
+        "driver": "limits",
+        "files": [
+          "limits.json"
+        ],
+        "passed": true,
+        "assertions": 78
+      },
+      {
+        "driver": "extended",
+        "files": [
+          "extended.json"
+        ],
+        "passed": true,
+        "assertions": 1726
+      },
+      {
+        "driver": "make",
+        "files": [
+          "make.json"
+        ],
+        "passed": true,
+        "assertions": 1958
+      },
+      {
+        "driver": "qr",
+        "files": [
+          "qr.json"
+        ],
+        "passed": true,
+        "assertions": 684
+      },
+      {
+        "driver": "words",
+        "files": [
+          "shift/Flexible-Dice-firefox.json"
+        ],
+        "passed": true,
+        "assertions": 426
+      },
+      {
+        "driver": "watch",
+        "files": [
+          "watch/Flexible-Dice-B2.json",
+          "watch/Flexible-Dice-B3.json",
+          "watch/Flexible-Dice-B4.json"
+        ],
+        "passed": true,
+        "assertions": 102
+      },
+      {
+        "driver": "guides",
+        "files": [
+          "guides/checks.json"
+        ],
+        "passed": true,
+        "assertions": 0
+      },
+      {
+        "driver": "extra",
+        "files": [
+          "extra.json"
+        ],
+        "passed": true,
+        "assertions": 87
+      },
+      {
+        "driver": "privacy",
+        "files": [
+          "privacy.json"
+        ],
+        "passed": true,
+        "assertions": 0
+      },
+      {
+        "driver": "launch",
+        "files": [
+          "launch-firefox-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 0
+      },
+      {
+        "driver": "split",
+        "files": [
+          "split.json"
+        ],
+        "passed": true,
+        "assertions": 3060
+      },
+      {
+        "driver": "advanced",
+        "files": [
+          "advanced.json"
+        ],
+        "passed": true,
+        "assertions": 414
+      }
+    ],
+    "assertions": 9631
+  },
+  "standalone-chromium": {
+    "mode": "standalone",
+    "engine": "chromium",
+    "drivers": [
+      {
+        "driver": "pairs",
+        "files": [
+          "pairs.json"
+        ],
+        "passed": true,
+        "assertions": 424
+      },
+      {
+        "driver": "limits",
+        "files": [
+          "limits.json"
+        ],
+        "passed": true,
+        "assertions": 78
+      },
+      {
+        "driver": "extended",
+        "files": [
+          "extended.json"
+        ],
+        "passed": true,
+        "assertions": 1726
+      },
+      {
+        "driver": "guides",
+        "files": [
+          "guides/checks.json"
+        ],
+        "passed": true,
+        "assertions": 0
+      },
+      {
+        "driver": "pc05",
+        "files": [
+          "pc05-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 150
+      },
+      {
+        "driver": "imports",
+        "files": [
+          "imports-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 382
+      },
+      {
+        "driver": "dice",
+        "files": [
+          "results.json"
+        ],
+        "passed": true,
+        "assertions": 26
+      },
+      {
+        "driver": "shift",
+        "files": [
+          "pc07-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 114
+      }
+    ],
+    "assertions": 2900
+  },
+  "standalone-firefox": {
+    "mode": "standalone",
+    "engine": "firefox",
+    "drivers": [
+      {
+        "driver": "pairs",
+        "files": [
+          "pairs.json"
+        ],
+        "passed": true,
+        "assertions": 424
+      },
+      {
+        "driver": "limits",
+        "files": [
+          "limits.json"
+        ],
+        "passed": true,
+        "assertions": 78
+      },
+      {
+        "driver": "extended",
+        "files": [
+          "extended.json"
+        ],
+        "passed": true,
+        "assertions": 1726
+      },
+      {
+        "driver": "guides",
+        "files": [
+          "guides/checks.json"
+        ],
+        "passed": true,
+        "assertions": 0
+      }
+    ],
+    "assertions": 2228
+  },
+  "targeted": {
+    "mode": "targeted",
+    "engine": "chromium",
+    "drivers": [
+      {
+        "driver": "digital",
+        "files": [
+          "digital.json"
+        ],
+        "passed": true,
+        "assertions": 204
+      },
+      {
+        "driver": "pc05",
+        "files": [
+          "pc05-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 150
+      },
+      {
+        "driver": "imports",
+        "files": [
+          "imports-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 382
+      },
+      {
+        "driver": "dice",
+        "files": [
+          "results.json"
+        ],
+        "passed": true,
+        "assertions": 26
+      },
+      {
+        "driver": "shift",
+        "files": [
+          "pc07-Flexible-Dice.json"
+        ],
+        "passed": true,
+        "assertions": 114
+      },
+      {
+        "driver": "roll",
+        "files": [
+          "roll.json"
+        ],
+        "passed": true,
+        "assertions": 1058
+      },
+      {
+        "driver": "split",
+        "files": [
+          "split.json"
+        ],
+        "passed": true,
+        "assertions": 2784
+      },
+      {
+        "driver": "pairs",
+        "files": [
+          "pairs.json"
+        ],
+        "passed": true,
+        "assertions": 424
+      }
+    ],
+    "assertions": 5142
+  }
+}

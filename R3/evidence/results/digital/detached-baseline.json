@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "ed": "B2",
+      "f": "expert",
+      "ready": true,
+      "rejected": true,
+      "present": false,
+      "oldVisible": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true
+    },
+    {
+      "ed": "B2",
+      "f": "workbench",
+      "ready": true,
+      "rejected": true,
+      "present": false,
+      "oldVisible": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true
+    },
+    {
+      "ed": "B3",
+      "f": "expert",
+      "ready": true,
+      "rejected": true,
+      "present": false,
+      "oldVisible": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true
+    },
+    {
+      "ed": "B3",
+      "f": "workbench",
+      "ready": true,
+      "rejected": true,
+      "present": false,
+      "oldVisible": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true
+    },
+    {
+      "ed": "B4",
+      "f": "expert",
+      "ready": true,
+      "rejected": true,
+      "present": false,
+      "oldVisible": false,
+      "detached": true,
+      "oldText": false,
+      "faceText": false
+    },
+    {
+      "ed": "B4",
+      "f": "workbench",
+      "ready": true,
+      "rejected": true,
+      "present": false,
+      "oldVisible": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true
+    }
+  ],
+  "external": 0,
+  "exceptions": 0,
+  "engine": "153.0.8010.12"
+}

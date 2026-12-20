@@ -1,0 +1,139 @@
+{
+  "chromium": {
+    "combined": {
+      "cases": 132,
+      "checks": 2508,
+      "passed": 2508,
+      "delayed": 14,
+      "elapsedMs": [
+        [
+          1,
+          291
+        ],
+        [
+          503,
+          1659
+        ],
+        [
+          1254,
+          2142
+        ]
+      ]
+    },
+    "standalone": {
+      "cases": 49,
+      "checks": 727,
+      "passed": 727,
+      "delayed": 1,
+      "elapsedMs": [
+        [
+          1,
+          13
+        ],
+        [
+          502,
+          800
+        ],
+        [
+          1254,
+          1427
+        ]
+      ]
+    },
+    "combinedLateAlsoLateOnStandalone": [],
+    "standaloneLateIncludingAdditionalControls": [
+      "B3:workbench:word-edit"
+    ]
+  },
+  "webkit": {
+    "combined": {
+      "cases": 132,
+      "checks": 2508,
+      "passed": 2508,
+      "delayed": 22,
+      "elapsedMs": [
+        [
+          1,
+          98
+        ],
+        [
+          502,
+          2170
+        ],
+        [
+          1252,
+          2513
+        ]
+      ]
+    },
+    "standalone": {
+      "cases": 54,
+      "checks": 801,
+      "passed": 801,
+      "delayed": 0,
+      "elapsedMs": [
+        [
+          1,
+          20
+        ],
+        [
+          503,
+          637
+        ],
+        [
+          1251,
+          1391
+        ]
+      ]
+    },
+    "combinedLateAlsoLateOnStandalone": [],
+    "standaloneLateIncludingAdditionalControls": []
+  },
+  "firefox": {
+    "combined": {
+      "cases": 132,
+      "checks": 2508,
+      "passed": 2508,
+      "delayed": 27,
+      "elapsedMs": [
+        [
+          2,
+          892
+        ],
+        [
+          503,
+          4648
+        ],
+        [
+          1254,
+          6512
+        ]
+      ]
+    },
+    "standalone": {
+      "cases": 60,
+      "checks": 887,
+      "passed": 887,
+      "delayed": 2,
+      "elapsedMs": [
+        [
+          1,
+          109
+        ],
+        [
+          503,
+          751
+        ],
+        [
+          1253,
+          1519
+        ]
+      ]
+    },
+    "combinedLateAlsoLateOnStandalone": [],
+    "standaloneLateIncludingAdditionalControls": [
+      "B3:expert:word-edit",
+      "B4:expert:header"
+    ]
+  }
+}

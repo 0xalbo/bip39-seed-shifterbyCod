@@ -1,0 +1,182 @@
+{
+  "platform": "linux",
+  "rows": [
+    {
+      "file": "B2/release/workbench.html",
+      "pass": 1,
+      "initial": true,
+      "injected": true,
+      "cleared": true,
+      "reload": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B2/release/expert.html",
+      "pass": 1,
+      "initial": true,
+      "injected": true,
+      "cleared": true,
+      "reload": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B2/release/watch-only.html",
+      "pass": 1,
+      "initial": true,
+      "injected": true,
+      "cleared": true,
+      "reload": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B3/release/workbench.html",
+      "pass": 1,
+      "initial": true,
+      "injected": true,
+      "cleared": true,
+      "reload": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B3/release/expert.html",
+      "pass": 1,
+      "initial": true,
+      "injected": true,
+      "cleared": true,
+      "reload": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B3/release/watch-only.html",
+      "pass": 1,
+      "initial": true,
+      "injected": true,
+      "cleared": true,
+      "reload": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B4/release/workbench.html",
+      "pass": 1,
+      "initial": true,
+      "injected": true,
+      "cleared": true,
+      "reload": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B4/release/expert.html",
+      "pass": 1,
+      "initial": true,
+      "injected": true,
+      "cleared": true,
+      "reload": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B4/release/watch-only.html",
+      "pass": 1,
+      "initial": true,
+      "injected": true,
+      "cleared": true,
+      "reload": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B2/release/workbench.html",
+      "pass": 2,
+      "initial": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B2/release/expert.html",
+      "pass": 2,
+      "initial": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B2/release/watch-only.html",
+      "pass": 2,
+      "initial": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B3/release/workbench.html",
+      "pass": 2,
+      "initial": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B3/release/expert.html",
+      "pass": 2,
+      "initial": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B3/release/watch-only.html",
+      "pass": 2,
+      "initial": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B4/release/workbench.html",
+      "pass": 2,
+      "initial": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B4/release/expert.html",
+      "pass": 2,
+      "initial": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    },
+    {
+      "file": "B4/release/watch-only.html",
+      "pass": 2,
+      "initial": true,
+      "local": true,
+      "offline": true,
+      "passChecks": true
+    }
+  ],
+  "network": 0,
+  "websockets": 0,
+  "exceptions": 0,
+  "clipboard": 0,
+  "host": "unobserved",
+  "version": "153.0.8010.12"
+}

@@ -1,0 +1,225 @@
+{
+  "chromium": {
+    "B2:expert": [
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "word-choice",
+      "word-edit"
+    ],
+    "B2:workbench": [
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "word-choice",
+      "word-edit"
+    ],
+    "B2:watch-only": [
+      "header",
+      "public"
+    ],
+    "B3:expert": [
+      "derive-then-escape",
+      "empty-after-mode-change",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "removed",
+      "replaced",
+      "share-hide",
+      "word-choice",
+      "word-edit"
+    ],
+    "B3:workbench": [
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "word-choice",
+      "word-edit"
+    ],
+    "B3:watch-only": [
+      "automatic-idle",
+      "empty",
+      "header",
+      "public",
+      "removed",
+      "replaced",
+      "rerouted"
+    ],
+    "B4:expert": [
+      "derive-then-escape",
+      "empty-after-mode-change",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "word-choice",
+      "word-edit"
+    ],
+    "B4:workbench": [
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "restore-hide",
+      "word-choice",
+      "word-edit"
+    ],
+    "B4:watch-only": [
+      "header",
+      "public"
+    ]
+  },
+  "webkit": {
+    "B2:expert": [
+      "automatic-idle",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "word-choice",
+      "word-edit"
+    ],
+    "B2:workbench": [
+      "automatic-idle",
+      "disabled",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "word-choice",
+      "word-edit"
+    ],
+    "B2:watch-only": [
+      "disabled",
+      "empty",
+      "header",
+      "public",
+      "repeated"
+    ],
+    "B3:expert": [
+      "generated-hide",
+      "header",
+      "legacy-disguise-hide",
+      "legacy-restore-hide",
+      "public",
+      "restore-hide",
+      "word-choice",
+      "word-edit"
+    ],
+    "B3:workbench": [
+      "empty",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "share-hide",
+      "word-choice",
+      "word-edit"
+    ],
+    "B3:watch-only": [
+      "automatic-idle",
+      "header",
+      "public",
+      "removed"
+    ],
+    "B4:expert": [
+      "disabled",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "word-choice",
+      "word-edit"
+    ],
+    "B4:workbench": [
+      "automatic-idle",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "replaced",
+      "rerouted",
+      "word-choice",
+      "word-edit"
+    ],
+    "B4:watch-only": [
+      "empty",
+      "header",
+      "public"
+    ]
+  },
+  "firefox": {
+    "B2:expert": [
+      "derive-then-escape",
+      "empty-after-mode-change",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "word-choice",
+      "word-edit"
+    ],
+    "B2:workbench": [
+      "automatic-idle",
+      "derive-then-escape",
+      "disabled",
+      "empty-after-mode-change",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "removed",
+      "word-choice",
+      "word-edit"
+    ],
+    "B2:watch-only": [
+      "header",
+      "public",
+      "repeated"
+    ],
+    "B3:expert": [
+      "generated-hide",
+      "header",
+      "legacy-disguise-hide",
+      "legacy-restore-hide",
+      "public",
+      "replaced",
+      "restore-hide",
+      "word-choice",
+      "word-edit"
+    ],
+    "B3:workbench": [
+      "derive-then-escape",
+      "empty",
+      "empty-after-mode-change",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "reconstructed-hide",
+      "removed",
+      "repeated",
+      "rerouted",
+      "restore-hide",
+      "word-choice",
+      "word-edit"
+    ],
+    "B3:watch-only": [
+      "header",
+      "public"
+    ],
+    "B4:expert": [
+      "disabled",
+      "empty",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "reconstructed-hide",
+      "word-choice",
+      "word-edit"
+    ],
+    "B4:workbench": [
+      "automatic-idle",
+      "header",
+      "legacy-restore-hide",
+      "public",
+      "word-choice",
+      "word-edit"
+    ],
+    "B4:watch-only": [
+      "header",
+      "public"
+    ]
+  }
+}

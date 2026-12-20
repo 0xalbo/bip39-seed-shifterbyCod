@@ -1,0 +1,7 @@
+{
+  "checks": 1,
+  "passed": [
+    "Deep link, 50-face public example, 12-word fingerprint, unchanged URL and clear"
+  ],
+  "expert_sha256": "8b19fe263dc6153c15d954d5581a65376fc232db68a2fb6fdfb2b96546eb0fc4"
+}

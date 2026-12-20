@@ -1,0 +1,41 @@
+{
+ "engine": "chromium",
+ "offline": true,
+ "proxyGuard": false,
+ "phase": "pilot",
+ "external": 0,
+ "sockets": 0,
+ "errors": 0,
+ "rows": [
+  {
+   "ed": "B3",
+   "form": "expert",
+   "checks": {},
+   "cases": [],
+   "sha256": "26e7aba3daffc2779ded5262adfd3ee15156081f95b7078d9754927a2a6dd6c1",
+   "start": {
+    "body": true,
+    "inDialog": false,
+    "named": false,
+    "usable": false
+   },
+   "info": {
+    "buttons": [
+     "session",
+     "hide",
+     "clear",
+     "extend",
+     "combine"
+    ],
+    "fault": true,
+    "shown": false
+   },
+   "interrupted": {
+    "stage": "original",
+    "type": "TimeoutError",
+    "line": 140
+   }
+  }
+ ],
+ "version": "153.0.8010.12"
+}

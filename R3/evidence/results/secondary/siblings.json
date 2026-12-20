@@ -1,0 +1,26 @@
+{
+  "collection": "18d93031b8293e797d63eb1a5d79131f5a497c39881b7848160c5ec0f1d0e728",
+  "editions": {
+    "B2": {
+      "filename": "Seed-Shifter-B2-Classic-R3.zip",
+      "nested": "B2/Classic.zip",
+      "identical": true,
+      "sha256": "4484a5e4142712be683686f2d7dc0881455e81f132cc2653a21f7f99791254b6",
+      "members": 84
+    },
+    "B3": {
+      "filename": "Seed-Shifter-B3-Lite-R3.zip",
+      "nested": "B3/Lite.zip",
+      "identical": true,
+      "sha256": "419cb75519465f1543b760eade0a4e15da344f00ea026b546b4144296166044c",
+      "members": 84
+    },
+    "B4": {
+      "filename": "Seed-Shifter-B4-Pro-R3.zip",
+      "nested": "B4/Pro.zip",
+      "identical": true,
+      "sha256": "f83e73f5887a53ef8e24cb4e82156ba63e45b5ac3e6146161bb6367c94a144fa",
+      "members": 84
+    }
+  }
+}

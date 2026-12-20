@@ -1,0 +1,72 @@
+{
+  "kind": "Developer checks of blank Windows templates only",
+  "templates": {
+    "COVERAGE": {
+      "prefix": 361,
+      "added": 42,
+      "rows": 403,
+      "sha256": "8f4cd7e1b2f8d824187b4a4a9cee4d8967a46e8ef97ee8a1ef03125cbf935fe0"
+    },
+    "NARRATOR": {
+      "prefix": 298,
+      "added": 276,
+      "rows": 574,
+      "sha256": "0a0ede312ba000ef05fbf4f1d3369cef300dafd1b5b7ba43de3059dce696908e"
+    },
+    "PRESENTATION": {
+      "prefix": 1102,
+      "added": 512,
+      "rows": 1614,
+      "sha256": "bd464a79016d3c9f8c8305cbaaaca1ebc58b44cf89cc99fd63168e079dab0707"
+    },
+    "NETWORK": {
+      "prefix": 80,
+      "added": 56,
+      "rows": 136,
+      "sha256": "f354e8c540f8fe4be01c57ca329ec7111a0e83dcd6edf56bc78424738d3cb104"
+    }
+  },
+  "probes": {
+    "COVERAGE keeps original prefix": true,
+    "COVERAGE row count": true,
+    "COVERAGE unique rows": true,
+    "COVERAGE blank": true,
+    "editions": true,
+    "browsers": true,
+    "groups": true,
+    "new groups": true,
+    "first 391 unchanged": true,
+    "NARRATOR keeps original prefix": true,
+    "NARRATOR row count": true,
+    "NARRATOR unique rows": true,
+    "NARRATOR blank": true,
+    "PRESENTATION keeps original prefix": true,
+    "PRESENTATION row count": true,
+    "PRESENTATION unique rows": true,
+    "PRESENTATION blank": true,
+    "NETWORK keeps original prefix": true,
+    "NETWORK row count": true,
+    "NETWORK unique rows": true,
+    "NETWORK blank": true,
+    "blank sheet reconciliation": true,
+    "blank sheet refused as submission": true,
+    "complete synthetic rows and repeat counting": true,
+    "UTF-8 BOM and final empty column": true,
+    "missing row": true,
+    "extra row": true,
+    "reordered rows": true,
+    "duplicate row": true,
+    "changed assignment": true,
+    "duplicate ID": true,
+    "bad status": true,
+    "missing ID": true,
+    "unknown repeat outcome": true,
+    "wrong delimiter in repeat": true,
+    "control character": true,
+    "formula": true,
+    "blank observation": true,
+    "trailing column": true,
+    "invalid UTF-8": true,
+    "template changed": true
+  }
+}

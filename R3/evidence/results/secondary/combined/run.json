@@ -1,0 +1,63 @@
+{
+  "layout": "combined",
+  "bind": {
+    "combined": "18d93031b8293e797d63eb1a5d79131f5a497c39881b7848160c5ec0f1d0e728",
+    "editions": {
+      "B2": "4484a5e4142712be683686f2d7dc0881455e81f132cc2653a21f7f99791254b6",
+      "B3": "419cb75519465f1543b760eade0a4e15da344f00ea026b546b4144296166044c",
+      "B4": "f83e73f5887a53ef8e24cb4e82156ba63e45b5ac3e6146161bb6367c94a144fa"
+    },
+    "html": {
+      "B2/release/expert.html": "60be4d4f81bab089d6067c8c4c2677fa5aa814a2a32d903b73faaf8f1603fe74",
+      "B2/release/workbench.html": "99387cb956de9da3cecb354a1904fe4e1aef48e47b5cefbd913391c06824ffee",
+      "B3/release/expert.html": "f16e15801e89edd7a22340192c9474c28255baba547b5c074cb5dcc3d76a6670",
+      "B3/release/workbench.html": "b2b81cb6e8bacb62df5b847b8e9bb8047cbc0132345e8c07a1e7f6b4d7965805",
+      "B4/release/expert.html": "8b19fe263dc6153c15d954d5581a65376fc232db68a2fb6fdfb2b96546eb0fc4",
+      "B4/release/workbench.html": "9d09e7fcf50879dc7e9dd6c1fd7b14450659cf5e088885c90734c5ebb42e070c"
+    }
+  },
+  "jobs": {
+    "physical-dice": {
+      "exit": 0,
+      "elapsedSeconds": 120.4,
+      "driverSHA256": "fb5b1d29ad8eed1440fc910398727c09679321fe52970988d15b8ce1b68ca808",
+      "captured": true
+    },
+    "options": {
+      "exit": 0,
+      "elapsedSeconds": 22.9,
+      "driverSHA256": "4c606820b07607f1e6783b9e9d5c595bde35d45ba7e9079e5450d99c2b5305b0",
+      "captured": true
+    },
+    "restore": {
+      "exit": 0,
+      "elapsedSeconds": 97.0,
+      "driverSHA256": "115f2c5e7b2fbd16d0e85ca9c34d81d990d29a2d3b26c18b221a08cf2cc4e494",
+      "captured": true
+    },
+    "known": {
+      "exit": 0,
+      "elapsedSeconds": 118.3,
+      "driverSHA256": "32acef7a52cf7f57d3e89d3a0a07cf0863e456eb7cf0b69367a3ca1f2783fff3",
+      "captured": true
+    },
+    "imports": {
+      "exit": 0,
+      "elapsedSeconds": 62.8,
+      "driverSHA256": "9f47f780291e7d4b265edcc74ae01c12b2b5d2d17d67c5df22d41423e92d8e21",
+      "captured": true
+    },
+    "races": {
+      "exit": 0,
+      "elapsedSeconds": 47.8,
+      "driverSHA256": "c2224b8a48e2a212055a8555ec571f179dcc020d69e10097bf204b2009645f31",
+      "captured": true
+    },
+    "notation": {
+      "exit": 0,
+      "elapsedSeconds": 16.3,
+      "driverSHA256": "0516092bf16188a192572e22470975bc0a14e0a609867346bf9f1e3cb072800d",
+      "captured": true
+    }
+  }
+}

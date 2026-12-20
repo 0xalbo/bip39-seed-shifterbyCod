@@ -1,0 +1,63 @@
+{
+  "mode": "targeted",
+  "engine": "chromium",
+  "hashes": {
+    "index.html": "dc4a910acc5654a5eaf00501f90df7268121b0ba15b9a35fccc7471254a2fc4e",
+    "B3/index.html": "a7b47e6edd400cfc02a31c5c7a3310c5046462322b450cae4aad706ebfd008cf",
+    "B4/index.html": "2d17fd780455c222ffa374a9e11ecabeadd4752fc0587713533393c105deb8bf",
+    "B2/index.html": "c01a13257797dc1c38e5142f84cd3896b35d47d34fead48e3732a34dc6b3e386",
+    "B3/release/watch-only.html": "469c4d5f77ada957a0f608b3f88fe6922d254b545f5deed1d7065fe165517e08",
+    "B3/release/recovery-card.html": "82157ccae5b90690a70abce7e09383e2f95224e4308d74d1cf07fd7b028dc35c",
+    "B3/release/workbench.html": "cf48f0e3ff45dbd727c45cf0a7c2729e3ef18f9d9d9193054a77655a67fa2f83",
+    "B3/release/wallet-record.html": "ad3e792187e6e5b22b67dbd8ad88419b04b91e4f133d8c3e4230c6deecbf4c1f",
+    "B3/release/expert.html": "26e7aba3daffc2779ded5262adfd3ee15156081f95b7078d9754927a2a6dd6c1",
+    "B4/release/watch-only.html": "0517505f610ba9f0b07d724106e7f3f82ccabd191db7a648591fa04104dbcc9b",
+    "B4/release/recovery-card.html": "1af58e9dc2327cf227cc6fe2cdefe96418e9f467e69c10a49403589443bb3d16",
+    "B4/release/workbench.html": "b928fd50964cf0a69746524ec9f99ad325389a18d3055304b22b043dcbe0dca6",
+    "B4/release/wallet-record.html": "bca873ddc884e45870955e9bdd860e393cddc3e0fe6cb2b60d87d1cd6152a69c",
+    "B4/release/expert.html": "ac9f1e7b6ae68ede57ca40a62771a214dbbec1629611526821b3f81527f5364c",
+    "B2/release/watch-only.html": "2f23ae57b6ff5a584816a0850267a567d06fe74865e472118745c6afaa0e4494",
+    "B2/release/recovery-card.html": "bcf8c0bc796e03cdfcde45d35278a610192e80cf5dd46308a585d6f68daa4530",
+    "B2/release/workbench.html": "9cfa6d3ca39ae67ef393f6fabe90910f203e9338b844be6b49134b69da4e638a",
+    "B2/release/wallet-record.html": "28e6243f561904b24e0662e5f9b94a5ab6edbe075c2010b39015ae0e53d11fcf",
+    "B2/release/expert.html": "81a1037237dd2165b09800e9e8e11daebc6f5977291a10f31560025e81683f10"
+  },
+  "attempts": [
+    {
+      "driver": "digital",
+      "exit": 0
+    },
+    {
+      "driver": "pc05",
+      "exit": 0
+    },
+    {
+      "driver": "imports",
+      "exit": 0
+    },
+    {
+      "driver": "dice",
+      "exit": 0
+    },
+    {
+      "driver": "shift",
+      "exit": 0
+    },
+    {
+      "driver": "roll",
+      "exit": 0
+    },
+    {
+      "driver": "split",
+      "exit": 0
+    },
+    {
+      "driver": "pairs",
+      "exit": 0,
+      "elapsedSeconds": 81.99
+    }
+  ],
+  "inputsUnchanged": true,
+  "wordListMatches": true,
+  "note": "Targeted harness calls were started directly, except the additional pair driver. HTML hashes matched the independently copied pairing scratch tree. This intermediate candidate predates the final physical and hybrid disclosure deadline correction. Excluded from final assignment counts."
+}

@@ -1,0 +1,664 @@
+{
+  "acorn": "8.18.0",
+  "files": {
+    "index.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [],
+      "functions": 25,
+      "flagged": {},
+      "review": {
+        "location": 7,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1,
+        "hash": 3
+      },
+      "controls": {
+        "Wallet Lab": 11,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 1,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    },
+    "B2/index.html": {
+      "scripts": 1,
+      "styles": 1,
+      "workers": [],
+      "functions": 8,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1
+      },
+      "controls": {
+        "Wallet Lab": 2,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    },
+    "B2/release/expert.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "eadb1451085091c74b1ae5a183064f5ec0afd1c9f08874c27ff0472462845ca5"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "717a8a930b215c6f8f82cbd6336e340e24b97be702ec4c35a89ab61f5fdddcc4"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "86f76df0b93d52888ee057fd3b3a31670414b122142fe7a08cd28b2d77a5eba7"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "4f593e5c7c675f0e2dc2b2b12cf7605b5f9e9a4bccb5853927325fa1b512e119"
+        }
+      ],
+      "functions": 4394,
+      "flagged": {},
+      "review": {
+        "location": 26,
+        "search": 4,
+        "history": 4,
+        "replaceState": 2,
+        "hash": 109,
+        "pushState": 1,
+        "terminate": 4,
+        "createObjectURL": 6,
+        "postMessage": 18,
+        "Blob": 8,
+        "Worker": 4,
+        "revokeObjectURL": 6,
+        "download": 2,
+        "print": 1,
+        "mediaDevices": 4,
+        "serial": 5,
+        "clipboard": 2,
+        "writeText": 2,
+        "hid": 1,
+        "usb": 1
+      },
+      "controls": {
+        "Wallet Lab": 9,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 4,
+        "Sign transaction": 0,
+        "Read QR code": 1,
+        "Show public key QR": 1
+      }
+    },
+    "B2/release/workbench.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "5851701ed06aa3de9b21b7aa90914c148da353b213efe643880f22bf40d7cfbe"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "717a8a930b215c6f8f82cbd6336e340e24b97be702ec4c35a89ab61f5fdddcc4"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "86f76df0b93d52888ee057fd3b3a31670414b122142fe7a08cd28b2d77a5eba7"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "55193198c8a2cdfe7361d856539b59634643c063caa6acabe8f289e31edce928"
+        }
+      ],
+      "functions": 4367,
+      "flagged": {},
+      "review": {
+        "location": 26,
+        "search": 4,
+        "history": 4,
+        "replaceState": 2,
+        "hash": 107,
+        "pushState": 1,
+        "terminate": 4,
+        "createObjectURL": 6,
+        "postMessage": 18,
+        "Blob": 8,
+        "Worker": 4,
+        "revokeObjectURL": 6,
+        "download": 2,
+        "print": 1,
+        "mediaDevices": 4,
+        "serial": 5,
+        "clipboard": 2,
+        "writeText": 2,
+        "hid": 1,
+        "usb": 1
+      },
+      "controls": {
+        "Wallet Lab": 10,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 3,
+        "Sign transaction": 0,
+        "Read QR code": 1,
+        "Show public key QR": 1
+      }
+    },
+    "B2/release/watch-only.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [
+        {
+          "kind": "Literal",
+          "sha256": "8c4ee1f50bfe89f05e883b24f5e12d730b695d459581d50526ce4ba45f22fe41"
+        }
+      ],
+      "functions": 1524,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1,
+        "terminate": 1,
+        "createObjectURL": 2,
+        "hash": 78,
+        "postMessage": 3,
+        "Blob": 2,
+        "Worker": 1,
+        "revokeObjectURL": 2,
+        "download": 1
+      },
+      "controls": {
+        "Wallet Lab": 1,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 1
+      }
+    },
+    "B2/release/wallet-record.html": {
+      "scripts": 1,
+      "styles": 1,
+      "workers": [],
+      "functions": 8,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    },
+    "B2/release/recovery-card.html": {
+      "scripts": 1,
+      "styles": 1,
+      "workers": [],
+      "functions": 8,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    },
+    "B3/index.html": {
+      "scripts": 1,
+      "styles": 1,
+      "workers": [],
+      "functions": 8,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 1,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    },
+    "B3/release/expert.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "eadb1451085091c74b1ae5a183064f5ec0afd1c9f08874c27ff0472462845ca5"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "717a8a930b215c6f8f82cbd6336e340e24b97be702ec4c35a89ab61f5fdddcc4"
+        }
+      ],
+      "functions": 2355,
+      "flagged": {},
+      "review": {
+        "location": 9,
+        "search": 4,
+        "history": 4,
+        "replaceState": 2,
+        "hash": 83,
+        "pushState": 1,
+        "terminate": 2,
+        "createObjectURL": 3,
+        "postMessage": 10,
+        "Blob": 4,
+        "Worker": 2,
+        "revokeObjectURL": 3,
+        "download": 1,
+        "print": 1,
+        "mediaDevices": 2,
+        "serial": 5,
+        "clipboard": 2,
+        "writeText": 2
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 1,
+        "Sign transaction": 0,
+        "Read QR code": 1,
+        "Show public key QR": 1
+      }
+    },
+    "B3/release/workbench.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "5851701ed06aa3de9b21b7aa90914c148da353b213efe643880f22bf40d7cfbe"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "717a8a930b215c6f8f82cbd6336e340e24b97be702ec4c35a89ab61f5fdddcc4"
+        }
+      ],
+      "functions": 2341,
+      "flagged": {},
+      "review": {
+        "location": 9,
+        "search": 4,
+        "history": 4,
+        "replaceState": 2,
+        "hash": 83,
+        "pushState": 1,
+        "terminate": 2,
+        "createObjectURL": 3,
+        "postMessage": 10,
+        "Blob": 4,
+        "Worker": 2,
+        "revokeObjectURL": 3,
+        "download": 1,
+        "print": 1,
+        "mediaDevices": 2,
+        "serial": 5,
+        "clipboard": 2,
+        "writeText": 2
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 1,
+        "Sign transaction": 0,
+        "Read QR code": 1,
+        "Show public key QR": 1
+      }
+    },
+    "B3/release/watch-only.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [
+        {
+          "kind": "Literal",
+          "sha256": "8c4ee1f50bfe89f05e883b24f5e12d730b695d459581d50526ce4ba45f22fe41"
+        }
+      ],
+      "functions": 1524,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1,
+        "terminate": 1,
+        "createObjectURL": 2,
+        "hash": 78,
+        "postMessage": 3,
+        "Blob": 2,
+        "Worker": 1,
+        "revokeObjectURL": 2,
+        "download": 1
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 1
+      }
+    },
+    "B3/release/wallet-record.html": {
+      "scripts": 1,
+      "styles": 1,
+      "workers": [],
+      "functions": 8,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    },
+    "B3/release/recovery-card.html": {
+      "scripts": 1,
+      "styles": 1,
+      "workers": [],
+      "functions": 8,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    },
+    "B4/index.html": {
+      "scripts": 1,
+      "styles": 1,
+      "workers": [],
+      "functions": 8,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1
+      },
+      "controls": {
+        "Wallet Lab": 2,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    },
+    "B4/release/expert.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "eadb1451085091c74b1ae5a183064f5ec0afd1c9f08874c27ff0472462845ca5"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "717a8a930b215c6f8f82cbd6336e340e24b97be702ec4c35a89ab61f5fdddcc4"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "86f76df0b93d52888ee057fd3b3a31670414b122142fe7a08cd28b2d77a5eba7"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "4f593e5c7c675f0e2dc2b2b12cf7605b5f9e9a4bccb5853927325fa1b512e119"
+        }
+      ],
+      "functions": 4477,
+      "flagged": {},
+      "review": {
+        "location": 26,
+        "search": 4,
+        "history": 4,
+        "replaceState": 2,
+        "hash": 112,
+        "pushState": 1,
+        "terminate": 4,
+        "createObjectURL": 6,
+        "postMessage": 18,
+        "Blob": 8,
+        "Worker": 4,
+        "revokeObjectURL": 6,
+        "download": 2,
+        "print": 1,
+        "mediaDevices": 4,
+        "serial": 5,
+        "clipboard": 2,
+        "writeText": 2,
+        "hid": 1,
+        "usb": 1
+      },
+      "controls": {
+        "Wallet Lab": 9,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 4,
+        "Sign transaction": 0,
+        "Read QR code": 1,
+        "Show public key QR": 1
+      }
+    },
+    "B4/release/workbench.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "5851701ed06aa3de9b21b7aa90914c148da353b213efe643880f22bf40d7cfbe"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "717a8a930b215c6f8f82cbd6336e340e24b97be702ec4c35a89ab61f5fdddcc4"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "86f76df0b93d52888ee057fd3b3a31670414b122142fe7a08cd28b2d77a5eba7"
+        },
+        {
+          "kind": "TemplateLiteral",
+          "sha256": "55193198c8a2cdfe7361d856539b59634643c063caa6acabe8f289e31edce928"
+        }
+      ],
+      "functions": 4379,
+      "flagged": {},
+      "review": {
+        "location": 26,
+        "search": 4,
+        "history": 4,
+        "replaceState": 2,
+        "hash": 107,
+        "pushState": 1,
+        "terminate": 4,
+        "createObjectURL": 6,
+        "postMessage": 18,
+        "Blob": 8,
+        "Worker": 4,
+        "revokeObjectURL": 6,
+        "download": 2,
+        "print": 1,
+        "mediaDevices": 4,
+        "serial": 5,
+        "clipboard": 2,
+        "writeText": 2,
+        "hid": 1,
+        "usb": 1
+      },
+      "controls": {
+        "Wallet Lab": 10,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 3,
+        "Sign transaction": 0,
+        "Read QR code": 1,
+        "Show public key QR": 1
+      }
+    },
+    "B4/release/watch-only.html": {
+      "scripts": 2,
+      "styles": 1,
+      "workers": [
+        {
+          "kind": "Literal",
+          "sha256": "8c4ee1f50bfe89f05e883b24f5e12d730b695d459581d50526ce4ba45f22fe41"
+        }
+      ],
+      "functions": 1524,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1,
+        "terminate": 1,
+        "createObjectURL": 2,
+        "hash": 78,
+        "postMessage": 3,
+        "Blob": 2,
+        "Worker": 1,
+        "revokeObjectURL": 2,
+        "download": 1
+      },
+      "controls": {
+        "Wallet Lab": 1,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 1
+      }
+    },
+    "B4/release/wallet-record.html": {
+      "scripts": 1,
+      "styles": 1,
+      "workers": [],
+      "functions": 8,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    },
+    "B4/release/recovery-card.html": {
+      "scripts": 1,
+      "styles": 1,
+      "workers": [],
+      "functions": 8,
+      "flagged": {},
+      "review": {
+        "location": 4,
+        "search": 4,
+        "history": 2,
+        "replaceState": 1
+      },
+      "controls": {
+        "Wallet Lab": 0,
+        "Send offline": 0,
+        "Inspect private key": 0,
+        "Inspect one private key": 0,
+        "hardware wallet": 0,
+        "Sign transaction": 0,
+        "Read QR code": 0,
+        "Show public key QR": 0
+      }
+    }
+  },
+  "totalWorkers": 23,
+  "unchangedWorkers": 23,
+  "blocks": 48,
+  "functions": 26982
+}

@@ -1,0 +1,427 @@
+{
+  "rows": [
+    {
+      "ed": "B2",
+      "form": "expert",
+      "scenario": "pending",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": null,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B2",
+      "form": "expert",
+      "scenario": "manual",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": true,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true,
+        false
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B2",
+      "form": "workbench",
+      "scenario": "pending",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": null,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B2",
+      "form": "workbench",
+      "scenario": "manual",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": true,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        false,
+        false,
+        false
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B3",
+      "form": "expert",
+      "scenario": "pending",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": null,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B3",
+      "form": "expert",
+      "scenario": "manual",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": true,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true,
+        false
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B3",
+      "form": "workbench",
+      "scenario": "pending",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": null,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B3",
+      "form": "workbench",
+      "scenario": "manual",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": true,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true,
+        false
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B4",
+      "form": "expert",
+      "scenario": "pending",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": false,
+      "faceText": false,
+      "oldVisible": false,
+      "oldManualWiped": null,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B4",
+      "form": "expert",
+      "scenario": "manual",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": false,
+      "faceText": false,
+      "oldVisible": false,
+      "oldManualWiped": true,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true,
+        false
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B4",
+      "form": "workbench",
+      "scenario": "pending",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": null,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        true,
+        true
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false
+      ]
+    },
+    {
+      "ed": "B4",
+      "form": "workbench",
+      "scenario": "manual",
+      "rejected": true,
+      "present": false,
+      "detached": true,
+      "oldText": true,
+      "faceText": true,
+      "oldVisible": false,
+      "oldManualWiped": true,
+      "documentSelected": false,
+      "axClean": true,
+      "weakLiveBeforeSettlement": [
+        false,
+        false,
+        false
+      ],
+      "absentAfterSettlement": true,
+      "weakLiveAfterSettlement": [
+        false,
+        false,
+        false
+      ],
+      "axCleanAfter": true,
+      "freshClean": true,
+      "weakLiveAfterRestart": [
+        false,
+        false,
+        false
+      ],
+      "weakLiveAfterClear": [
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "external": 0,
+  "exceptions": 0,
+  "engine": "153.0.8010.12"
+}

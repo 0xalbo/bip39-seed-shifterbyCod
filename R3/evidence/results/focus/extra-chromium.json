@@ -1,0 +1,120 @@
+{
+ "engine": "chromium",
+ "offline": true,
+ "proxyGuard": false,
+ "phase": "standalone-timing",
+ "external": 0,
+ "sockets": 0,
+ "errors": 0,
+ "rows": [
+  {
+   "ed": "B3",
+   "form": "workbench",
+   "checks": {
+    "1 word-edit button initially focused": true,
+    "2 word-edit Resume active": true,
+    "3 word-edit masked screen": true,
+    "4 word-edit focus 0": true,
+    "5 word-edit concealed 0": true,
+    "6 word-edit focus 500": true,
+    "7 word-edit concealed 500": true,
+    "8 word-edit focus 1250": true,
+    "9 word-edit concealed 1250": true,
+    "10 word-edit role and accessible action": true,
+    "11 word-edit settled focus within viewport": true,
+    "12 word-edit forward Tab": true,
+    "13 word-edit reverse Tab": true,
+    "14 word-edit no disclosure on traversal": true,
+    "15 word-edit no hidden button focus": true,
+    "16 word-edit concealed controls absent": true,
+    "17 word-edit all requested cases": true
+   },
+   "cases": [
+    {
+     "label": "word-edit",
+     "samples": [
+      {
+       "at": 6,
+       "role": "button",
+       "id": "show-draft",
+       "body": false,
+       "usable": true,
+       "named": true,
+       "onScreen": true,
+       "center": true,
+       "inDialog": false,
+       "close": false,
+       "resume": false,
+       "header": false
+      },
+      {
+       "at": 583,
+       "role": "button",
+       "id": "show-draft",
+       "body": false,
+       "usable": true,
+       "named": true,
+       "onScreen": true,
+       "center": true,
+       "inDialog": false,
+       "close": false,
+       "resume": false,
+       "header": false
+      },
+      {
+       "at": 1262,
+       "role": "button",
+       "id": "show-draft",
+       "body": false,
+       "usable": true,
+       "named": true,
+       "onScreen": true,
+       "center": true,
+       "inDialog": false,
+       "close": false,
+       "resume": false,
+       "header": false
+      }
+     ],
+     "next": {
+      "role": "input",
+      "id": "other",
+      "body": false,
+      "usable": true,
+      "named": true,
+      "onScreen": true,
+      "center": true,
+      "inDialog": false,
+      "close": false,
+      "resume": false,
+      "header": false
+     },
+     "returned": true,
+     "previous": {
+      "role": "button",
+      "id": "other",
+      "body": false,
+      "usable": true,
+      "named": true,
+      "onScreen": true,
+      "center": true,
+      "inDialog": false,
+      "close": false,
+      "resume": false,
+      "header": false
+     },
+     "back": true
+    }
+   ],
+   "sha256": "b2b81cb6e8bacb62df5b847b8e9bb8047cbc0132345e8c07a1e7f6b4d7965805",
+   "start": {
+    "body": true,
+    "inDialog": false,
+    "named": false,
+    "usable": false
+   },
+   "complete": true
+  }
+ ],
+ "version": "153.0.8010.12"
+}

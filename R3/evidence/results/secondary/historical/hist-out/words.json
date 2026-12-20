@@ -1,0 +1,85 @@
+{
+  "zip_sha256": "18d93031b8293e797d63eb1a5d79131f5a497c39881b7848160c5ec0f1d0e728",
+  "word_list_sha256": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+  "checks": 48,
+  "pages": {
+    "B2/release/workbench.html": {
+      "sha256": "99387cb956de9da3cecb354a1904fe4e1aef48e47b5cefbd913391c06824ffee",
+      "passed": [
+        "defaults",
+        "lengths",
+        "prefix",
+        "paste and correction",
+        "checksum",
+        "edition case rules, whitespace, and invalidation",
+        "format isolation",
+        "clear and routing"
+      ]
+    },
+    "B2/release/expert.html": {
+      "sha256": "60be4d4f81bab089d6067c8c4c2677fa5aa814a2a32d903b73faaf8f1603fe74",
+      "passed": [
+        "defaults",
+        "lengths",
+        "prefix",
+        "paste and correction",
+        "checksum",
+        "edition case rules, whitespace, and invalidation",
+        "format isolation",
+        "clear and routing"
+      ]
+    },
+    "B3/release/workbench.html": {
+      "sha256": "b2b81cb6e8bacb62df5b847b8e9bb8047cbc0132345e8c07a1e7f6b4d7965805",
+      "passed": [
+        "defaults",
+        "lengths",
+        "prefix",
+        "paste and correction",
+        "checksum",
+        "edition case rules, whitespace, and invalidation",
+        "format isolation",
+        "clear and routing"
+      ]
+    },
+    "B3/release/expert.html": {
+      "sha256": "f16e15801e89edd7a22340192c9474c28255baba547b5c074cb5dcc3d76a6670",
+      "passed": [
+        "defaults",
+        "lengths",
+        "prefix",
+        "paste and correction",
+        "checksum",
+        "edition case rules, whitespace, and invalidation",
+        "format isolation",
+        "clear and routing"
+      ]
+    },
+    "B4/release/workbench.html": {
+      "sha256": "9d09e7fcf50879dc7e9dd6c1fd7b14450659cf5e088885c90734c5ebb42e070c",
+      "passed": [
+        "defaults",
+        "lengths",
+        "prefix",
+        "paste and correction",
+        "checksum",
+        "edition case rules, whitespace, and invalidation",
+        "format isolation",
+        "clear and routing"
+      ]
+    },
+    "B4/release/expert.html": {
+      "sha256": "8b19fe263dc6153c15d954d5581a65376fc232db68a2fb6fdfb2b96546eb0fc4",
+      "passed": [
+        "defaults",
+        "lengths",
+        "prefix",
+        "paste and correction",
+        "checksum",
+        "edition case rules, whitespace, and invalidation",
+        "format isolation",
+        "clear and routing"
+      ]
+    }
+  }
+}

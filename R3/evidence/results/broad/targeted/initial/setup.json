@@ -1,0 +1,17 @@
+{
+  "phase": "targeted",
+  "attempts": [
+    {
+      "driver": "roll",
+      "status": "BLOCKED",
+      "rows": 0
+    },
+    {
+      "driver": "split",
+      "status": "BLOCKED",
+      "rows": 0
+    }
+  ],
+  "cause": "The shell resolved an executable named env in place of the intended local environment file. Neither browser launch reached an application page.",
+  "correction": "Explicit relative path to local environment file. No test expectations changed."
+}

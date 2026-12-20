@@ -1,0 +1,10 @@
+Flexible Dice R3 • Independent Windows audit
+Start here
+https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/r3-windows-audit/R3/WINDOWS-AUDITOR.md
+
+Verify application 4f197b7e4a10f761404bb6fdd7c198e1f6a76310 in 0xalbo/bip39-seed-shifterbyCod (1499285542).
+Record the separate handoff commit. Read all linked procedures.
+Run all 403 assignments for B2 Classic, B3 Lite and B4 Pro plus new investigations.
+Preserve attempts and publish one sanitized results commit on r3-windows-results.
+Use only offline disposable examples. No live wallets, devices or transactions.
+Independent verdicts pending.

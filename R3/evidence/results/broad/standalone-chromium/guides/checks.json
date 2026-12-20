@@ -1,0 +1,151 @@
+{
+  "engine": "153.0.8010.12",
+  "offline": true,
+  "printCSS": true,
+  "printablePixels": {
+    "A4": [
+      695,
+      1032
+    ],
+    "Letter": [
+      718,
+      965
+    ]
+  },
+  "requestsBlocked": 0,
+  "errors": 0,
+  "rows": [
+    {
+      "release": "Flexible-Dice",
+      "build": "B2",
+      "form": "recovery-card",
+      "edition": true,
+      "theme": true,
+      "fields": 0,
+      "sections": 4,
+      "blank": true,
+      "exampleAsExpected": true,
+      "warning": true,
+      "screen320": true,
+      "screen1280": true,
+      "A4": {
+        "ok": true,
+        "height": 745
+      },
+      "Letter": {
+        "ok": true,
+        "height": 700
+      }
+    },
+    {
+      "release": "Flexible-Dice",
+      "build": "B2",
+      "form": "wallet-record",
+      "edition": true,
+      "theme": true,
+      "fields": 0,
+      "sections": 3,
+      "blank": true,
+      "exampleAsExpected": true,
+      "warning": true,
+      "screen320": true,
+      "screen1280": true,
+      "A4": {
+        "ok": true,
+        "height": 912
+      },
+      "Letter": {
+        "ok": true,
+        "height": 912
+      }
+    },
+    {
+      "release": "Flexible-Dice",
+      "build": "B3",
+      "form": "recovery-card",
+      "edition": true,
+      "theme": true,
+      "fields": 0,
+      "sections": 4,
+      "blank": true,
+      "exampleAsExpected": true,
+      "warning": true,
+      "screen320": true,
+      "screen1280": true,
+      "A4": {
+        "ok": true,
+        "height": 912
+      },
+      "Letter": {
+        "ok": true,
+        "height": 895
+      }
+    },
+    {
+      "release": "Flexible-Dice",
+      "build": "B3",
+      "form": "wallet-record",
+      "edition": true,
+      "theme": true,
+      "fields": 0,
+      "sections": 4,
+      "blank": true,
+      "exampleAsExpected": true,
+      "warning": true,
+      "screen320": true,
+      "screen1280": true,
+      "A4": {
+        "ok": true,
+        "height": 914
+      },
+      "Letter": {
+        "ok": true,
+        "height": 914
+      }
+    },
+    {
+      "release": "Flexible-Dice",
+      "build": "B4",
+      "form": "recovery-card",
+      "edition": true,
+      "theme": true,
+      "fields": 0,
+      "sections": 4,
+      "blank": true,
+      "exampleAsExpected": true,
+      "warning": true,
+      "screen320": true,
+      "screen1280": true,
+      "A4": {
+        "ok": true,
+        "height": 912
+      },
+      "Letter": {
+        "ok": true,
+        "height": 895
+      }
+    },
+    {
+      "release": "Flexible-Dice",
+      "build": "B4",
+      "form": "wallet-record",
+      "edition": true,
+      "theme": true,
+      "fields": 0,
+      "sections": 4,
+      "blank": true,
+      "exampleAsExpected": true,
+      "warning": true,
+      "screen320": true,
+      "screen1280": true,
+      "A4": {
+        "ok": true,
+        "height": 914
+      },
+      "Letter": {
+        "ok": true,
+        "height": 914
+      }
+    }
+  ]
+}
