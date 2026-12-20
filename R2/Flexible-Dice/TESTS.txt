@@ -1,0 +1,255 @@
+Seed Shifter 2.5.0 PC | B2 Classic, B3 Lite, B4 Pro | R2 | Flexible Dice
+Experimental, unsigned developer update. Independent retest pending.
+Use offline, outside synced folders, with disposable public examples only.
+Never use actual recovery words or private keys. Do not sign, connect
+devices or fund any example. Extract to a new folder and open index.html.
+
+R2 changes in Expert and Workbench
+After Hide, use the individual controls to show a Split or Combine
+draft again. Revealed shares stay closed. Replacing rolls closes the
+old review. Digital rolls also need a fresh action after Resume.
+Anyone can resume. Clear ends the session. Browser memory, clipboard
+and saved files are outside this screen cover.
+
+Earlier R1 changes in Expert and Workbench
+PC-01   A failed file import preserves existing rolls. Review your entries.
+        Choose Keep current entries, edit a field or load a valid file.
+PC-04   A UTF-8 .txt file may begin with one byte order mark.
+PC-05   Closing a full-secret QR or hiding the screen covers disclosures.
+        Resume is available to anyone. Clear the session before leaving.
+PC-07   Signed shifts use a normal hyphen for minus. A value is required.
+
+
+R2 is built from the published Flexible Dice R1 distribution.
+The independent R1 Windows audit held all three editions for changes.
+R2 addresses the two shared display findings and corrects Classic's
+instructions for retrying a failed reference comparison. Consult the R2
+report for developer test evidence and outstanding Windows checks.
+R2 has no independent approval. Historical results below apply only to
+their original packages.
+
+R1 developer checks cover original archive integrity, local links, inline
+script and style hashes, roll imports, recovery, masking, signed shifts,
+address and word-list references, shares, themes and layout. See the R1
+evidence download for exact test counts, limitations and SHA-256 records.
+This is a patch to the packaged application. Original development source
+and native Windows verification remain unavailable.
+
+Historical notes from the input package follow. Earlier statements about
+which apps changed and old test results apply to their original versions.
+
+Seed Shifter | Flexible dice | B4 Pro Expert
+Experimental and unsigned. Practise offline with disposable public examples only.
+Never enter real wallet material, connect devices, sign or broadcast.
+
+Extract to a separate local folder outside sync and go offline. Open
+B4/release/expert.html in the collection or release/expert.html in Pro.
+In Create a wallet choose Physical six-sided dice or Digital dice.
+Choose the original conversion method. You can keep rolling after any count.
+Digital additions use a fresh draw, with up to 10,000 per click. Repeat to
+append more. Physical entries accept digits 1-6, spaces, tabs and newlines.
+Text file import accepts up to 1 MiB. Type or paste longer records.
+
+The live warning compares the number of rolls with the selected word count.
+For 12, 15, 18, 21 and 24 words, aim for at least 50, 62, 75, 87 and 100
+independent fair rolls, respectively. A count cannot certify randomness.
+The original 99-roll, 24-word SeedSigner / COLDCARD practice case is
+preserved with a warning. Original base-6 sampling can reject a whole batch.
+
+If there are too few rolls for the requested method, a separate button lets
+you mix in fresh device randomness. This changes the result. Only the words
+and any passphrase can reproduce that example. Rolls alone will not work.
+Never add, drop or invent rolls to reproduce an existing record.
+
+Hybrid and device-only modes retain their earlier behavior. B2, B3 and
+other B4 applications are unchanged. No native Windows or hardware testing,
+independent audit or approval for real-world use applies to this build.
+
+
+Earlier Dice Choice package notes
+
+Seed Shifter | B4 Pro Expert | Dice conversion choices
+Experimental, unsigned PC build. Offline practice with disposable public examples only.
+Never enter real wallet data. Never connect a device, sign, broadcast or fund examples.
+
+Unzip to a new folder outside cloud sync and disconnect from the network.
+Open B4/release/expert.html in the collection, or release/expert.html in Pro.
+In Create a wallet choose Physical six-sided dice or Digital dice. Select
+a conversion below Randomness. You can also change it on Collect rolls.
+Switching conversions preserves the rolls. Confirm the size before generating.
+Digital rolls come from the current device. Physical rolls are entered by hand.
+Hybrid mode requires an additional input and has no compatibility selector.
+
+Seed Shifter is the original default. The batch sizes are 55, 67, 80, 92
+or 105 for 12, 15, 18, 21 or 24 words. Native rejection rules still apply.
+SeedSigner / COLDCARD uses the digits as rolled for dice-only 12 or 24 words.
+Ian Coleman uses Dice [1-6] and a fixed word count, mapping each 6 to 0.
+Keystone3 BIP39 is indicated at 12 words with at least 50 rolls and 24 words
+with at least 100. These labels describe software methods at specific revisions.
+No guarantee applies to hardware, firmware versions, raw entropy or mixed modes.
+
+For earlier records use Restore & verify, then Dice rolls. Match the same
+method, complete ordered batch and word count. Never trim, pad or invent rolls.
+Check independent full addresses at the original paths. A checksum cannot
+establish wallet identity. No hardware testing or independent audit of this build.
+B2 and B3 are unchanged from the Word Check collection.
+
+
+Earlier Word Check package notes
+
+Seed Shifter | English word check | Experimental offline practice only
+
+Use only disposable public examples on a disconnected PC. Do not enter a
+real wallet backup. Do not connect devices, sign, or transact. This is an
+unsigned modification of the Dice Replay portable package. The new controls
+have no independent security audit. Previous results apply to older builds.
+
+In B2, B3 and B4, open Restore & verify and choose English mnemonic.
+An unfinished word can show up to five local matches. Choose one yourself
+or keep typing. Edit word selects the first unrecognized word for correction.
+No automatic correction. A checksum cannot tell which word was mistyped or
+prove that you opened the intended wallet. Compare known full addresses at
+their original paths. B2 and Wallet Lab require lowercase. Passphrases are
+separate free text and can change the result even if the words are correct.
+
+Also covers the original English phrase in Split backup, seed mode in
+Explore addresses and mnemonic mode in B2 and B4 Wallet Lab. Masked fields
+do not give suggestions. Dice replay, raw entropy, passphrases, shares,
+numbered legacy inputs and public keys have their own input rules.
+
+
+Earlier Dice Replay package notes
+
+Seed Shifter / B4 Expert / Dice Replay
+Experimental, unsigned practice build. Use only disposable public examples
+on a disconnected computer outside cloud sync. Never use live secrets,
+connect devices, sign or fund an example. Shared rolls or words are exposed.
+
+Open B4 Pro, choose Expert, then Restore & verify.
+1. Select Dice rolls under Format. Choose the method used originally.
+2. For Ian Coleman's Dice [1–6] with a fixed mnemonic length, choose
+   Ian Coleman · fixed length. Select the original word count. For a
+   50-roll, 12-word example, enter the 50 faces once in the original order.
+   Use digits 1 to 6. Spaces, tabs and line breaks are ignored. Other
+   characters are rejected. The input limit is 2,048 characters.
+3. Use the same BIP39 passphrase, or choose an empty passphrase only if
+   the original example had none. Match the target, network and paths.
+   Compare independent full reference addresses at those paths.
+4. Choose Verify backup. Reveal words is available in the result unless a
+   comparison failed. A valid phrase alone cannot establish wallet identity.
+
+Create also offers Ian Coleman · fixed length under Randomness for replaying
+an existing example. The existing native method is unchanged. Native dice
+replay requires a complete accepted Seed Shifter physical batch, with 55
+rolls for 12 words or 105 for 24. Hybrid needs additional device randomness.
+Do not add rolls or edit a record to fit a different method.
+
+Scope
+The compatibility rule matches Ian Coleman BIP39 v0.5.6 with Dice [1–6],
+fixed length, English, and standard BIP39 settings. Keep 1 through 5, change
+each 6 to 0, SHA-256 the resulting ASCII string, and take the first 16, 20,
+24, 28 or 32 bytes. Raw Entropy, Base 10 and custom PBKDF2 rounds are
+outside this mode. Hashing cannot add randomness. The possible weak seed
+warning uses the original converter's raw bit count, which is not an
+assessment of the randomness of a particular record.
+
+The earlier Seed Shifter conversion uses digits 0 through 5 by subtracting
+one from each face, base-six arithmetic, and rejection sampling. It remains
+separate. B2, B3 and other B4 tools retain their previous behavior.
+
+No hardware, native Windows testing, independent audit or real-funds
+approval is implied. The application does not load any third-party site.
+
+
+Earlier Practice package notes
+
+Seed Shifter 2.5.0 PC   /   Themes   /   Experimental
+Extract the whole ZIP and open index.html offline on an isolated computer.
+Use disposable public examples only. Never use real wallet data or funds.
+
+The Theme menu offers System, Light, Original light, Dark and Contrast. Original
+light brings back the illustrated edition cards on modern browsers with CSS
+subgrid. Other browsers retain the standard layout with the light palette.
+Choose a theme on the collection page and follow its local links. Each edition
+and tool also has its own menu. Only a theme name is added to page addresses.
+The browser may retain that address in history. There are no preference cookies
+or saved settings. Opening a fresh download starts in System mode.
+
+B4 Pro / Expert has a new Restore & verify action for one address at a time.
+Use only disposable public test examples. Never enter real wallet material.
+Choose Reveal private key under a standard derived address. Confirm the path
+and address in the dialog, then acknowledge the warning to see the test key.
+The existing viewer hides it after 20 seconds. Hide it immediately when done.
+This dialog also closes when the window loses focus or requests printing.
+A child key and parent extended public key can compromise an entire account.
+The browser and operating system can retain secrets. This is experimental.
+
+The added action applies only to the B4 Expert Restore route. It uses the
+existing Expert key inspector and derivation worker. It cannot inspect custom
+paths. Mismatches and unresolved checks block access. Any supplied reference
+must match exactly, including case and spacing. Omitting references leaves
+wallet identity unverified. No private keys are added to exports.
+
+B4 Expert / Create now allows a single complete Physical six-sided dice entry.
+Retyping the entire batch is still recommended to catch transcription errors.
+For practice only, leave the second field empty, read the caution and select
+Generate from first entry. Use Reveal words to review the disposable result.
+The existing exact lengths, extraction, rejection and pattern checks apply.
+Never pad a short batch or change a rejected one. Use a fresh test example.
+This procedure differs from other tools, including the Ian Coleman converter.
+
+B2, B3 and the other B4 pages are unchanged from the Themes edition. The theme
+menu uses an additional inline script whose SHA-256 is pinned in each page's
+content security policy. This copy has no independent audit, native Windows
+validation or approval for use with real funds.
+
+Earlier build notes and results follow. They apply to the redesigned input ZIP
+with SHA-256
+3e09b4379be8143142a8d585fb65ea32628333035e2a940c7e9c2c9c7c716900
+
+
+Seed Shifter 2.5.0 PC   /   Redesigned experimental copies
+
+These are the working B3 Lite, B2 Classic and B4 Pro Dice Review packages with
+the new visual design. Earlier audit reports cover earlier files. No independent
+audit, native Windows validation or real-funds approval applies to this build.
+
+Getting started
+  Extract the entire collection to a local folder outside cloud sync. Compare
+  the ZIP checksum with a separately trusted copy. Disconnect from all networks
+  and open index.html in a clean browser profile. Choose B3 Lite, then Watch
+  only and Load public BIP84 example. Choose two addresses and Explore addresses.
+  Workbench and Expert retain the dice review and copy controls. Use disposable
+  examples only. Never put real wallet data in a browser or on the clipboard.
+  Clipboard history and sync can retain data even after clearing a session.
+
+Changes
+  The application pages have new screen CSS and corresponding style hashes.
+  Workbench, Expert and Watch only retain the exact scripts, controls and
+  security policies from the Dice Review ZIPs. The launchers and printable
+  forms use revised static layouts. No setup or online assets are required.
+  The collection page retains the existing edition chooser and word list script.
+
+Developer checks
+  Each edition was tested from its packaged files in offline Chromium on Linux.
+  B3 Lite and B4 Pro each have 35 regression tests. B2 Classic has 24. The
+  extra tests on the later builds cover features and warnings that differ in
+  Classic. There are also six dice workflows per edition across Workbench and
+  Expert, covering physical, hybrid and digital rolls with a simulated clipboard.
+
+  Coverage includes both numbering systems for the entire 2,048-word English
+  list, signed shifts, address checks, public example recovery, dice conversion,
+  image-based test QR codes, keyboard navigation, session controls and menus.
+  Appearance checks cover desktop and narrow windows, light and dark themes,
+  high contrast on the working tools, and A4 and US Letter print layouts.
+
+Limits
+  Browser tests loaded packaged bytes through in-memory request routing with
+  networking disabled. The collection's local launch path was tested using
+  its existing local-mode handler. Direct file opening, the Windows clipboard,
+  physical printing and external devices were not tested. No live credentials,
+  transfers, signing or broadcasting were used. Leave Wallet Lab closed.
+
+  The original development project remains unavailable. These unsigned copies
+  are built from existing bundled HTML. A matching hash checks the bytes and
+  does not establish who published them.
