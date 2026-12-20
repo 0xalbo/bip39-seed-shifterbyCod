@@ -1,23 +1,27 @@
 # Seed Shifter · PC
 
-Practise BIP39 recovery and compare addresses using disposable public examples. **Start with B3 Lite R3.1** for offline practice. It excludes Wallet Lab, signing and hardware connections.
+Practise BIP39 recovery and compare addresses using disposable public examples. **Start with B3 Lite R3.1 D1** for offline practice. It excludes Wallet Lab, signing and hardware connections.
 
-## Latest downloads
+## Latest downloads · R3.1 Design 1 (D1)
+
+Choose **All three** for a single offline start page. Each edition has direct links to **Create**, **Restore** and **Watch only**. The private session confirmation still applies.
 
 | Edition | What’s inside | Download |
 | --- | --- | --- |
-| [B3 Lite](R3.1/Flexible-Dice/B3/) | Recovery practice, address comparisons and printable guides | **[B3 Lite R3.1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/R3.1/downloads/Seed-Shifter-B3-Lite-R3.1.zip)** |
-| [B2 Classic](R3.1/Flexible-Dice/B2/) | The classic interface and Wallet Lab | [B2 Classic R3.1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/R3.1/downloads/Seed-Shifter-B2-Classic-R3.1.zip) |
-| [B4 Pro](R3.1/Flexible-Dice/B4/) | Flexible dice in Expert, recovery tools and Wallet Lab | [B4 Pro R3.1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/R3.1/downloads/Seed-Shifter-B4-Pro-R3.1.zip) |
-| [All three editions](R3.1/Flexible-Dice/) | Offline edition chooser, all three apps and individual ZIPs | **[All three R3.1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/R3.1/downloads/Seed-Shifter-Flexible-Dice-R3.1-All.zip)** |
+| [B3 Lite](R3.1-D1/Flexible-Dice/B3/) | Recovery practice, address comparisons and printable guides | **[B3 Lite R3.1 D1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/28e087c029b7abfad1098dd1f5be8ecaf200eb9d/R3.1-D1/downloads/Seed-Shifter-B3-Lite-R3.1-Design-1.zip)** |
+| [B2 Classic](R3.1-D1/Flexible-Dice/B2/) | Classic recovery tools and Wallet Lab | [B2 Classic R3.1 D1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/28e087c029b7abfad1098dd1f5be8ecaf200eb9d/R3.1-D1/downloads/Seed-Shifter-B2-Classic-R3.1-Design-1.zip) |
+| [B4 Pro](R3.1-D1/Flexible-Dice/B4/) | Flexible dice in Expert, recovery tools and Wallet Lab | [B4 Pro R3.1 D1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/28e087c029b7abfad1098dd1f5be8ecaf200eb9d/R3.1-D1/downloads/Seed-Shifter-B4-Pro-R3.1-Design-1.zip) |
+| [All three editions](R3.1-D1/Flexible-Dice/) | Offline edition chooser, all three apps and individual ZIPs | **[All three R3.1 D1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/28e087c029b7abfad1098dd1f5be8ecaf200eb9d/R3.1-D1/downloads/Seed-Shifter-R3.1-Design-1-All.zip)** |
 
 **Experimental and unsigned.** Use the ZIPs above on a disconnected PC. Never enter real wallet data, private keys or recovery phrases. Leave Wallet Lab and private key inspection closed. Do not sign, connect hardware wallets, fund examples or broadcast. Word shifting is reversible and provides no encryption.
 
-1. Compare the ZIP with [SHA-256 checksums for all five downloads](SHA256SUMS.txt). Extract the entire ZIP into a fresh local folder outside cloud sync.
-2. Disconnect from the internet. Open `index.html` in a clean browser profile without extensions or sync. Check that the title shows **R3.1**.
+1. Compare the ZIP with [D1 SHA-256 checksums](R3.1-D1/downloads/SHA256SUMS.txt). Extract the entire ZIP into a fresh local folder outside cloud sync.
+2. Disconnect from the internet. Open `index.html` in a clean browser profile without extensions or sync. Look for **R3.1 D1** on the opening screen.
 3. Choose **Watch only** and load the public BIP84 example. Clear the session when finished.
 
-If you downloaded the whole repository, open [R3.1/Flexible-Dice/index.html](R3.1/Flexible-Dice/index.html) after extraction. The top-level `index.html`, `B2`, `B3` and `B4` retain the [earlier PC editions](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/0b140ccd0645473d56a5e8ca503342ff9831cfe7).
+If you downloaded the whole repository, open [R3.1-D1/Flexible-Dice/index.html](R3.1-D1/Flexible-Dice/index.html) after extraction.
+
+**Original R3.1** · [Download the original ZIPs](R3.1/downloads/) or [browse the original files](R3.1/Flexible-Dice/). The top-level `index.html`, `B2`, `B3` and `B4` retain the [earlier PC editions](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/0b140ccd0645473d56a5e8ca503342ff9831cfe7).
 
 ### Ethereum Broadcaster 0.1.1 · separate download
 
@@ -27,6 +31,10 @@ If you downloaded the whole repository, open [R3.1/Flexible-Dice/index.html](R3.
 
 ## What changed
 
+**Design 1** gives each edition a shorter path to common tasks. Create shows word count and randomness options before wallet settings. The wallet calculations and recovery methods are unchanged.
+
+### R3.1 and Broadcaster 0.1.1
+
 - **Hybrid dice.** Review, copy and result screens explain that device randomness also contributes. Rolls alone cannot restore this wallet. Keep the generated words and any passphrase separately.
 - **Restore.** After switching tabs, focus can return to the Show button while the input stays concealed. A newer focus choice takes priority.
 - **Broadcaster.** A delayed clipboard response can no longer report success or failure for an older result or copy request.
@@ -35,10 +43,10 @@ The broadcaster still rejects a synthetic 32-byte legacy transaction because tha
 
 ## Verify the files
 
-Use Windows PowerShell in the download folder, substituting the filename you downloaded.
+Use Windows PowerShell in your download folder with the filename you downloaded. Compare the result with the matching entry in [SHA-256 checksums for all downloads](SHA256SUMS.txt).
 
 ```powershell
-Get-FileHash .\Seed-Shifter-B3-Lite-R3.1.zip -Algorithm SHA256
+Get-FileHash .\Seed-Shifter-B3-Lite-R3.1-Design-1.zip -Algorithm SHA256
 ```
 
 Stop if the value differs from a separately trusted digest. A bundled checksum cannot authenticate the publisher.
@@ -57,6 +65,8 @@ Check which numbering your public example uses before entering numbers in **Lega
 The developer compared all 2,048 entries with the [BIP39 English list](https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt). The apps include the words locally.
 
 ## Testing results
+
+**R3.1 D1** passed 172 developer checks across 40 navigation paths in offline Chromium on Linux. Focused checks also covered keyboard selection, review resets and dice entry screens in Expert and Workbench. The earlier independent Windows reports do not cover D1.
 
 R3.1 received focused offline Chromium checks of hybrid notices and simulated tab returns in Expert and Workbench across all three editions. Broadcaster 0.1.1 received ten offline mock clipboard checks. The ZIP contents and hashes were checked separately. These were developer checks. No native Windows or real-funds approval is implied.
 
