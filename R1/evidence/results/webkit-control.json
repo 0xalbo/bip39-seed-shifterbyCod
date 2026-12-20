@@ -1,0 +1,44 @@
+[
+  {
+    "file": "control.html",
+    "offline": true,
+    "version": "26.6",
+    "opened": false,
+    "error": "Error",
+    "networkError": false
+  },
+  {
+    "file": "targets/Themes/index.html",
+    "offline": true,
+    "version": "26.6",
+    "opened": false,
+    "error": "Error",
+    "networkError": false
+  },
+  {
+    "file": "targets/Flexible-Dice/index.html",
+    "offline": true,
+    "version": "26.6",
+    "opened": false,
+    "error": "Error",
+    "networkError": false
+  },
+  {
+    "file": "control.html",
+    "offline": false,
+    "version": "26.6",
+    "opened": true
+  },
+  {
+    "file": "targets/Themes/index.html",
+    "offline": false,
+    "version": "26.6",
+    "opened": true
+  },
+  {
+    "file": "targets/Flexible-Dice/index.html",
+    "offline": false,
+    "version": "26.6",
+    "opened": true
+  }
+]

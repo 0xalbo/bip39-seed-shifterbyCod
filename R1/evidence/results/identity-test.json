@@ -1,0 +1,30 @@
+{
+  "cases": [
+    [
+      "Themes",
+      "All 19 pages match Themes R1",
+      22
+    ],
+    [
+      "Themes",
+      "Launcher matches Themes R1"
+    ],
+    [
+      "Flexible-Dice",
+      "All 19 pages match Flexible Dice R1",
+      22
+    ],
+    [
+      "Flexible-Dice",
+      "Launcher matches Flexible Dice R1"
+    ]
+  ],
+  "mix": {
+    "mixedRejected": true,
+    "ignored": true,
+    "emptyBlocked": true,
+    "knownSets": true
+  },
+  "faults": 0,
+  "signals": 0
+}

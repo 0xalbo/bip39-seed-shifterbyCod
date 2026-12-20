@@ -1,0 +1,142 @@
+{
+  "zip_sha256": "a41c6554b4d078de5c8ae1e8cedfd08812fc0cd9ce9750c4517489722781ad0e",
+  "checks": 34,
+  "passed": [
+    [
+      "B2/release/workbench.html",
+      "keyboard selection, narrow viewport, separate passphrase"
+    ],
+    [
+      "B2/release/workbench.html",
+      "each of 2048 dictionary entries recognized individually"
+    ],
+    [
+      "B2/release/workbench.html",
+      "hide discards suggestions"
+    ],
+    [
+      "B2/release/workbench.html",
+      "Split backup lengths and share isolation"
+    ],
+    [
+      "B2/release/workbench.html",
+      "Explore addresses masked words and public mode"
+    ],
+    [
+      "B2/release/workbench.html",
+      "Wallet Lab masked words, consent and invalid paste"
+    ],
+    [
+      "B2/release/expert.html",
+      "keyboard selection, narrow viewport, separate passphrase"
+    ],
+    [
+      "B2/release/expert.html",
+      "each of 2048 dictionary entries recognized individually"
+    ],
+    [
+      "B2/release/expert.html",
+      "hide discards suggestions"
+    ],
+    [
+      "B2/release/expert.html",
+      "Split backup lengths and share isolation"
+    ],
+    [
+      "B2/release/expert.html",
+      "Explore addresses masked words and public mode"
+    ],
+    [
+      "B2/release/expert.html",
+      "Wallet Lab masked words, consent and invalid paste"
+    ],
+    [
+      "B3/release/workbench.html",
+      "keyboard selection, narrow viewport, separate passphrase"
+    ],
+    [
+      "B3/release/workbench.html",
+      "each of 2048 dictionary entries recognized individually"
+    ],
+    [
+      "B3/release/workbench.html",
+      "hide discards suggestions"
+    ],
+    [
+      "B3/release/workbench.html",
+      "Split backup lengths and share isolation"
+    ],
+    [
+      "B3/release/workbench.html",
+      "Explore addresses masked words and public mode"
+    ],
+    [
+      "B3/release/expert.html",
+      "keyboard selection, narrow viewport, separate passphrase"
+    ],
+    [
+      "B3/release/expert.html",
+      "each of 2048 dictionary entries recognized individually"
+    ],
+    [
+      "B3/release/expert.html",
+      "hide discards suggestions"
+    ],
+    [
+      "B3/release/expert.html",
+      "Split backup lengths and share isolation"
+    ],
+    [
+      "B3/release/expert.html",
+      "Explore addresses masked words and public mode"
+    ],
+    [
+      "B4/release/workbench.html",
+      "keyboard selection, narrow viewport, separate passphrase"
+    ],
+    [
+      "B4/release/workbench.html",
+      "each of 2048 dictionary entries recognized individually"
+    ],
+    [
+      "B4/release/workbench.html",
+      "hide discards suggestions"
+    ],
+    [
+      "B4/release/workbench.html",
+      "Split backup lengths and share isolation"
+    ],
+    [
+      "B4/release/workbench.html",
+      "Explore addresses masked words and public mode"
+    ],
+    [
+      "B4/release/workbench.html",
+      "Wallet Lab masked words, consent and invalid paste"
+    ],
+    [
+      "B4/release/expert.html",
+      "keyboard selection, narrow viewport, separate passphrase"
+    ],
+    [
+      "B4/release/expert.html",
+      "each of 2048 dictionary entries recognized individually"
+    ],
+    [
+      "B4/release/expert.html",
+      "hide discards suggestions"
+    ],
+    [
+      "B4/release/expert.html",
+      "Split backup lengths and share isolation"
+    ],
+    [
+      "B4/release/expert.html",
+      "Explore addresses masked words and public mode"
+    ],
+    [
+      "B4/release/expert.html",
+      "Wallet Lab masked words, consent and invalid paste"
+    ]
+  ]
+}

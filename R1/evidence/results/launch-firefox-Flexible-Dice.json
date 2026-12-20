@@ -1,0 +1,505 @@
+{
+  "product": "firefox",
+  "version": "155.0",
+  "build": "Flexible-Dice",
+  "host": "linux",
+  "mode": "isolated file URL, browser offline emulation",
+  "external": 0,
+  "exceptions": 0,
+  "cspErrors": 0,
+  "sockets": 0,
+  "rows": [
+    {
+      "s": "index.html",
+      "sha256": "09e5e3da2b315f1cf3c36cfc441aae9f8c0a0531dd374dce6b494dd9e337e378",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 56,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 56,
+          "requested": "dark"
+        }
+      ],
+      "ms": 1194
+    },
+    {
+      "s": "B2/index.html",
+      "sha256": "3a9ef50daaaa71c5f074ce3b9b94bfe6f791b05c455d5f55dbedf74d890c2550",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 6,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 6,
+          "requested": "dark"
+        }
+      ],
+      "ms": 485
+    },
+    {
+      "s": "B2/release/workbench.html",
+      "sha256": "66fe3bac1b86dd83944a00197787c197fb9a95f4c7caf13579d986f78d290783",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 13,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 13,
+          "requested": "dark"
+        }
+      ],
+      "ms": 824
+    },
+    {
+      "s": "B2/release/watch-only.html",
+      "sha256": "14d2b4d8467975b0511d680c3f6397cf27ff147d175c48c603a11da3b71c4cc5",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 11,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 11,
+          "requested": "dark"
+        }
+      ],
+      "ms": 519
+    },
+    {
+      "s": "B2/release/expert.html",
+      "sha256": "9fec1ef214c49043c5cff8e2506a78fa7889b11117ad73895fd7773a64419c8d",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 13,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 13,
+          "requested": "dark"
+        }
+      ],
+      "ms": 687
+    },
+    {
+      "s": "B2/release/wallet-record.html",
+      "sha256": "34b7ccb17b2a8eecd19725ac2186188d5dd1789d3c2f151f35f76faaf328e7cd",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 0,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 0,
+          "requested": "dark"
+        }
+      ],
+      "ms": 445
+    },
+    {
+      "s": "B2/release/recovery-card.html",
+      "sha256": "19f57738ee75fea200cafc19382247200357b6f930f737184808d85825469fca",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 0,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 0,
+          "requested": "dark"
+        }
+      ],
+      "ms": 297
+    },
+    {
+      "s": "B3/index.html",
+      "sha256": "cbb10bbf815fe177f4034b17724624554e51fc9c8d3b4293a7ddcffa72e24c9b",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 6,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 6,
+          "requested": "dark"
+        }
+      ],
+      "ms": 269
+    },
+    {
+      "s": "B3/release/workbench.html",
+      "sha256": "23a890e02d3c24dab9e8148827d3f76fa7629d801d8055888ed42740cc8ff6ae",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 12,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 12,
+          "requested": "dark"
+        }
+      ],
+      "ms": 436
+    },
+    {
+      "s": "B3/release/watch-only.html",
+      "sha256": "80baff55aa3a92caac7c0f84173a37437fa335ecdf004622ec09d207e078f6b2",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 10,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 10,
+          "requested": "dark"
+        }
+      ],
+      "ms": 399
+    },
+    {
+      "s": "B3/release/expert.html",
+      "sha256": "73080b26205ff5d899bc86bd50497bc4d9c7bda51b20d3b71dd5d584e4109bac",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 12,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 12,
+          "requested": "dark"
+        }
+      ],
+      "ms": 470
+    },
+    {
+      "s": "B3/release/wallet-record.html",
+      "sha256": "633d82e56752e85402d7d2cf7814ebf6dd08cfae210322e1764ff99bc4a34adb",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 0,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 0,
+          "requested": "dark"
+        }
+      ],
+      "ms": 365
+    },
+    {
+      "s": "B3/release/recovery-card.html",
+      "sha256": "c27b5624bd3b680224f816bf271e38fb5e713ea01b78ab1b99f074684a61f56c",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 0,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 0,
+          "requested": "dark"
+        }
+      ],
+      "ms": 268
+    },
+    {
+      "s": "B4/index.html",
+      "sha256": "cfa521841092f44fa8eeedfb6fdc62a172f758c2327923df7859aef40ba19349",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 6,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 6,
+          "requested": "dark"
+        }
+      ],
+      "ms": 251
+    },
+    {
+      "s": "B4/release/workbench.html",
+      "sha256": "3220b9b5fce175be3159c82e533ef2bdfdee59ea6706fb7c77b0e4e2d5296f86",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 13,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 13,
+          "requested": "dark"
+        }
+      ],
+      "ms": 566
+    },
+    {
+      "s": "B4/release/watch-only.html",
+      "sha256": "38a29e9d656e3c62bb07ce8656c01e7c42b368b1fecfe27a94c3e956b4a0e5fe",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 10,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 10,
+          "requested": "dark"
+        }
+      ],
+      "ms": 506
+    },
+    {
+      "s": "B4/release/expert.html",
+      "sha256": "fc8f207c48661f865314addcceb159daf41fe78672cef81b04cd3240f8bfef0d",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 13,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 13,
+          "requested": "dark"
+        }
+      ],
+      "ms": 823
+    },
+    {
+      "s": "B4/release/wallet-record.html",
+      "sha256": "b82fd41eb52f2f1cf4841d362b2bd8bf2a118c3d6718898f2fbff04801b252ee",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 0,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 0,
+          "requested": "dark"
+        }
+      ],
+      "ms": 278
+    },
+    {
+      "s": "B4/release/recovery-card.html",
+      "sha256": "35140a935852582062268cf6929ceae150a20e7d66be6d6164ed0559b699f836",
+      "probes": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "theme": "classic",
+          "picker": "classic",
+          "words": true,
+          "items": 0,
+          "requested": "classic"
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "theme": "dark",
+          "picker": "dark",
+          "words": true,
+          "items": 0,
+          "requested": "dark"
+        }
+      ],
+      "ms": 264
+    }
+  ],
+  "trips": [
+    {
+      "id": "B2",
+      "edition": true,
+      "expert": true
+    },
+    {
+      "id": "B3",
+      "edition": true,
+      "expert": true
+    },
+    {
+      "id": "B4",
+      "edition": true,
+      "expert": true
+    }
+  ]
+}

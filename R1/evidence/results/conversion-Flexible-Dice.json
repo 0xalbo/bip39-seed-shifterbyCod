@@ -1,0 +1,342 @@
+{
+  "release": "Flexible-Dice",
+  "product": "Chromium",
+  "version": "153.0.8010.12",
+  "external": 0,
+  "errors": 0,
+  "results": [
+    {
+      "edition": "B2",
+      "page": "expert",
+      "bits": 128,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B2",
+      "page": "expert",
+      "bits": 160,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B2",
+      "page": "expert",
+      "bits": 192,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B2",
+      "page": "expert",
+      "bits": 224,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B2",
+      "page": "expert",
+      "bits": 256,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B2",
+      "page": "workbench",
+      "bits": 128,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B2",
+      "page": "workbench",
+      "bits": 160,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B2",
+      "page": "workbench",
+      "bits": 192,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B2",
+      "page": "workbench",
+      "bits": 224,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B2",
+      "page": "workbench",
+      "bits": 256,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "expert",
+      "bits": 128,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "expert",
+      "bits": 160,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "expert",
+      "bits": 192,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "expert",
+      "bits": 224,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "expert",
+      "bits": 256,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "workbench",
+      "bits": 128,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "workbench",
+      "bits": 160,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "workbench",
+      "bits": 192,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "workbench",
+      "bits": 224,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B3",
+      "page": "workbench",
+      "bits": 256,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 128,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 128,
+      "method": "ian",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 128,
+      "method": "literal",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 160,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 160,
+      "method": "ian",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 192,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 192,
+      "method": "ian",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 224,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 224,
+      "method": "ian",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 256,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 256,
+      "method": "ian",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "bits": 256,
+      "method": "literal",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "workbench",
+      "bits": 128,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "workbench",
+      "bits": 160,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "workbench",
+      "bits": 192,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "workbench",
+      "bits": 224,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    },
+    {
+      "edition": "B4",
+      "page": "workbench",
+      "bits": 256,
+      "method": "seed",
+      "hidden": true,
+      "matches": true,
+      "cleared": true
+    }
+  ]
+}

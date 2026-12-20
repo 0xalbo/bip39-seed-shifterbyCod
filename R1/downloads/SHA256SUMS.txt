@@ -1,0 +1,8 @@
+c920a0f4a66893630102c8b9045bd8518bf7bb12abe87e28de2b397dbf2df120  Check-Codex-R1.html
+391d4afa14b9b9828aebc798cd6a9a6420d1b78d2f976a99c117701d6068f260  Seed-Shifter-B2-Classic-R1.zip
+0ddf952ed43422b990028d14455c96db31805a8a4c887506f7a96bee6bd0badb  Seed-Shifter-B3-Lite-R1.zip
+6f012501c2afb52ebbef7ba2bd07efa987fd0a96f65f9ff5e5c2b21ee5f2f79b  Seed-Shifter-B4-Pro-R1.zip
+a41c6554b4d078de5c8ae1e8cedfd08812fc0cd9ce9750c4517489722781ad0e  Seed-Shifter-Flexible-Dice-R1-All.zip
+e6c3e913b9592fe4ebb9a720ec95b7d27992a42351a0a1f4c99b035d250b880a  Seed-Shifter-R1-Report.md
+78926e4c6031fcea1841d32ddddc8f00468da1c62267cfa282ccf4f602272f4a  Seed-Shifter-R1-Tests-and-Changes.zip
+14a94227858c7db2c3abb466562102d7f0273e1cb8fdbdd97eee8a5925573aac  Seed-Shifter-Themes-R1-All.zip

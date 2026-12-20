@@ -1,0 +1,106 @@
+{
+  "Flexible-Dice": {
+    "original": "51ae093b7d66e8f9f5f479f0587b394b5b85d773b85f8c067108f280c44abb4e",
+    "sha256": "a41c6554b4d078de5c8ae1e8cedfd08812fc0cd9ce9750c4517489722781ad0e",
+    "zipBytes": 6406096,
+    "newBuildIdentical": true,
+    "editions": {
+      "B2": {
+        "sha256": "391d4afa14b9b9828aebc798cd6a9a6420d1b78d2f976a99c117701d6068f260",
+        "bytes": 1193235,
+        "manifest": 83,
+        "equal": true,
+        "launcherAllDigests": true
+      },
+      "B3": {
+        "sha256": "0ddf952ed43422b990028d14455c96db31805a8a4c887506f7a96bee6bd0badb",
+        "bytes": 796460,
+        "manifest": 83,
+        "equal": true,
+        "launcherAllDigests": true
+      },
+      "B4": {
+        "sha256": "6f012501c2afb52ebbef7ba2bd07efa987fd0a96f65f9ff5e5c2b21ee5f2f79b",
+        "bytes": 1211677,
+        "manifest": 83,
+        "equal": true,
+        "launcherAllDigests": true
+      }
+    },
+    "changed": {
+      "B2/Classic.zip": "391d4afa14b9b9828aebc798cd6a9a6420d1b78d2f976a99c117701d6068f260",
+      "B2/SHA256SUMS": "a134d64e3be71f7d35c2529a2410d0746e355bc8f184856a3373a0cd3654bd73",
+      "B2/START-HERE.txt": "0fa2b2bf2a6d162c0515f7a9c6da3d441619c9c91564e1d3c28fe6cee45abbe0",
+      "B2/index.html": "3a9ef50daaaa71c5f074ce3b9b94bfe6f791b05c455d5f55dbedf74d890c2550",
+      "B2/release/expert.html": "9fec1ef214c49043c5cff8e2506a78fa7889b11117ad73895fd7773a64419c8d",
+      "B2/release/workbench.html": "66fe3bac1b86dd83944a00197787c197fb9a95f4c7caf13579d986f78d290783",
+      "B3/Lite.zip": "0ddf952ed43422b990028d14455c96db31805a8a4c887506f7a96bee6bd0badb",
+      "B3/SHA256SUMS": "1ad56fb790c81960e3dccf000ab0b573fd6766aa669d930d36e1f3ce6b5ae705",
+      "B3/START-HERE.txt": "4bf6cb21a2cf798d735635fec3116a4159a104d8b4a7607d6f61148f18858f91",
+      "B3/index.html": "cbb10bbf815fe177f4034b17724624554e51fc9c8d3b4293a7ddcffa72e24c9b",
+      "B3/release/expert.html": "73080b26205ff5d899bc86bd50497bc4d9c7bda51b20d3b71dd5d584e4109bac",
+      "B3/release/workbench.html": "23a890e02d3c24dab9e8148827d3f76fa7629d801d8055888ed42740cc8ff6ae",
+      "B4/Pro.zip": "6f012501c2afb52ebbef7ba2bd07efa987fd0a96f65f9ff5e5c2b21ee5f2f79b",
+      "B4/SHA256SUMS": "04cffa5df928ae23c38f3b90b5e24abb3946266935e99d91a9a8b6808a032353",
+      "B4/START-HERE.txt": "fbf2f3410a6dc0e3f0cc141ec1a0386a8f6f0661026b37a9f7ba6a404bffca06",
+      "B4/index.html": "cfa521841092f44fa8eeedfb6fdc62a172f758c2327923df7859aef40ba19349",
+      "B4/release/expert.html": "fc8f207c48661f865314addcceb159daf41fe78672cef81b04cd3240f8bfef0d",
+      "B4/release/workbench.html": "3220b9b5fce175be3159c82e533ef2bdfdee59ea6706fb7c77b0e4e2d5296f86",
+      "SHA256SUMS": "339c046f20fae592aba3fe39a711d74169f8e8a4ca6ed07e366a8e4febbb8441",
+      "TESTS.txt": "71cd5d8525fd6b386de9dd3f9d959e7b955bb1df0fb98ccd14336c81941ba666",
+      "index.html": "09e5e3da2b315f1cf3c36cfc441aae9f8c0a0531dd374dce6b494dd9e337e378"
+    }
+  },
+  "Themes": {
+    "original": "a52f08c999773821ee72640b57893ebc0fd7176a888915e5a0a96ce251d5677a",
+    "sha256": "14a94227858c7db2c3abb466562102d7f0273e1cb8fdbdd97eee8a5925573aac",
+    "zipBytes": 6347148,
+    "newBuildIdentical": true,
+    "editions": {
+      "B2": {
+        "sha256": "67b1707e0d04c202b653aacbf80d7be40a27ba8cfbec284cf3802417cd59d51d",
+        "bytes": 1188128,
+        "manifest": 83,
+        "equal": true,
+        "launcherAllDigests": true
+      },
+      "B3": {
+        "sha256": "f964cd14cce1136630d142fdf82a32a05fa58e24d0e8e5fbd4722c1b9c66f388",
+        "bytes": 791718,
+        "manifest": 83,
+        "equal": true,
+        "launcherAllDigests": true
+      },
+      "B4": {
+        "sha256": "82d04a7d56431fb002f33410ca5657a373e4f71bdc47465017337a60d3d63b74",
+        "bytes": 1193739,
+        "manifest": 83,
+        "equal": true,
+        "launcherAllDigests": true
+      }
+    },
+    "changed": {
+      "B2/Classic.zip": "67b1707e0d04c202b653aacbf80d7be40a27ba8cfbec284cf3802417cd59d51d",
+      "B2/SHA256SUMS": "927c0e37b2612f31282b96a734ca208d5c35ab22565272ce2d162bb614f56f0e",
+      "B2/START-HERE.txt": "505a93de9902546d967ef1f451333ca52da867d22b988ed9c814ac1c3cf6ad97",
+      "B2/index.html": "f37f2a114b0387f11143a1b6f17c21a1781aee81191e0ef27a6529edcf1ab6c3",
+      "B2/release/expert.html": "37b0d32f6ee8806aabc78c442ba60e80eeb3a3f102fa092324526b27e5123d5e",
+      "B2/release/workbench.html": "1dec102f9edce100b61c4ee86ffb617cceb09b4ba25e03cfb81e3fe373afe6c7",
+      "B3/Lite.zip": "f964cd14cce1136630d142fdf82a32a05fa58e24d0e8e5fbd4722c1b9c66f388",
+      "B3/SHA256SUMS": "8f926d6876d0b4edfe450ed3eaf03ae7c50680a20e3a538234f66e45c3a3645a",
+      "B3/START-HERE.txt": "c2100d728be489219cf23519be434d3ffafd1bec5e2bb1a936d791f8119a0a2b",
+      "B3/index.html": "8ba845d382d2a27286041477fb37d28256007cea36241ede6828378f0d3f3186",
+      "B3/release/expert.html": "e7d2f66cb39cb2414eae902960e6765b9bb24fbd2dd15281f2288ad936778d53",
+      "B3/release/workbench.html": "67bef879488a1d52878ba741413b8ea1652b8fb14dd4f24fa320483000f267df",
+      "B4/Pro.zip": "82d04a7d56431fb002f33410ca5657a373e4f71bdc47465017337a60d3d63b74",
+      "B4/SHA256SUMS": "af78c8e5193e9532402f935d1c07ac22683adc09c5b6b1cee5999818bb7980d0",
+      "B4/START-HERE.txt": "b2ff845f6db61714d037b8fc7e2e4c79bf239988e15b37fcb46450a4a5e08ce2",
+      "B4/index.html": "d525f0c789c1ef65ebfaa529f96c11915f266975e32ce20e017388b2e47484f7",
+      "B4/release/expert.html": "b96da42b43383b9880687f2d314bb75ac3eeb1d782eaf9b1b6f08ec8b7b6a4b6",
+      "B4/release/workbench.html": "86f7290fc52c1523c0484d4208c4dbb4423d4aa027bcffabaf8978ebc265f0fb",
+      "SHA256SUMS": "4f2442570e8ef52cbe2cb4f5883e2234ebfc0c2f1fa774f44552d1719d31f2c4",
+      "TESTS.txt": "ebcbb137a49f46421c032e4dace5967d7b8fe109b46bd77d10103237fb1d5d19",
+      "index.html": "c3fde13392bffc0391e73588f59f8e25a6e212daee76610f5c3cd22b987f0ff3"
+    }
+  }
+}
