@@ -4,14 +4,20 @@ Practise BIP39 recovery and compare addresses using disposable public examples. 
 
 ## Latest downloads · R3.1 Design 1 (D1)
 
-Choose **All three** for a single offline start page. Each edition has direct links to **Create**, **Restore** and **Watch only**. The private session confirmation still applies.
+Use **All editions** to return from a tool to the chooser. Both collections have this shortcut. The individual ZIPs open just one edition.
+
+- **[Full collection with the separate Broadcaster app](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/219a4dd964defd8781a82ae5beffc5d0335878dc/R3.1-D1/downloads/Seed-Shifter-R3.1-D1-Collection.zip)**. Choose **Broadcaster** to open its local HTML file in a new tab. Only use **Try example**. No wallet data is passed to the app.
+- **[B2, B3 and B4 only](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/219a4dd964defd8781a82ae5beffc5d0335878dc/R3.1-D1/downloads/Seed-Shifter-R3.1-Design-1-All.zip)**. Choose **Broadcaster ZIP** to download the separate app from GitHub on a connected download computer. Keep the practice PC offline.
+
+The standalone ZIPs are unchanged. Collection pages add navigation and have their own checksums. Extract the entire collection into a new folder and keep its structure intact.
+
+### Standalone editions
 
 | Edition | What’s inside | Download |
 | --- | --- | --- |
 | [B3 Lite](R3.1-D1/Flexible-Dice/B3/) | Recovery practice, address comparisons and printable guides | **[B3 Lite R3.1 D1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/28e087c029b7abfad1098dd1f5be8ecaf200eb9d/R3.1-D1/downloads/Seed-Shifter-B3-Lite-R3.1-Design-1.zip)** |
 | [B2 Classic](R3.1-D1/Flexible-Dice/B2/) | Classic recovery tools and Wallet Lab | [B2 Classic R3.1 D1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/28e087c029b7abfad1098dd1f5be8ecaf200eb9d/R3.1-D1/downloads/Seed-Shifter-B2-Classic-R3.1-Design-1.zip) |
 | [B4 Pro](R3.1-D1/Flexible-Dice/B4/) | Flexible dice in Expert, recovery tools and Wallet Lab | [B4 Pro R3.1 D1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/28e087c029b7abfad1098dd1f5be8ecaf200eb9d/R3.1-D1/downloads/Seed-Shifter-B4-Pro-R3.1-Design-1.zip) |
-| [All three editions](R3.1-D1/Flexible-Dice/) | Offline edition chooser, all three apps and individual ZIPs | **[All three R3.1 D1 ZIP](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/28e087c029b7abfad1098dd1f5be8ecaf200eb9d/R3.1-D1/downloads/Seed-Shifter-R3.1-Design-1-All.zip)** |
 
 **Experimental and unsigned.** Use the ZIPs above on a disconnected PC. Never enter real wallet data, private keys or recovery phrases. Leave Wallet Lab and private key inspection closed. Do not sign, connect hardware wallets, fund examples or broadcast. Word shifting is reversible and provides no encryption.
 
@@ -66,7 +72,7 @@ The developer compared all 2,048 entries with the [BIP39 English list](https://g
 
 ## Testing results
 
-**R3.1 D1** passed 172 developer checks across 40 navigation paths in offline Chromium on Linux. Focused checks also covered keyboard selection, review resets and dice entry screens in Expert and Workbench. The earlier independent Windows reports do not cover D1.
+**R3.1 D1** passed 172 developer checks across 40 navigation paths in offline Chromium on Linux. Focused checks also covered keyboard selection, review resets and dice entry screens in Expert and Workbench. The collection links were checked in offline Chromium, including switching editions, canceling a switch from a private session and opening the local Broadcaster in a separate tab. The earlier independent Windows reports do not cover D1.
 
 R3.1 received focused offline Chromium checks of hybrid notices and simulated tab returns in Expert and Workbench across all three editions. Broadcaster 0.1.1 received ten offline mock clipboard checks. The ZIP contents and hashes were checked separately. These were developer checks. No native Windows or real-funds approval is implied.
 
