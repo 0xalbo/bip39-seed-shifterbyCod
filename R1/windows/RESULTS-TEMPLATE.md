@@ -1,32 +1,35 @@
-# Independent Windows retest · Seed Shifter R1
+# Independent full Windows audit · Flexible Dice R1
 
-Record the application and handoff commit SHAs, repository ID, date, Windows edition/build, architecture, native or VM, browser versions, offline setup, scaling, zoom and locale. Record the combined and three standalone SHA-256 values plus manifest checks. Omit personal names and machine paths.
+Replace all instructions with observed facts. Save as REPORT.md outside the checkout. Mark the run PARTIAL if any required work is outstanding.
 
-## Correction matrix
+## Identity and test conditions
 
-Duplicate rows per edition, form and browser. Use PASS, FAIL, BLOCKED, NOT RUN or N/A. State the reason for any incomplete or excluded row.
+Record UTC date, run ID, repository ID, candidate commit, handoff commit, combined and three standalone ZIP hashes, file comparison and integrity results. Record Windows version/build and architecture, native or VM, exact Brave and Edge versions, profile isolation, zoom, display scales, input locale and offline conditions. No personal names, device identifiers or machine paths.
 
-| ID | Edition / form | Browser | Expected | Observed | Verdict | Evidence ID |
-|---|---|---|---|---|---|---|
-| PC-01 | | | Preserve entries and require a deliberate decision | | | |
-| PC-02 | B4 Expert | | Empty shortcut supports Dice rolls | | | |
-| PC-03 | B4 Expert | | Only a matching pair is confirmed | | | |
-| PC-04 | | | One leading UTF-8 marker accepted | | | |
-| PC-05 | | | Earlier disclosures stay covered | | | |
-| PC-06 | B4 Expert | | Accurate 99-roll warning on replay | | | |
-| PC-07 | | | ASCII negatives and required shift hint | | | |
+## Per-edition decisions
 
-## Regression inventory
+Give one verdict per edition and a short rationale. Distinguish the quality of coverage from whether the tests passed. A completed run can contain failures.
 
-Keep original and added cases separate. Include the total planned, run, passed, failed, blocked and skipped, and retain first attempts alongside repeats.
+| Edition | Planned | Pass | Fail | Blocked | Not run | N/A | Coverage | Offline practice recommendation |
+|---|---:|---:|---:|---:|---:|---:|---|---|
+| B2 Classic | 96 | | | | | | | |
+| B3 Lite | 97 | | | | | | | |
+| B4 Pro | 108 | | | | | | | |
 
-| Case / suite | Edition | Browser | First run | Repeat | Evidence / limitation |
-|---|---|---|---|---|---|
+Break down results by browser, page and static review. Include the 19-page inventory, supporting independent reference names and versions, comparisons, first failures and repeat outcomes. Identify what could not be checked. Explain every N/A.
 
-## New findings
+## Findings beyond the seven corrections
 
-For each finding record a unique ID, severity, impact, affected files, sanitized steps using fixture filenames, expected outcome, actual outcome, repeatability and suggested correction. Distinguish confirmed regressions from issues with no previous comparison.
+Include new findings, severity, affected edition, page and browser, impact, repeatability, sanitized reproduction steps using fixture names, expected and actual behavior, evidence ID and proposed correction. Separate pre-existing behavior from demonstrated regressions and intentional edition differences. Distinguish environment limitations. Document conflicting evidence.
 
-## Recommendation
+## PC-01 through PC-07
 
-State what the evidence supports for offline disposable practice, remaining blockers, missing coverage and the next independent retest. Exclude conclusions about real-funds safety.
+Give an individual decision for each correction, with affected editions and evidence IDs from COVERAGE.csv. Flag any reopened or partially resolved finding.
+
+## Coverage gaps and next steps
+
+List exclusions, including the runtime limits on key, signing, device and transaction paths. Name residual uncertainty, missing references and follow-up tests. Limit recommendations to offline disposable practice.
+
+## Evidence index
+
+List the case and evidence IDs in EVIDENCE.md, independent methods, added cases and retest history. Confirm that the submitted material is sanitized for a public repository.

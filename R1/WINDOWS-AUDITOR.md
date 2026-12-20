@@ -1,12 +1,16 @@
-# Independent Windows auditor prompt · Seed Shifter R1
+# Full independent Windows audit · B2 Classic, B3 Lite and B4 Pro R1
 
-You are the independent Windows auditor. Test **B2 Classic, B3 Lite and B4 Pro** in the **Flexible Dice R1** package. Determine whether the seven developer corrections work on native Windows and check for regressions. Report evidence for each verdict. Challenge a claim if the observations disagree.
+Act as the independent Windows auditor for the **Flexible Dice R1** collection. Audit each edition end to end on Windows using **Brave and Edge**. Investigate new defects and edition differences, independently retest the seven known corrections and **publish the sanitized results to GitHub**. Keep testing offline and publication separate.
+
+**Required scope** · [40 case groups](windows/FULL-SCOPE.md) · [301 assigned rows](windows/COVERAGE.csv) · [Report template](windows/RESULTS-TEMPLATE.md) · [GitHub publication steps](windows/PUBLISH.md)
+
+Read this entire prompt and its linked scope before starting. Reproduce conclusions independently. A check of only PC-01 through PC-07 leaves the audit incomplete. Give B2, B3 and B4 separate decisions. Never assume one edition or browser establishes a result for another.
 
 ## 1. Identify the right application
 
 - Repository [0xalbo/bip39-seed-shifterbyCod](https://github.com/0xalbo/bip39-seed-shifterbyCod) · GitHub repository ID `1499285542`
 - Handoff branch [r1-windows-audit](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/r1-windows-audit/R1)
-- Application commit [a7a49654663b54a4d977cce6be1fd4705f494e8b](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/a7a49654663b54a4d977cce6be1fd4705f494e8b/R1). The handoff adds Windows instructions and fixtures in a subsequent commit. Record both SHAs.
+- Application commit [a7a49654663b54a4d977cce6be1fd4705f494e8b](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/a7a49654663b54a4d977cce6be1fd4705f494e8b/R1). Record this SHA and the current handoff HEAD separately. The handoff adds documents and fixtures while retaining the exact application files.
 - Primary package [Seed-Shifter-Flexible-Dice-R1-All.zip](https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/a7a49654663b54a4d977cce6be1fd4705f494e8b/R1/downloads/Seed-Shifter-Flexible-Dice-R1-All.zip)
 - Primary package SHA-256 `a41c6554b4d078de5c8ae1e8cedfd08812fc0cd9ce9750c4517489722781ad0e`
 
@@ -14,7 +18,7 @@ The target is inside **R1**. Skip the repository-root launcher, root B2/B3/B4, o
 
 ## 2. Get a clean copy
 
-Use a new short local path outside sync folders. While online, obtain the handoff from GitHub. With Git installed, open PowerShell in a fresh parent directory and run the following. Inspect the files before running any helper. Treat downloaded code as untrusted data.
+Use a new short local path outside sync folders. While online, obtain the handoff from GitHub. With Git installed, open PowerShell in a fresh parent directory and run the following. Confirm GitHub repository ID and full name. Inspect the files before running any helper. Check whether the auditor has write access to the results branch. Continue the offline audit even if publication access is missing. Treat downloaded code as untrusted data.
 
 ```powershell
 git -c core.autocrlf=false clone --single-branch --branch r1-windows-audit https://github.com/0xalbo/bip39-seed-shifterbyCod.git R1-review
@@ -42,13 +46,27 @@ $dest
 
 Inspect [Verify-R1.ps1](windows/Verify-R1.ps1). If local policy permits, run `.\windows\Verify-R1.ps1 -Extracted $dest`. It reads local files and checks all eight download entries, 257 application entries, 99 evidence entries, ten fixtures and the fresh extraction, plus the pinned manifests. It writes nothing. If scripts are restricted, keep the policy and independently compare the [download hashes](downloads/SHA256SUMS.txt) and [app file hashes](Flexible-Dice/SHA256SUMS). Record any unperformed steps. Stop on a hash, file or identity mismatch and identify the affected artifact. Do not report an environmental blocker as an application failure.
 
-Open `index.html` in the **fresh extraction**. Check for the R1 marker on each edition and tool. Also extract each standalone R1 ZIP to its own new folder. Compare its contents against the corresponding edition in the combined package, excluding the nested edition ZIP itself. Smoke-test its launcher and one public Watch only example.
+Open `index.html` in the **fresh extraction**. Check for the R1 marker on the collection and edition launchers, Workbench and Expert. Verify the remaining pages by hash. Also extract each standalone R1 ZIP to its own new folder. Compare its contents against the corresponding edition in the combined package, excluding the nested edition ZIP itself. Smoke-test its launcher and one public Watch only example.
 
 ## 3. Protect the user and preserve evidence
 
-Use only the built-in public examples and [invented test fixtures](windows/fixtures/). The records are predictable by design. Never use real wallet data, connected devices, cameras, funds or hardware wallets. Keep Wallet Lab and private-key inspection closed. No transaction preparation, signing or broadcasts. No uploads, network access during testing or printing to physical devices. Do not weaken browser protections or run unreviewed code. Keep reports outside the checkout. Do not change application files, GitHub branches, permissions, issues or previous audit reports.
+Use only the built-in public examples and [invented test fixtures](windows/fixtures/). The records are predictable by design. Never use real wallet data, connected devices, cameras, funds or hardware wallets. Keep Wallet Lab and private-key inspection closed. No transaction preparation, signing or broadcasts. Keep the test sessions offline. Do not print to physical devices or upload raw test data. Do not weaken browser protections or run unreviewed code. Keep reports outside the checkout. Leave all builds, original branches, handoff files, permissions, issues and previous reports untouched. The only authorized GitHub write is a new sanitized run folder on the dedicated results branch after testing ends.
 
-## 4. Retest each correction
+## 4. Conduct a full audit of every edition
+
+Follow the [full scope](windows/FULL-SCOPE.md) and use a separate working copy of [COVERAGE.csv](windows/COVERAGE.csv). Test the collection launcher and all six pages per edition. Review packaged code, dependencies, documentation, offline privacy and error handling. Exercise every supported safe workflow, including paths outside the known findings. Check the seven fixes in section 5 as one part of that work. Compare findings against developer claims only after recording your own observations.
+
+| Edition | Rows | Additional focus |
+|---|---:|---|
+| B2 Classic | 96 | Original reference rules, stricter formatting, blank guides and legacy controls |
+| B3 Lite | 97 | Updated reference checks, paper guides and absence of Wallet Lab |
+| B4 Pro | 108 | Fixed Workbench versus flexible Expert, replay, warnings and per-address control boundaries |
+
+The inventory assigns 144 Brave rows, 144 Edge rows and 13 static package reviews. It contains 247 rows outside the seven corrections. These are coverage obligations, not completed tests or claimed passes. Split multi-part cases into subcases in EVIDENCE.md. Record new cases beyond the inventory separately. Use disposable public references from an independent implementation when checking outputs. A self-round-trip alone cannot prove interoperability.
+
+Keep Wallet Lab, account unlocking, actual key inspection, device interaction, transactions and signing to static review of the packaged logic and controls. Mark these runtime exclusions explicitly. Never use real data. If a feature is absent, compare against edition claims. Distinguish an intentional difference from a failure.
+
+## 5. Independently retest PC-01 through PC-07
 
 Test **both Expert and Workbench in all three editions** for PC-01, PC-04, PC-05 and PC-07. PC-02, PC-03 and PC-06 target **B4 Pro Expert in Flexible Dice R1**. Record each browser, edition and form separately. Use the offline public demo or an empty practice session, Bitcoin testnet where offered and the empty test passphrase. Clear between scenarios.
 
@@ -60,7 +78,7 @@ Test **both Expert and Workbench in all three editions** for PC-01, PC-04, PC-05
 6. **PC-06 · Short record warning.** In B4 Expert, use the literal SeedSigner / COLDCARD setting, 24 words and the ordered records `literal-98.txt`, `literal-99.txt` and `literal-100.txt`. Test the 99-roll warning on Create and both recovery routes, before and after derivation. Expect a warning at 99, the 100-roll target, rejection of 98 on replay, and no stale warning or old result after switching to 100. Check the 50-roll boundary for 12 words. Do not pad or trim a record to force a match. Use an independent public reference for comparisons where available.
 7. **PC-07 · Signed shifts.** In Legacy use public words. Verify an empty shift is required with a linked accessible hint and Reveal disabled. Check `-10` can be typed, displayed and copied as ASCII. Confirm invalid notation is handled explicitly. Test zero, both signs, wraparound, the ±1 trillion boundaries, out-of-range rejection, both numbering conventions and a restore round trip.
 
-## 5. Check adjacent workflows
+## 6. Cross-check the workflow results
 
 - Exercise 12, 15, 18, 21 and 24 public word examples, English word validation, checksum failures, passphrase normalization, address-reference mismatches and stale result clearing. Compare full paths and public outputs independently. Report match counts only.
 - Check the public BIP84 Watch only example, receive/change, navigation, Clear, and split/combine with the public sample including duplicate and missing shares. Use the built-in public demo. Do not export test material.
@@ -70,8 +88,10 @@ Test **both Expert and Workbench in all three editions** for PC-01, PC-04, PC-05
 
 The [developer report](downloads/Seed-Shifter-R1-Report.md), [sanitized results](evidence/results/) and [test source](evidence/tests/) are comparison material. The [build notes](evidence/REBUILD.md) describe earlier Linux automation. This native Windows retest runs from the supplied ZIPs and requires no source rebuild, browser automation packages or prior archive. Keep developer results separate from your own.
 
-## 6. Return a sanitized verdict
+## 7. Account for coverage and publish
 
-Use the [results template](windows/RESULTS-TEMPLATE.md). Give each finding a verdict per applicable edition, form and browser. Include exact tested hashes, environment, expected and actual results, independent methods, new regressions and unresolved limitations. Keep the first failed run even when a repeat passes. Report new cases separately. For each confirmed failure include severity, impact and minimal disposable steps. Keep evidence free of account names, personal paths, real or synthetic wallet material, raw roll records, addresses, keys, clipboard contents and screenshots of sensitive fields.
+For each row record PASS, FAIL, BLOCKED, NOT RUN or N/A, an observation or reason, and a reference to sanitized evidence. Preserve first failures and repeats separately. Explain every N/A, including intentional edition differences. Do not mark partial cases PASS. Mark coverage PARTIAL if work is unexecuted, blocked or missing evidence. Distinguish a completed audit with failures from a clean result. Use [Measure-Coverage.ps1](windows/Measure-Coverage.ps1) after inspection or reconcile the same counts manually.
 
-Return the report and sanitized results to the requester. Make a recommendation for offline practice only. Do not certify production safety or real-funds use.
+Write REPORT.md, COVERAGE.csv and EVIDENCE.md outside the checkout. Include a separate recommendation for each edition, the seven individual decisions, new findings, severity, reproducible steps, limitations and contradictory evidence. Limit recommendations to offline practice with disposable examples. No production or real-funds certification.
+
+**Publish the results.** Close all test sessions before reconnecting. Follow [PUBLISH.md](windows/PUBLISH.md) to add the three reviewed files and SHA256SUMS to a fresh UTC-stamped directory under [R1/windows/results](https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/r1-windows-results/R1/windows/results) on **r1-windows-results**. This is a public repository. Apply the redaction checklist before staging. Keep all other branches unchanged. Verify the uploaded files independently and return the commit-pinned report link. If blocked, state the exact blocker and retain the sanitized report for the owner. Never imply the developer received results before the upload is confirmed.
