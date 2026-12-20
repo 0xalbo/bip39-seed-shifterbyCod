@@ -1,0 +1,38 @@
+Seed Shifter 2.5.0 PC | B2 Classic, B3 Lite, B4 Pro | R3.1 | Flexible Dice
+Experimental, unsigned developer update. Offline practice only.
+Use offline, outside synced folders, with disposable public examples only.
+Never use actual recovery words or private keys. Do not sign, connect
+devices or fund any example. Extract to a new folder and open index.html.
+
+R3.1 changes in Expert and Workbench
+Hybrid rolls alone cannot recover the wallet. The device also supplied
+randomness. Keep the generated words and any passphrase separately.
+After switching tabs, keyboard focus can return to the Show control
+while the Restore input stays concealed. Calculation rules are unchanged.
+
+Earlier R3 privacy and keyboard changes
+Digital rolls, the last face and manual copy share one 30-second
+review. Mask closes the manual field. Show digital rolls to review
+again. A completed clipboard write cannot be recalled. After Resume,
+check keyboard focus before continuing. Clear when leaving the PC.
+These are display changes. Conversion and wallet rules are unchanged.
+
+Earlier R2 changes in Expert and Workbench
+After Hide, use the individual controls to show a Split or Combine
+draft again. Revealed shares stay closed. Replacing rolls closes the
+old review. Digital rolls also need a fresh action after Resume.
+Anyone can resume. Clear ends the session. Browser memory, clipboard
+and saved files are outside this screen cover.
+
+Earlier R1 changes in Expert and Workbench
+PC-01   A failed file import preserves existing rolls. Review your entries.
+        Choose Keep current entries, edit a field or load a valid file.
+PC-04   A UTF-8 .txt file may begin with one byte order mark.
+PC-05   Closing a full-secret QR or hiding the screen covers disclosures.
+        Resume is available to anyone. Clear the session before leaving.
+PC-07   Signed shifts use a normal hyphen for minus. A value is required.
+
+
+The independent Windows review covered R3 and had incomplete coverage.
+R3.1 received focused developer checks for the warning and keyboard
+changes. The Ethereum Broadcaster is a separate download.

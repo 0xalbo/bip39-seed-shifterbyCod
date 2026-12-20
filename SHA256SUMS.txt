@@ -1,0 +1,5 @@
+3b564028d40d9581a2c3a23e1dbb21669a423f8ae0ddaca3dfe0a2a06a67c938  R3.1/downloads/Seed-Shifter-B2-Classic-R3.1.zip
+be85ad8ef53e6b8bd2528bcbe2ed1578be961cd52a47c9a1962ee59570db2f73  R3.1/downloads/Seed-Shifter-B3-Lite-R3.1.zip
+7bb39ed653083fce19bdf517dfd8018e908ab0fd7352bfe3e73de0180b9d7ade  R3.1/downloads/Seed-Shifter-B4-Pro-R3.1.zip
+d355fe4deacf9234d47a89ae620ce7714b2303095ec2b24f59e32ff15f99b29b  R3.1/downloads/Seed-Shifter-Flexible-Dice-R3.1-All.zip
+5c076820113fd7cb22c058b54de59ad2be70e31d28d0ddfa53fe4a803e37ee24  Ethereum-Broadcaster/downloads/Seed-Shifter-Broadcast-0.1.1.zip
