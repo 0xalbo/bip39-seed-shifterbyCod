@@ -1,0 +1,117 @@
+Seed Shifter | R3.1 Design 1 | Experimental offline practice only
+Design 1 testing covers the interface only. The R3.1 notes and test
+results below are historical. They do not certify this redesign.
+Use disposable public examples on a disconnected computer.
+
+Original R3.1 notes
+-------------------
+Seed Shifter 2.5.0 PC | B4 Pro | R3.1 | Flexible Dice
+Experimental, unsigned developer update. Offline practice only.
+Use offline, outside synced folders, with disposable public examples only.
+Never use actual recovery words or private keys. Do not sign, connect
+devices or fund any example. Extract to a new folder and open index.html.
+
+R3.1 changes in Expert and Workbench
+Hybrid rolls alone cannot recover the wallet. The device also supplied
+randomness. Keep the generated words and any passphrase separately.
+After switching tabs, keyboard focus can return to the Show control
+while the Restore input stays concealed. Calculation rules are unchanged.
+
+Earlier R3 privacy and keyboard changes
+Digital rolls, the last face and manual copy share one 30-second
+review. Mask closes the manual field. Show digital rolls to review
+again. A completed clipboard write cannot be recalled. After Resume,
+check keyboard focus before continuing. Clear when leaving the PC.
+These are display changes. Conversion and wallet rules are unchanged.
+
+Earlier R2 changes in Expert and Workbench
+After Hide, use the individual controls to show a Split or Combine
+draft again. Revealed shares stay closed. Replacing rolls closes the
+old review. Digital rolls also need a fresh action after Resume.
+Anyone can resume. Clear ends the session. Browser memory, clipboard
+and saved files are outside this screen cover.
+
+Earlier R1 changes in Expert and Workbench
+PC-01   A failed file import preserves existing rolls. Review your entries.
+        Choose Keep current entries, edit a field or load a valid file.
+PC-04   A UTF-8 .txt file may begin with one byte order mark.
+PC-05   Closing a full-secret QR or hiding the screen covers disclosures.
+        Resume is available to anyone. Clear the session before leaving.
+PC-07   Signed shifts use a normal hyphen for minus. A value is required.
+
+Additional R1 changes in B4 Pro Expert
+PC-02   Clear & rehearse recovery now also offers Dice rolls. Match the
+        original method and word count. Mixed randomness needs the words.
+PC-03   The second entry is confirmed only when it matches the first.
+PC-06   Short-roll replay now warns about the shortfall, including the
+        99-roll, 24-word example. Do not pad or truncate original records.
+
+Original edition guide follows. Earlier test references are historical.
+
+Seed Shifter 2.5.0 PC  |  Experimental Build 4 Pro
+Offline recovery practice with disposable public examples only
+
+Unsigned. Verify the ZIP digest against an independently trusted record.
+This cannot authenticate the publisher. Never use live recovery words,
+private keys or personal wallet data. Do not sign or connect devices.
+Wallet Lab is present in Pro. Leave it closed, including on Sepolia.
+Do not unlock accounts, prepare transfers, sign or broadcast anything.
+Hardware tests used simulations only. Physical devices are unverified.
+
+1. Extract the whole ZIP into a new local folder outside cloud sync.
+2. Disconnect from networks. Open index.html in a clean browser profile
+   with sync and extensions disabled. Check for Experimental Build 4 Pro.
+3. Choose Watch only, then Load public BIP84 example. Set Address count
+   to 2 and choose Explore addresses. Expect two receive addresses.
+   Compare with the public example on the Recovery card.
+4. Choose Clear session when done. Close the window.
+
+Keep index.html beside the release folder. No installation is required.
+
+RECOVERY DRILL
+
+Open the Recovery card from the launcher. Use its public examples only.
+In Workbench choose Restore & verify. Use the English words on the card
+with an empty BIP39 passphrase and the exact Bitcoin BIP84 paths shown.
+Check both receive addresses, then switch to change and check its address.
+An example copied from this package is a rehearsal, not independent proof.
+
+For a pair, start at the first recorded path. Choose an Address count
+covering both paths. The second path defaults to the next row. Select a
+different second path for nonconsecutive records. For different branches
+or records beyond one range, check each separately for partial results.
+
+A mismatch blocks exports and reveals on this form. Compare the full
+addresses at the correct paths and check the passphrase and settings.
+A failed pair requires a fresh pair together. A failed trusted comparison
+requires trusted records. Leaving the form resets this warning without
+verifying anything. Never discard a backup on this result alone.
+
+The settings record is for handwriting. Keep passwords, words and shares
+off it. A passphrase typo can open a different wallet. Lost passphrases
+cannot be recovered. Shifting words is reversible and offers no security.
+Two valid shares alone cannot prove the original set size.
+
+LIMITS
+
+Expert retains private key inspection. Leave it unused. Never fund any
+example. No test here can establish that a random source is unpredictable.
+Do not use this browser application for a live wallet. Browser extensions,
+clipboard history, synchronized folders and printer queues can keep copies.
+
+Hide now masks the screen. Anyone can resume. Inputs can return after a
+tab change. The screen hides after 10 idle minutes. Unsaved work clears
+after 15 idle minutes. Resume restarts the timer. Clear session before
+leaving. Browser memory erasure cannot be guaranteed.
+
+As in Build 2, leaving Wallet Lab or using Hide now clears its draft.
+The presence of a control does not establish that it is safe to use.
+Native Windows testing and independent review of Pro remain pending.
+
+ENGLISH WORD LIST
+
+Choose BIP39 English word list on the launcher. No recovery phrase is
+needed. The list runs from 1 (abandon) to 2048 (zoo). For zero-based
+examples, select 0-2047. Check the numbering before using Legacy tools.
+The same number can refer to different words. SeedQR uses its standard
+encoding regardless of the display setting.
