@@ -1,0 +1,362 @@
+Case,Edition,Surface,Browser,Status,Observed,Evidence,Repeat
+SRC-01,B2,Package,Static,PASS,"Archive, notices, labels, guide text and combined copy agree. Upstream source provenance remains limited.",W001,PASS | Independent end-of-run file and ZIP checks matched.
+SRC-02,B2,Package,Static,PASS,Six local pages and 15 script or style hashes agree. No unexpected connection route identified.,W002,
+SRC-03,B2,Package,Static,FAIL,The digital manual copy field is outside the primary mask reset. See EX-DIGITAL-MANUAL.,W003,"FAIL | Both installed products reproduced the separation of lifetimes. Cancel, full Hide and Clear controls passed."
+SRC-04,B2,Package,Static,PASS,Restricted routes matched the documented edition gates in the packaged scripts.,W004,
+ZIP-01,B2,Launcher,Brave,PASS,"Local links, ZIP name and digest, word list, theme and navigation. 19/19 checks.",W005,
+ZIP-01,B2,Launcher,Edge,PASS,"Local links, ZIP name and digest, word list, theme and navigation. 19/19 checks.",W006,
+WIN-01,B2,Launcher,Brave,PASS,"Spaces and Unicode location, reload, local links, focus and history. 7/7 checks.",W007,
+WIN-01,B2,Launcher,Edge,PASS,"Spaces and Unicode location, reload, local links, focus and history. 7/7 checks.",W008,
+WIN-02,B2,All pages,Brave,BLOCKED,"No isolated live Narrator session. Full keyboard, speech and visual coverage remains open.",W009,BLOCKED | Keyboard and contrast repeats extended observations. No private live speech or exhaustive state traversal.
+WIN-02,B2,All pages,Edge,BLOCKED,"No isolated live Narrator session. Full keyboard, speech and visual coverage remains open.",W010,BLOCKED | Keyboard and contrast repeats extended observations. No private live speech or exhaustive state traversal.
+WIN-03,B2,All pages,Brave,BLOCKED,Fixed 100% host scale. No authorized dedicated display to vary Windows scaling.,W011,BLOCKED | Browser preferences verified at four levels. Density simulation and native preview cannot resolve the Windows scale or menu gap.
+WIN-03,B2,All pages,Edge,BLOCKED,Fixed 100% host scale. No authorized dedicated display to vary Windows scaling.,W012,BLOCKED | Browser preferences verified at four levels. Density simulation and native preview cannot resolve the Windows scale or menu gap.
+NET-01,B2,All pages,Brave,BLOCKED,"Host connected. Full DNS, failed attempt attribution and service worker registration visibility unavailable.",W013,BLOCKED | Clean blank and app controls plus fresh restart retained the host and attribution limits.
+NET-01,B2,All pages,Edge,BLOCKED,"Host connected. Full DNS, failed attempt attribution and service worker registration visibility unavailable.",W014,BLOCKED | Clean blank and app controls plus fresh restart retained the host and attribution limits.
+GUIDE-01,B2,Recovery card,Brave,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W015,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+GUIDE-01,B2,Recovery card,Edge,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W016,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+GUIDE-02,B2,Wallet record,Brave,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W017,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+GUIDE-02,B2,Wallet record,Edge,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W018,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+WATCH-01,B2,Watch only,Brave,PASS,"Receive, change, account, index, count, navigation and reset. 52 successful comparisons or guards.",W019,
+WATCH-01,B2,Watch only,Edge,PASS,"Receive, change, account, index, count, navigation and reset. 52 successful comparisons or guards.",W020,
+WATCH-02,B2,Watch only,Brave,PASS,"Public formats, input rejection, exports and edits. 69 successful comparisons or guards.",W021,
+WATCH-02,B2,Watch only,Edge,PASS,"Public formats, input rejection, exports and edits. 69 successful comparisons or guards.",W022,
+MODE-01,B2,Expert,Brave,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W023,
+MODE-01,B2,Expert,Edge,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W024,
+MODE-01,B2,Workbench,Brave,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W025,
+MODE-01,B2,Workbench,Edge,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W026,
+MAKE-01,B2,Expert,Brave,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W027,
+MAKE-01,B2,Expert,Edge,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W028,
+MAKE-01,B2,Workbench,Brave,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W029,
+MAKE-01,B2,Workbench,Edge,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W030,
+MAKE-02,B2,Expert,Brave,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W031,
+MAKE-02,B2,Expert,Edge,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W032,
+MAKE-02,B2,Workbench,Brave,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W033,
+MAKE-02,B2,Workbench,Edge,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W034,
+WORDS-01,B2,Expert,Brave,PASS,"List, numbering and spelling checks. 26 checks.",W035,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+WORDS-01,B2,Expert,Edge,PASS,"List, numbering and spelling checks. 26 checks.",W036,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+WORDS-01,B2,Workbench,Brave,PASS,"List, numbering and spelling checks. 26 checks.",W037,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+WORDS-01,B2,Workbench,Edge,PASS,"List, numbering and spelling checks. 26 checks.",W038,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+REST-01,B2,Expert,Brave,PASS,"Restore formats, validation and passphrase handling. 129 checks. 44/44 full path and address comparisons.",W039,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 129 checks. 44/44 full path and address comparisons."
+REST-01,B2,Expert,Edge,PASS,"Restore formats, validation and passphrase handling. 129 checks. 44/44 full path and address comparisons.",W040,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 129 checks. 44/44 full path and address comparisons."
+REST-01,B2,Workbench,Brave,PASS,"Restore formats, validation and passphrase handling. 129 checks. 44/44 full path and address comparisons.",W041,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 129 checks. 44/44 full path and address comparisons."
+REST-01,B2,Workbench,Edge,PASS,"Restore formats, validation and passphrase handling. 129 checks. 44/44 full path and address comparisons.",W042,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 129 checks. 44/44 full path and address comparisons."
+REST-02,B2,Expert,Brave,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W043,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-02,B2,Expert,Edge,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W044,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-02,B2,Workbench,Brave,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W045,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-02,B2,Workbench,Edge,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W046,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-03,B2,Expert,Brave,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W047,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+REST-03,B2,Expert,Edge,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W048,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+REST-03,B2,Workbench,Brave,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W049,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+REST-03,B2,Workbench,Edge,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W050,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+EXP-01,B2,Expert,Brave,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W051,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+EXP-01,B2,Expert,Edge,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W052,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+EXP-01,B2,Workbench,Brave,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W053,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+EXP-01,B2,Workbench,Edge,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W054,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+SPLIT-01,B2,Expert,Brave,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W055,
+SPLIT-01,B2,Expert,Edge,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W056,
+SPLIT-01,B2,Workbench,Brave,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W057,
+SPLIT-01,B2,Workbench,Edge,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W058,
+SPLIT-02,B2,Expert,Brave,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W059,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SPLIT-02,B2,Expert,Edge,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W060,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SPLIT-02,B2,Workbench,Brave,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W061,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SPLIT-02,B2,Workbench,Edge,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W062,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SHIFT-01,B2,Expert,Brave,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W063,
+SHIFT-01,B2,Expert,Edge,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W064,
+SHIFT-01,B2,Workbench,Brave,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W065,
+SHIFT-01,B2,Workbench,Edge,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W066,
+QR-01,B2,Expert,Brave,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W067,
+QR-01,B2,Expert,Edge,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W068,
+QR-01,B2,Workbench,Brave,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W069,
+QR-01,B2,Workbench,Edge,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W070,
+SESSION-01,B2,Expert,Brave,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W071,
+SESSION-01,B2,Expert,Edge,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W072,
+SESSION-01,B2,Workbench,Brave,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W073,
+SESSION-01,B2,Workbench,Edge,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W074,
+EXPERT-01,B2,Expert,Brave,PASS,Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.,W075,PASS | Fresh standalone profile repeated the combined checks. Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.
+EXPERT-01,B2,Expert,Edge,PASS,Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.,W076,PASS | Fresh standalone profile repeated the combined checks. Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.
+CLASSIC-01,B2,Expert,Brave,PASS,Consecutive and exact formatting behavior. 48 checks. 45/45 full path and address comparisons.,W077,PASS | Fresh standalone profile repeated the combined checks. Consecutive and exact formatting behavior. 48 checks. 45/45 full path and address comparisons.
+CLASSIC-01,B2,Expert,Edge,PASS,Consecutive and exact formatting behavior. 48 checks. 45/45 full path and address comparisons.,W078,PASS | Fresh standalone profile repeated the combined checks. Consecutive and exact formatting behavior. 48 checks. 45/45 full path and address comparisons.
+CLASSIC-01,B2,Workbench,Brave,PASS,Consecutive and exact formatting behavior. 48 checks. 45/45 full path and address comparisons.,W079,PASS | Fresh standalone profile repeated the combined checks. Consecutive and exact formatting behavior. 48 checks. 45/45 full path and address comparisons.
+CLASSIC-01,B2,Workbench,Edge,PASS,Consecutive and exact formatting behavior. 48 checks. 45/45 full path and address comparisons.,W080,PASS | Fresh standalone profile repeated the combined checks. Consecutive and exact formatting behavior. 48 checks. 45/45 full path and address comparisons.
+PC-01,B2,Expert,Brave,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W081,
+PC-01,B2,Expert,Edge,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W082,
+PC-01,B2,Workbench,Brave,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W083,
+PC-01,B2,Workbench,Edge,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W084,
+PC-04,B2,Expert,Brave,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W085,
+PC-04,B2,Expert,Edge,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W086,
+PC-04,B2,Workbench,Brave,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W087,
+PC-04,B2,Workbench,Edge,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W088,
+PC-05,B2,Expert,Brave,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W089,
+PC-05,B2,Expert,Edge,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W090,
+PC-05,B2,Workbench,Brave,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W091,
+PC-05,B2,Workbench,Edge,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W092,
+PC-07,B2,Expert,Brave,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W093,
+PC-07,B2,Expert,Edge,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W094,
+PC-07,B2,Workbench,Brave,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W095,
+PC-07,B2,Workbench,Edge,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W096,
+SRC-01,B3,Package,Static,PASS,"Archive, notices, labels, guide text and combined copy agree. Upstream source provenance remains limited.",W097,PASS | Independent end-of-run file and ZIP checks matched.
+SRC-02,B3,Package,Static,PASS,Six local pages and 15 script or style hashes agree. No unexpected connection route identified.,W098,
+SRC-03,B3,Package,Static,FAIL,The digital manual copy field is outside the primary mask reset. See EX-DIGITAL-MANUAL.,W099,"FAIL | Both installed products reproduced the separation of lifetimes. Cancel, full Hide and Clear controls passed."
+SRC-04,B3,Package,Static,PASS,Restricted routes matched the documented edition gates in the packaged scripts.,W100,
+ZIP-01,B3,Launcher,Brave,PASS,"Local links, ZIP name and digest, word list, theme and navigation. 19/19 checks.",W101,
+ZIP-01,B3,Launcher,Edge,PASS,"Local links, ZIP name and digest, word list, theme and navigation. 19/19 checks.",W102,
+WIN-01,B3,Launcher,Brave,PASS,"Spaces and Unicode location, reload, local links, focus and history. 7/7 checks.",W103,
+WIN-01,B3,Launcher,Edge,PASS,"Spaces and Unicode location, reload, local links, focus and history. 7/7 checks.",W104,
+WIN-02,B3,All pages,Brave,BLOCKED,"No isolated live Narrator session. Full keyboard, speech and visual coverage remains open.",W105,BLOCKED | Keyboard and contrast repeats extended observations. No private live speech or exhaustive state traversal.
+WIN-02,B3,All pages,Edge,BLOCKED,"No isolated live Narrator session. Full keyboard, speech and visual coverage remains open.",W106,BLOCKED | Keyboard and contrast repeats extended observations. No private live speech or exhaustive state traversal.
+WIN-03,B3,All pages,Brave,BLOCKED,Fixed 100% host scale. No authorized dedicated display to vary Windows scaling.,W107,BLOCKED | Browser preferences verified at four levels. Density simulation and native preview cannot resolve the Windows scale or menu gap.
+WIN-03,B3,All pages,Edge,BLOCKED,Fixed 100% host scale. No authorized dedicated display to vary Windows scaling.,W108,BLOCKED | Browser preferences verified at four levels. Density simulation and native preview cannot resolve the Windows scale or menu gap.
+NET-01,B3,All pages,Brave,BLOCKED,"Host connected. Full DNS, failed attempt attribution and service worker registration visibility unavailable.",W109,BLOCKED | Clean blank and app controls plus fresh restart retained the host and attribution limits.
+NET-01,B3,All pages,Edge,BLOCKED,"Host connected. Full DNS, failed attempt attribution and service worker registration visibility unavailable.",W110,BLOCKED | Clean blank and app controls plus fresh restart retained the host and attribution limits.
+GUIDE-01,B3,Recovery card,Brave,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W111,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+GUIDE-01,B3,Recovery card,Edge,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W112,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+GUIDE-02,B3,Wallet record,Brave,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W113,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+GUIDE-02,B3,Wallet record,Edge,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W114,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+WATCH-01,B3,Watch only,Brave,PASS,"Receive, change, account, index, count, navigation and reset. 52 successful comparisons or guards.",W115,
+WATCH-01,B3,Watch only,Edge,PASS,"Receive, change, account, index, count, navigation and reset. 52 successful comparisons or guards.",W116,
+WATCH-02,B3,Watch only,Brave,PASS,"Public formats, input rejection, exports and edits. 69 successful comparisons or guards.",W117,
+WATCH-02,B3,Watch only,Edge,PASS,"Public formats, input rejection, exports and edits. 69 successful comparisons or guards.",W118,
+MODE-01,B3,Expert,Brave,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W119,
+MODE-01,B3,Expert,Edge,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W120,
+MODE-01,B3,Workbench,Brave,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W121,
+MODE-01,B3,Workbench,Edge,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W122,
+MAKE-01,B3,Expert,Brave,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W123,
+MAKE-01,B3,Expert,Edge,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W124,
+MAKE-01,B3,Workbench,Brave,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W125,
+MAKE-01,B3,Workbench,Edge,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W126,
+MAKE-02,B3,Expert,Brave,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W127,
+MAKE-02,B3,Expert,Edge,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W128,
+MAKE-02,B3,Workbench,Brave,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W129,
+MAKE-02,B3,Workbench,Edge,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W130,
+WORDS-01,B3,Expert,Brave,PASS,"List, numbering and spelling checks. 26 checks.",W131,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+WORDS-01,B3,Expert,Edge,PASS,"List, numbering and spelling checks. 26 checks.",W132,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+WORDS-01,B3,Workbench,Brave,PASS,"List, numbering and spelling checks. 26 checks.",W133,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+WORDS-01,B3,Workbench,Edge,PASS,"List, numbering and spelling checks. 26 checks.",W134,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+REST-01,B3,Expert,Brave,PASS,"Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons.",W135,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons."
+REST-01,B3,Expert,Edge,PASS,"Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons.",W136,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons."
+REST-01,B3,Workbench,Brave,PASS,"Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons.",W137,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons."
+REST-01,B3,Workbench,Edge,PASS,"Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons.",W138,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons."
+REST-02,B3,Expert,Brave,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W139,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-02,B3,Expert,Edge,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W140,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-02,B3,Workbench,Brave,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W141,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-02,B3,Workbench,Edge,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W142,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-03,B3,Expert,Brave,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W143,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+REST-03,B3,Expert,Edge,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W144,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+REST-03,B3,Workbench,Brave,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W145,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+REST-03,B3,Workbench,Edge,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W146,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+EXP-01,B3,Expert,Brave,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W147,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+EXP-01,B3,Expert,Edge,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W148,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+EXP-01,B3,Workbench,Brave,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W149,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+EXP-01,B3,Workbench,Edge,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W150,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+SPLIT-01,B3,Expert,Brave,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W151,
+SPLIT-01,B3,Expert,Edge,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W152,
+SPLIT-01,B3,Workbench,Brave,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W153,
+SPLIT-01,B3,Workbench,Edge,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W154,
+SPLIT-02,B3,Expert,Brave,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W155,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SPLIT-02,B3,Expert,Edge,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W156,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SPLIT-02,B3,Workbench,Brave,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W157,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SPLIT-02,B3,Workbench,Edge,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W158,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SHIFT-01,B3,Expert,Brave,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W159,
+SHIFT-01,B3,Expert,Edge,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W160,
+SHIFT-01,B3,Workbench,Brave,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W161,
+SHIFT-01,B3,Workbench,Edge,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W162,
+QR-01,B3,Expert,Brave,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W163,
+QR-01,B3,Expert,Edge,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W164,
+QR-01,B3,Workbench,Brave,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W165,
+QR-01,B3,Workbench,Edge,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W166,
+SESSION-01,B3,Expert,Brave,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W167,
+SESSION-01,B3,Expert,Edge,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W168,
+SESSION-01,B3,Workbench,Brave,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W169,
+SESSION-01,B3,Workbench,Edge,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W170,
+EXPERT-01,B3,Expert,Brave,PASS,Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.,W171,PASS | Fresh standalone profile repeated the combined checks. Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.
+EXPERT-01,B3,Expert,Edge,PASS,Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.,W172,PASS | Fresh standalone profile repeated the combined checks. Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.
+PAIR-01,B3,Expert,Brave,PASS,"Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons.",W173,"PASS | Fresh standalone profile repeated the combined checks. Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons."
+PAIR-01,B3,Expert,Edge,PASS,"Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons.",W174,"PASS | Fresh standalone profile repeated the combined checks. Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons."
+PAIR-01,B3,Workbench,Brave,PASS,"Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons.",W175,"PASS | Fresh standalone profile repeated the combined checks. Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons."
+PAIR-01,B3,Workbench,Edge,PASS,"Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons.",W176,"PASS | Fresh standalone profile repeated the combined checks. Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons."
+LITE-01,B3,Package,Static,PASS,"No active Lab, transaction or hardware-wallet workflow found. Recovery and Expert tools remain.",W177,
+PC-01,B3,Expert,Brave,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W178,
+PC-01,B3,Expert,Edge,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W179,
+PC-01,B3,Workbench,Brave,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W180,
+PC-01,B3,Workbench,Edge,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W181,
+PC-04,B3,Expert,Brave,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W182,
+PC-04,B3,Expert,Edge,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W183,
+PC-04,B3,Workbench,Brave,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W184,
+PC-04,B3,Workbench,Edge,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W185,
+PC-05,B3,Expert,Brave,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W186,
+PC-05,B3,Expert,Edge,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W187,
+PC-05,B3,Workbench,Brave,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W188,
+PC-05,B3,Workbench,Edge,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W189,
+PC-07,B3,Expert,Brave,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W190,
+PC-07,B3,Expert,Edge,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W191,
+PC-07,B3,Workbench,Brave,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W192,
+PC-07,B3,Workbench,Edge,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W193,
+SRC-01,B4,Package,Static,PASS,"Archive, notices, labels, guide text and combined copy agree. Upstream source provenance remains limited.",W194,PASS | Independent end-of-run file and ZIP checks matched.
+SRC-02,B4,Package,Static,PASS,Six local pages and 15 script or style hashes agree. No unexpected connection route identified.,W195,
+SRC-03,B4,Package,Static,FAIL,The digital manual copy field is outside the primary mask reset. See EX-DIGITAL-MANUAL.,W196,"FAIL | Both installed products reproduced the separation of lifetimes. Cancel, full Hide and Clear controls passed."
+SRC-04,B4,Package,Static,PASS,Restricted routes matched the documented edition gates in the packaged scripts.,W197,
+ZIP-01,B4,Launcher,Brave,PASS,"Local links, ZIP name and digest, word list, theme and navigation. 19/19 checks.",W198,
+ZIP-01,B4,Launcher,Edge,PASS,"Local links, ZIP name and digest, word list, theme and navigation. 19/19 checks.",W199,
+WIN-01,B4,Launcher,Brave,PASS,"Spaces and Unicode location, reload, local links, focus and history. 7/7 checks.",W200,
+WIN-01,B4,Launcher,Edge,PASS,"Spaces and Unicode location, reload, local links, focus and history. 7/7 checks.",W201,
+WIN-02,B4,All pages,Brave,BLOCKED,"No isolated live Narrator session. Full keyboard, speech and visual coverage remains open.",W202,BLOCKED | Keyboard and contrast repeats extended observations. No private live speech or exhaustive state traversal.
+WIN-02,B4,All pages,Edge,BLOCKED,"No isolated live Narrator session. Full keyboard, speech and visual coverage remains open.",W203,BLOCKED | Keyboard and contrast repeats extended observations. No private live speech or exhaustive state traversal.
+WIN-03,B4,All pages,Brave,BLOCKED,Fixed 100% host scale. No authorized dedicated display to vary Windows scaling.,W204,BLOCKED | Browser preferences verified at four levels. Density simulation and native preview cannot resolve the Windows scale or menu gap.
+WIN-03,B4,All pages,Edge,BLOCKED,Fixed 100% host scale. No authorized dedicated display to vary Windows scaling.,W205,BLOCKED | Browser preferences verified at four levels. Density simulation and native preview cannot resolve the Windows scale or menu gap.
+NET-01,B4,All pages,Brave,BLOCKED,"Host connected. Full DNS, failed attempt attribution and service worker registration visibility unavailable.",W206,BLOCKED | Clean blank and app controls plus fresh restart retained the host and attribution limits.
+NET-01,B4,All pages,Edge,BLOCKED,"Host connected. Full DNS, failed attempt attribution and service worker registration visibility unavailable.",W207,BLOCKED | Clean blank and app controls plus fresh restart retained the host and attribution limits.
+GUIDE-01,B4,Recovery card,Brave,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W208,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+GUIDE-01,B4,Recovery card,Edge,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W209,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+GUIDE-02,B4,Wallet record,Brave,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W210,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+GUIDE-02,B4,Wallet record,Edge,BLOCKED,Native preview not reached in the headless first pass. Labels and blank areas checked. A4 and Letter each fit one print page.,W211,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+WATCH-01,B4,Watch only,Brave,PASS,"Receive, change, account, index, count, navigation and reset. 52 successful comparisons or guards.",W212,
+WATCH-01,B4,Watch only,Edge,PASS,"Receive, change, account, index, count, navigation and reset. 52 successful comparisons or guards.",W213,
+WATCH-02,B4,Watch only,Brave,PASS,"Public formats, input rejection, exports and edits. 69 successful comparisons or guards.",W214,
+WATCH-02,B4,Watch only,Edge,PASS,"Public formats, input rejection, exports and edits. 69 successful comparisons or guards.",W215,
+MODE-01,B4,Expert,Brave,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W216,
+MODE-01,B4,Expert,Edge,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W217,PASS | First and second functional observations agreed.
+MODE-01,B4,Workbench,Brave,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W218,
+MODE-01,B4,Workbench,Edge,PASS,"Demo prefill, empty practice consent, Back, return, four deep links, one fallback and history matched.",W219,
+MAKE-01,B4,Expert,Brave,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W220,
+MAKE-01,B4,Expert,Edge,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W221,
+MAKE-01,B4,Workbench,Brave,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W222,
+MAKE-01,B4,Workbench,Edge,PASS,Every offered source and length produced valid backups. Public testnet rehearsal comparisons agreed.,W223,
+MAKE-02,B4,Expert,Brave,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W224,
+MAKE-02,B4,Expert,Edge,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W225,
+MAKE-02,B4,Workbench,Brave,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W226,
+MAKE-02,B4,Workbench,Edge,PASS,"Input checks, both keypad targets, review masking, cancellation and source-failure shutdown held.",W227,
+WORDS-01,B4,Expert,Brave,PASS,"List, numbering and spelling checks. 26 checks.",W228,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+WORDS-01,B4,Expert,Edge,PASS,"List, numbering and spelling checks. 26 checks.",W229,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+WORDS-01,B4,Workbench,Brave,PASS,"List, numbering and spelling checks. 26 checks.",W230,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+WORDS-01,B4,Workbench,Edge,PASS,"List, numbering and spelling checks. 26 checks.",W231,"PASS | Fresh standalone profile repeated the combined checks. List, numbering and spelling checks. 26 checks."
+REST-01,B4,Expert,Brave,PASS,"Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons.",W232,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons."
+REST-01,B4,Expert,Edge,PASS,"Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons.",W233,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons."
+REST-01,B4,Workbench,Brave,PASS,"Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons.",W234,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons."
+REST-01,B4,Workbench,Edge,PASS,"Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons.",W235,"PASS | Fresh standalone profile repeated the combined checks. Restore formats, validation and passphrase handling. 131 checks. 46/46 full path and address comparisons."
+REST-02,B4,Expert,Brave,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W236,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-02,B4,Expert,Edge,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W237,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-02,B4,Workbench,Brave,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W238,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-02,B4,Workbench,Edge,PASS,Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.,W239,PASS | Fresh standalone profile repeated the combined checks. Bitcoin and EVM profiles. 51 checks. 44/44 full path and address comparisons.
+REST-03,B4,Expert,Brave,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W240,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+REST-03,B4,Expert,Edge,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W241,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+REST-03,B4,Workbench,Brave,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W242,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+REST-03,B4,Workbench,Edge,PASS,"Reference guard, path choice and re-entry. 67 checks. 33/33 full path and address comparisons.",W243,"PASS | Fresh standalone profile with in-flight cancellation and retry. Reference guard, path choice and re-entry. 89 checks. 38/38 full path and address comparisons."
+EXP-01,B4,Expert,Brave,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W244,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+EXP-01,B4,Expert,Edge,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W245,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+EXP-01,B4,Workbench,Brave,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W246,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+EXP-01,B4,Workbench,Edge,PASS,Public and demo exploration. 103 checks. 79/79 full path and address comparisons.,W247,PASS | Fresh standalone profile with in-flight cancellation and retry. Public and demo exploration. 156 checks. 102/102 full path and address comparisons.
+SPLIT-01,B4,Expert,Brave,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W248,
+SPLIT-01,B4,Expert,Edge,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W249,PASS | First and second functional observations agreed.
+SPLIT-01,B4,Workbench,Brave,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W250,
+SPLIT-01,B4,Workbench,Edge,PASS,"Eight exact recoveries, ten transcription checks and all six incomplete, duplicate or mixed-set cases matched.",W251,
+SPLIT-02,B4,Expert,Brave,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W252,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SPLIT-02,B4,Expert,Edge,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W253,PASS | First and second functional observations agreed. Native A4 and Letter each showed one page. Both canceled and returned.
+SPLIT-02,B4,Workbench,Brave,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W254,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SPLIT-02,B4,Workbench,Edge,BLOCKED,Native preview not reached in the headless first pass. Both two-share QR rehearsals recovered the original. A4 and Letter rendered one isolated page each in memory.,W255,PASS | Native A4 and Letter each showed one page. Both canceled and returned.
+SHIFT-01,B4,Expert,Brave,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W256,
+SHIFT-01,B4,Expert,Edge,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W257,PASS | First and second functional observations agreed.
+SHIFT-01,B4,Workbench,Brave,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W258,
+SHIFT-01,B4,Workbench,Edge,PASS,"Independent word and number checks matched 112/112. Ruler, keyboard, corrections and clearing worked.",W259,
+QR-01,B4,Expert,Brave,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W260,
+QR-01,B4,Expert,Edge,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W261,PASS | First and second functional observations agreed.
+QR-01,B4,Workbench,Brave,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W262,
+QR-01,B4,Workbench,Edge,PASS,"All nine encodings matched independent decoding. Import, dismissal, dimensions and asynchronous cancellation checked.",W263,
+SESSION-01,B4,Expert,Brave,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W264,
+SESSION-01,B4,Expert,Edge,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W265,PASS | First and second functional observations agreed.
+SESSION-01,B4,Workbench,Brave,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W266,
+SESSION-01,B4,Workbench,Edge,PASS,"Warnings, mocked clipboard denial, cancellation and delayed denial after Clear, trusted tab switch and simulated reset tested.",W267,
+EXPERT-01,B4,Expert,Brave,PASS,Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.,W268,PASS | Fresh standalone profile repeated the combined checks. Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.
+EXPERT-01,B4,Expert,Edge,PASS,Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.,W269,PASS | Fresh standalone profile repeated the combined checks. Exact paths and range boundaries. 57 checks. 27/27 full path and address comparisons.
+PAIR-01,B4,Expert,Brave,PASS,"Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons.",W270,"PASS | Fresh standalone profile repeated the combined checks. Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons."
+PAIR-01,B4,Expert,Edge,PASS,"Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons.",W271,"PASS | Fresh standalone profile repeated the combined checks. Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons."
+PAIR-01,B4,Workbench,Brave,PASS,"Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons.",W272,"PASS | Fresh standalone profile repeated the combined checks. Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons."
+PAIR-01,B4,Workbench,Edge,PASS,"Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons.",W273,"PASS | Fresh standalone profile repeated the combined checks. Nonconsecutive references, case warning and remask. 54 checks. 45/45 full path and address comparisons."
+PRO-01,B4,Expert,Brave,PASS,Physical and digital controls exposed expected methods and thresholds. Longer-record references agreed.,W274,
+PRO-01,B4,Expert,Edge,PASS,Physical and digital controls exposed expected methods and thresholds. Longer-record references agreed.,W275,
+PRO-02,B4,Expert,Brave,PASS,All supported dice-only rule and length pairs matched their independent references. Mixed replay cautions present.,W276,
+PRO-02,B4,Expert,Edge,PASS,All supported dice-only rule and length pairs matched their independent references. Mixed replay cautions present.,W277,
+PRO-03,B4,Workbench,Brave,PASS,Workbench kept fixed counts and independent confirmation. Flexible Expert controls absent as expected.,W278,
+PRO-03,B4,Workbench,Edge,PASS,Workbench kept fixed counts and independent confirmation. Flexible Expert controls absent as expected.,W279,
+PC-01,B4,Expert,Brave,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W280,
+PC-01,B4,Expert,Edge,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W281,
+PC-01,B4,Workbench,Brave,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W282,
+PC-01,B4,Workbench,Edge,PASS,Rejected replacements preserved both fields and blocked generation until deliberate resolution.,W283,
+PC-02,B4,Expert,Brave,PASS,Both recovery routes replayed the complete test record. Shortcut began empty without inspector controls.,W284,
+PC-02,B4,Expert,Edge,PASS,Both recovery routes replayed the complete test record. Shortcut began empty without inspector controls.,W285,
+PC-03,B4,Expert,Brave,PASS,Only matching nonempty pairs confirmed. Unchecked single-entry state carried a caution.,W286,
+PC-03,B4,Expert,Edge,PASS,Only matching nonempty pairs confirmed. Unchecked single-entry state carried a caution.,W287,
+PC-04,B4,Expert,Brave,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W288,
+PC-04,B4,Expert,Edge,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W289,
+PC-04,B4,Workbench,Brave,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W290,
+PC-04,B4,Workbench,Edge,PASS,UTF-8 and one leading signature accepted. Both forms respected their displayed byte limits.,W291,
+PC-05,B4,Expert,Brave,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W292,
+PC-05,B4,Expert,Edge,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W293,PASS | First and second functional observations agreed.
+PC-05,B4,Workbench,Brave,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W294,
+PC-05,B4,Workbench,Edge,PASS,"Three Legacy QR closures, active and hidden clearing, backup details, draft masking and navigation matched.",W295,
+PC-06,B4,Expert,Brave,PASS,Literal boundary warnings and stale-result clearing held on Create and both replay routes.,W296,
+PC-06,B4,Expert,Edge,PASS,Literal boundary warnings and stale-result clearing held on Create and both replay routes.,W297,
+PC-07,B4,Expert,Brave,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W298,
+PC-07,B4,Expert,Edge,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W299,PASS | First and second functional observations agreed.
+PC-07,B4,Workbench,Brave,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W300,
+PC-07,B4,Workbench,Edge,PASS,Typed ASCII minus and selected input matched in a synthetic copy sink. Both bases passed 22 round trips.,W301,
+R2-SPLIT-01,B2,Expert,Brave,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W302,
+R2-SPLIT-01,B2,Expert,Edge,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W303,
+R2-SPLIT-01,B2,Workbench,Brave,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W304,
+R2-SPLIT-01,B2,Workbench,Edge,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W305,
+R2-SPLIT-01,B3,Expert,Brave,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W306,
+R2-SPLIT-01,B3,Expert,Edge,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W307,
+R2-SPLIT-01,B3,Workbench,Brave,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W308,
+R2-SPLIT-01,B3,Workbench,Edge,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W309,
+R2-SPLIT-01,B4,Expert,Brave,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W310,
+R2-SPLIT-01,B4,Expert,Edge,BLOCKED,Repeated listener callbacks obscured ten tab transitions in the first probe. Both recovery comparisons succeeded.,W311,PASS | Per-switch recorder confirmed all 12 tab cycles and both complete reconstructions.
+R2-SPLIT-01,B4,Workbench,Brave,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W312,
+R2-SPLIT-01,B4,Workbench,Edge,PASS,"Independent reveals, trusted tabs, recovery and clean exit matched at both lengths. Real-time and minimize observations separate.",W313,
+R2-ROLL-01,B2,Expert,Brave,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W314,
+R2-ROLL-01,B2,Expert,Edge,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W315,
+R2-ROLL-01,B2,Workbench,Brave,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W316,
+R2-ROLL-01,B2,Workbench,Edge,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W317,
+R2-ROLL-01,B3,Expert,Brave,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W318,
+R2-ROLL-01,B3,Expert,Edge,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W319,
+R2-ROLL-01,B3,Workbench,Brave,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W320,
+R2-ROLL-01,B3,Workbench,Edge,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W321,
+R2-ROLL-01,B4,Expert,Brave,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W322,
+R2-ROLL-01,B4,Expert,Edge,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W323,
+R2-ROLL-01,B4,Workbench,Brave,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W324,
+R2-ROLL-01,B4,Workbench,Edge,PASS,"Controlled replacement removed stale reviews immediately. Generation, both completion orders and timers checked.",W325,
+R2-REST-01,B2,Expert,Brave,PASS,Classic distributed guidance and reference recovery. 480 checks. 360/360 full path and address comparisons.,W326,
+R2-REST-01,B2,Expert,Edge,PASS,Classic distributed guidance and reference recovery. 480 checks. 360/360 full path and address comparisons.,W327,
+R2-REST-01,B2,Workbench,Brave,PASS,Classic distributed guidance and reference recovery. 480 checks. 360/360 full path and address comparisons.,W328,
+R2-REST-01,B2,Workbench,Edge,PASS,Classic distributed guidance and reference recovery. 480 checks. 360/360 full path and address comparisons.,W329,
+R2-REST-CONTROL-01,B3,Expert,Brave,PASS,Distributed guidance and reference recovery with nonconsecutive controls. 460 checks. 340/340 full path and address comparisons.,W330,
+R2-REST-CONTROL-01,B3,Expert,Edge,PASS,Distributed guidance and reference recovery with nonconsecutive controls. 460 checks. 340/340 full path and address comparisons.,W331,
+R2-REST-CONTROL-01,B3,Workbench,Brave,PASS,Distributed guidance and reference recovery with nonconsecutive controls. 460 checks. 340/340 full path and address comparisons.,W332,
+R2-REST-CONTROL-01,B3,Workbench,Edge,PASS,Distributed guidance and reference recovery with nonconsecutive controls. 460 checks. 340/340 full path and address comparisons.,W333,
+R2-REST-CONTROL-01,B4,Expert,Brave,PASS,Distributed guidance and reference recovery with nonconsecutive controls. 460 checks. 340/340 full path and address comparisons.,W334,
+R2-REST-CONTROL-01,B4,Expert,Edge,PASS,Distributed guidance and reference recovery with nonconsecutive controls. 460 checks. 340/340 full path and address comparisons.,W335,
+R2-REST-CONTROL-01,B4,Workbench,Brave,PASS,Distributed guidance and reference recovery with nonconsecutive controls. 460 checks. 340/340 full path and address comparisons.,W336,
+R2-REST-CONTROL-01,B4,Workbench,Edge,PASS,Distributed guidance and reference recovery with nonconsecutive controls. 460 checks. 340/340 full path and address comparisons.,W337,
+R2-DIGITAL-MASK,B2,Expert,Brave,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W338,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B2,Expert,Edge,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W339,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B2,Workbench,Brave,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W340,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B2,Workbench,Edge,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W341,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B3,Expert,Brave,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W342,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B3,Expert,Edge,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W343,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B3,Workbench,Brave,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W344,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B3,Workbench,Edge,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W345,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B4,Expert,Brave,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W346,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B4,Expert,Edge,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W347,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B4,Workbench,Brave,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W348,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-DIGITAL-MASK,B4,Workbench,Edge,BLOCKED,Offline and focus precondition failed in the first tab driver. Direct review and history samples completed.,W349,FAIL | Corrected tab and real idle trials passed. Denied digital copy left a readable secondary field after explicit mask and expiration.
+R2-AX-01,B2,Expert,Brave,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W350,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B2,Expert,Edge,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W351,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B2,Workbench,Brave,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W352,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B2,Workbench,Edge,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W353,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B3,Expert,Brave,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W354,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B3,Expert,Edge,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W355,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B3,Workbench,Brave,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W356,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B3,Workbench,Edge,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W357,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B4,Expert,Brave,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W358,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B4,Expert,Edge,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W359,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B4,Workbench,Brave,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W360,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
+R2-AX-01,B4,Workbench,Edge,FAIL,Direct QR closing restored safe focus. Keyboard Hide now then Resume left focus on body in all six flows.,W361,FAIL | Legacy repeat still focused the page body at 1.25 seconds. Narrator speech unverified.
