@@ -1,0 +1,172 @@
+{
+ "engine": "chromium",
+ "rows": [
+  {
+   "ed": "B2",
+   "pg": "recovery-card",
+   "checks": {
+    "printed": true
+   }
+  },
+  {
+   "ed": "B2",
+   "pg": "watch-only",
+   "checks": {
+    "CSV": true,
+    "Address QR": true,
+    "Show public key QR": true,
+    "exportsInvalidated": true
+   },
+   "Show descriptor QR": "absent on example"
+  },
+  {
+   "ed": "B2",
+   "pg": "workbench",
+   "checks": {
+    "hyphen": true,
+    "drag": true,
+    "identity_0": true,
+    "identity_2048": true,
+    "identity_-2048": true,
+    "identity_1000000000000": true,
+    "identity_-1000000000000": true,
+    "identity_1": true,
+    "identity_-1": true,
+    "consent": true,
+    "gateExited": true,
+    "unknown": true
+   }
+  },
+  {
+   "ed": "B2",
+   "pg": "expert",
+   "checks": {
+    "hyphen": true,
+    "drag": true,
+    "identity_0": true,
+    "identity_2048": true,
+    "identity_-2048": true,
+    "identity_1000000000000": true,
+    "identity_-1000000000000": true,
+    "identity_1": true,
+    "identity_-1": true,
+    "consent": true,
+    "gateExited": true,
+    "unknown": true
+   }
+  },
+  {
+   "ed": "B3",
+   "pg": "recovery-card",
+   "checks": {
+    "printed": true
+   }
+  },
+  {
+   "ed": "B3",
+   "pg": "watch-only",
+   "checks": {
+    "CSV": true,
+    "Address QR": true,
+    "Show public key QR": true,
+    "exportsInvalidated": true
+   },
+   "Show descriptor QR": "absent on example"
+  },
+  {
+   "ed": "B3",
+   "pg": "workbench",
+   "checks": {
+    "hyphen": true,
+    "drag": true,
+    "identity_0": true,
+    "identity_2048": true,
+    "identity_-2048": true,
+    "identity_1000000000000": true,
+    "identity_-1000000000000": true,
+    "identity_1": true,
+    "identity_-1": true,
+    "consent": true,
+    "gateExited": true,
+    "unknown": true
+   }
+  },
+  {
+   "ed": "B3",
+   "pg": "expert",
+   "checks": {
+    "hyphen": true,
+    "drag": true,
+    "identity_0": true,
+    "identity_2048": true,
+    "identity_-2048": true,
+    "identity_1000000000000": true,
+    "identity_-1000000000000": true,
+    "identity_1": true,
+    "identity_-1": true,
+    "consent": true,
+    "gateExited": true,
+    "unknown": true
+   }
+  },
+  {
+   "ed": "B4",
+   "pg": "recovery-card",
+   "checks": {
+    "printed": true
+   }
+  },
+  {
+   "ed": "B4",
+   "pg": "watch-only",
+   "checks": {
+    "CSV": true,
+    "Address QR": true,
+    "Show public key QR": true,
+    "exportsInvalidated": true
+   },
+   "Show descriptor QR": "absent on example"
+  },
+  {
+   "ed": "B4",
+   "pg": "workbench",
+   "checks": {
+    "hyphen": true,
+    "drag": true,
+    "identity_0": true,
+    "identity_2048": true,
+    "identity_-2048": true,
+    "identity_1000000000000": true,
+    "identity_-1000000000000": true,
+    "identity_1": true,
+    "identity_-1": true,
+    "consent": true,
+    "gateExited": true,
+    "unknown": true
+   }
+  },
+  {
+   "ed": "B4",
+   "pg": "expert",
+   "checks": {
+    "hyphen": true,
+    "drag": true,
+    "identity_0": true,
+    "identity_2048": true,
+    "identity_-2048": true,
+    "identity_1000000000000": true,
+    "identity_-1000000000000": true,
+    "identity_1": true,
+    "identity_-1": true,
+    "consent": true,
+    "gateExited": true,
+    "unknown": true
+   }
+  }
+ ],
+ "errors": 0,
+ "downloads": 0,
+ "external": 0,
+ "sockets": 0,
+ "version": "153.0.8010.12"
+}

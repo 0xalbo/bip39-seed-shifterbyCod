@@ -1,0 +1,518 @@
+{
+ "revision": "R2",
+ "engine": "chromium",
+ "host": "linux",
+ "localFilesOnly": true,
+ "offlineEmulation": true,
+ "external": 0,
+ "exceptions": 0,
+ "sockets": 0,
+ "csp": 0,
+ "rows": [
+  {
+   "s": "index.html",
+   "checks": {
+    "version": true,
+    "anchors": true,
+    "detailsB2": true,
+    "detailsB3": true,
+    "detailsB4": true,
+    "numbering1": true,
+    "numbering0": true,
+    "jump": true,
+    "compare": true,
+    "localDocs": true
+   },
+   "archives": [
+    {
+     "file": "B3/Lite.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B2/Classic.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B4/Pro.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B3/Lite.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B2/Classic.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B4/Pro.zip",
+     "name": true,
+     "match": true
+    }
+   ]
+  },
+  {
+   "s": "B2",
+   "mode": "combined",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/watch-only.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "publicWatch": true,
+     "clear": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/workbench.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/expert.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/recovery-card.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/wallet-record.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B2",
+   "mode": "standalone",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/watch-only.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "publicWatch": true,
+     "clear": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/workbench.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/expert.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/recovery-card.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/wallet-record.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B3",
+   "mode": "combined",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/watch-only.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "publicWatch": true,
+     "clear": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/workbench.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/expert.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/recovery-card.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/wallet-record.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B3",
+   "mode": "standalone",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/watch-only.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "publicWatch": true,
+     "clear": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/workbench.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/expert.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/recovery-card.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/wallet-record.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B4",
+   "mode": "combined",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/watch-only.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "publicWatch": true,
+     "clear": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/workbench.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/expert.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/recovery-card.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/wallet-record.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B4",
+   "mode": "standalone",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/watch-only.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "publicWatch": true,
+     "clear": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/workbench.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/expert.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/recovery-card.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    },
+    {
+     "page": "release/wallet-record.html",
+     "wordList": false,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  }
+ ],
+ "interrupted": [],
+ "version": "153.0.8010.12"
+}

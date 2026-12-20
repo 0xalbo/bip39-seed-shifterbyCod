@@ -1,0 +1,38 @@
+{
+  "engine": "Chrome for Testing",
+  "events": {
+    "unexpected": 0,
+    "exceptions": 0,
+    "sockets": 0
+  },
+  "rows": [
+    {
+      "ed": "B2",
+      "form": "expert",
+      "loaded": true,
+      "revealed": true,
+      "hidden": true,
+      "covered": false,
+      "masked": true
+    },
+    {
+      "ed": "B3",
+      "form": "expert",
+      "loaded": true,
+      "revealed": true,
+      "hidden": true,
+      "covered": false,
+      "masked": true
+    },
+    {
+      "ed": "B4",
+      "form": "expert",
+      "loaded": true,
+      "revealed": true,
+      "hidden": true,
+      "covered": false,
+      "masked": true
+    }
+  ],
+  "version": "Chrome/153.0.8010.12"
+}

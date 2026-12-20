@@ -1,0 +1,43 @@
+{
+  "finding": "PC-07",
+  "release": "Flexible-Dice",
+  "engine": "firefox",
+  "version": "155.0",
+  "external": 0,
+  "errors": 0,
+  "sockets": 0,
+  "rows": [
+    {
+      "edition": "B2",
+      "page": "expert",
+      "checks": {
+        "requiredAndLabeled": true,
+        "emptyExposesMissing": true,
+        "emptyBlocked": true,
+        "descriptionLinked": true,
+        "narrowView": true,
+        "validNegative": true,
+        "negativeCaption": true,
+        "negativeRuler": true,
+        "resultRevealed": true,
+        "unchangedAsciiGrammar": true,
+        "invalidated": true,
+        "specificHint": true,
+        "restoreCaption": true,
+        "oppositeSign": true,
+        "stepPreservesAscii": true,
+        "identity": true
+      },
+      "stage": "restore",
+      "error": "Error"
+    },
+    {
+      "edition": "B2",
+      "page": "workbench",
+      "checks": {}
+    }
+  ],
+  "passed": 16,
+  "total": 16,
+  "ok": false
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "mode": "concurrent",
+    "before": {
+      "focused": true,
+      "exact": false,
+      "count": 12
+    },
+    "after": {
+      "covered": true,
+      "explicitControl": true,
+      "exact": false,
+      "count": 12
+    },
+    "prefix": {
+      "inputExact": true,
+      "offers": 1
+    }
+  },
+  {
+    "mode": "concurrent",
+    "before": {
+      "focused": true,
+      "exact": false,
+      "count": 12
+    },
+    "after": {
+      "covered": true,
+      "explicitControl": true,
+      "exact": false,
+      "count": 12
+    },
+    "prefix": {
+      "inputExact": true,
+      "offers": 1
+    }
+  },
+  {
+    "mode": "serial",
+    "before": {
+      "focused": true,
+      "exact": true,
+      "count": 24
+    },
+    "after": {
+      "covered": true,
+      "explicitControl": true,
+      "exact": true,
+      "count": 24
+    },
+    "prefix": {
+      "inputExact": true,
+      "offers": 1
+    }
+  }
+]

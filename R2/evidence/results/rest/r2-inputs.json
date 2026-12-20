@@ -1,0 +1,15 @@
+{
+  "archive": "Seed-Shifter-Flexible-Dice-R2-All.zip",
+  "sha256": "9d656a97815ae1042e230f423046155829d7aafbc28654ab80c831e212052e35",
+  "pageAndGuideDigests": {
+    "B2/release/expert.html": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+    "B2/release/workbench.html": "066be15e6ff75238df633bc66fbe1afeba02ddfbae2a04f0fc7295cee963326b",
+    "B2/START-HERE.txt": "62ae5665e67ca264dcf25f38b75b1ccc6bc1f80dbbce3c092b56030d6df019bb",
+    "B3/release/expert.html": "7bc7ab6d2e63a12ba353b987b16d45dd0540f1d33be692801be5aa8bae05deb4",
+    "B3/release/workbench.html": "97ffa31edc7402ed840f2787764557a152f98c791b55ad9985c2dc9bedc56ce4",
+    "B3/START-HERE.txt": "e15156541ea0990b62f2368b8085e25f277b9ba05b06645656c7109b6f460f76",
+    "B4/release/expert.html": "9d65b41f877c9b4fdb12eb8d5aedf0a67be0036ec3ea295f06e4e4b35c17f648",
+    "B4/release/workbench.html": "c714eb7bc682758fd595b636fe4e27a45778567719f371490c773d966a062ac7",
+    "B4/START-HERE.txt": "5d6910fcdc4dfdfea43b31e4782b3054b0a56031ad94943df02b699b5cd654e9"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "phase": "baseline",
+  "rows": [
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "digital",
+      "engine": "Playwright Chromium",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "digital",
+      "engine": "Playwright Chromium",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "digital",
+      "engine": "Playwright Chromium",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "digital",
+      "engine": "Playwright Chromium",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "digital",
+      "engine": "Playwright Chromium",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "digital",
+      "engine": "Playwright Chromium",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "digital",
+      "engine": "WebKit",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "digital",
+      "engine": "WebKit",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "digital",
+      "engine": "WebKit",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "digital",
+      "engine": "WebKit",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "digital",
+      "engine": "WebKit",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "digital",
+      "engine": "WebKit",
+      "trials": [],
+      "tests": {},
+      "stage": "enter",
+      "error": "TimeoutError",
+      "complete": false
+    }
+  ],
+  "engines": [
+    {
+      "engine": "Playwright Chromium",
+      "version": "153.0.8010.12"
+    },
+    {
+      "engine": "WebKit",
+      "version": "26.6"
+    }
+  ],
+  "exceptions": 0,
+  "external": 0,
+  "sockets": 0,
+  "total": 0,
+  "pass": 0,
+  "stale": 0,
+  "trials": 0
+}

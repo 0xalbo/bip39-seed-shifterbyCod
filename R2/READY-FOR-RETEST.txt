@@ -1,0 +1,60 @@
+INDEPENDENT WINDOWS AUDIT REQUEST
+Seed Shifter 2.5.0 PC · Flexible Dice R2
+B2 Classic, B3 Lite and B4 Pro
+
+Act as the independent auditor. Read and carry out the complete instructions below, including the linked scope and native Windows procedure. Publish a fresh sanitized report and return the verified GitHub commit and report links. All materials are in the public repository. No attachments or prior conversation are required.
+
+START HERE
+https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/r2-windows-audit/R2/WINDOWS-AUDITOR.md
+
+Project 0xalbo/bip39-seed-shifterbyCod · GitHub ID 1499285542
+Application commit 839330e935d093db5f196897c529baff2c8e2969
+Handoff branch r2-windows-audit
+https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/r2-windows-audit/R2
+Record the exact handoff HEAD separately. Test only the R2 distributions. Do not change any application, original, historical audit, permission or other branch.
+
+APPLICATION DOWNLOADS AND SHA-256
+https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/839330e935d093db5f196897c529baff2c8e2969/R2/downloads/Seed-Shifter-Flexible-Dice-R2-All.zip
+9d656a97815ae1042e230f423046155829d7aafbc28654ab80c831e212052e35
+
+https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/839330e935d093db5f196897c529baff2c8e2969/R2/downloads/Seed-Shifter-B2-Classic-R2.zip
+9075269ac0f228efe62248f8868933a2b6ff814ffa2a6e14c316b79bbee591d4
+
+https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/839330e935d093db5f196897c529baff2c8e2969/R2/downloads/Seed-Shifter-B3-Lite-R2.zip
+73ef1162d83096cacc3f01a57e26acf6676b59529120270ef66154486e35de75
+
+https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/839330e935d093db5f196897c529baff2c8e2969/R2/downloads/Seed-Shifter-B4-Pro-R2.zip
+43974eb6de3cbf7d2e6cbbc826d892b156c7b919758e075b88469462f8cd7a24
+
+AUDIT KIT
+Full test scope
+https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/r2-windows-audit/R2/windows/FULL-SCOPE.md
+Blank coverage inventory
+https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/r2-windows-audit/R2/windows/COVERAGE.csv
+Native Windows procedure and local worksheets
+https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/r2-windows-audit/R2/windows/NATIVE-WINDOWS.md
+Disposable test fixtures
+https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/r2-windows-audit/R2/windows/fixtures
+Developer report
+https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/r2-windows-audit/R2/downloads/Seed-Shifter-R2-Report.md
+Developer evidence and tests
+https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/r2-windows-audit/R2/evidence
+Finding history
+https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/r2-windows-audit/R2/R1-TO-R2-FINDINGS.md
+
+VERIFY INDEPENDENTLY
+Test every one of the 361 assigned rows, including all 301 original assignments. Use both Brave and Edge, all 19 pages, the combined ZIP and each standalone ZIP. Investigate other issues beyond the assigned cases. Confirm or challenge every developer claim.
+
+The R2 changes target Split and Combine concealment after Resume, roll review cleanup on replacement and Classic's rehearsal versus trusted-reference guidance.
+R2-DIGITAL-MASK · Digital roll history and the last face require fresh disclosure after Resume.
+R2-AX-01 · Keyboard focus must move to safe controls after full-secret QR reveal and dismissal.
+Retest PC-01 through PC-07 covering failed replacements, recovery routes, counts, UTF-8, concealment, short-record warnings and signed shifts.
+
+Use disposable public examples only, offline. No real secrets, devices, private-key inspection, Wallet Lab, account unlocking, transaction preparation, signing, broadcasts or funds. This is an unsigned experimental package derived from packaged files. Full original source provenance, production readiness and safety with funds are unestablished. The developer's checks do not count as independent Windows evidence.
+
+Complete live Narrator and exhaustive keyboard and dialog checks, actual Windows display scaling, browser zoom and print previews. Observe real 10-minute Hide and 15-minute Clear, Extend and Resume. Use a dedicated disconnected Windows host with independent monitoring. Retain all six WIN-02 and six NET-01 rows individually. Report unresolved limitations openly. Preserve initial failures and every repeat.
+
+RESULTS
+https://github.com/0xalbo/bip39-seed-shifterbyCod/blob/r2-windows-audit/R2/windows/PUBLISH.md
+https://github.com/0xalbo/bip39-seed-shifterbyCod/tree/r2-windows-results/R2/windows/results
+After closing all offline sessions, publish exactly REPORT.md, COVERAGE.csv, EVIDENCE.md and SHA256SUMS in one additive commit under R2/windows/results/YYYYMMDDTHHMMSSZ/ on r2-windows-results. Use the actual UTC run stamp. Never overwrite, force-push or upload sensitive data or identifiers. Verify the remote files and return the commit and commit-pinned report links with separate edition decisions. If blocked, keep the sanitized files and report the exact reason.

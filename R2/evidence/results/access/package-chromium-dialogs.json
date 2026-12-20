@@ -1,0 +1,2389 @@
+{
+ "revision": "R2",
+ "engine": "chromium",
+ "host": "linux",
+ "localFilesOnly": true,
+ "offlineEmulation": true,
+ "external": 0,
+ "exceptions": 0,
+ "sockets": 0,
+ "csp": 0,
+ "rows": [
+  {
+   "s": "B2/release/workbench.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 24,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 6,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 24,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "mismatch",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 24,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "explore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 20,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 20,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "copy warning",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 23,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 23,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "full QR consent",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 5,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "full QR preview",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "split",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 14,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 14,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 13,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 13,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share QR warning",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 1
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true,
+    "copyCanceled": true
+   }
+  },
+  {
+   "s": "B2/release/watch-only.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "watch rows",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 24,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "watch details",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 25,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 25,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 25,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 25,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "address QR",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "publicClose": true
+   }
+  },
+  {
+   "s": "B2/release/expert.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 24,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 6,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 24,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "mismatch",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 24,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "explore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 20,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 20,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "copy warning",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 23,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 23,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "full QR consent",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 5,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "full QR preview",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "split",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 14,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 14,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 13,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 13,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share QR warning",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 1
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true,
+    "copyCanceled": true
+   }
+  },
+  {
+   "s": "B3/release/workbench.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 6,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "mismatch",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "explore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 20,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 20,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "copy warning",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 23,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 23,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "full QR consent",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 5,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "full QR preview",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "split",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 14,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 14,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 13,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 13,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share QR warning",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 1
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true,
+    "copyCanceled": true
+   }
+  },
+  {
+   "s": "B3/release/watch-only.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "watch rows",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 24,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "watch details",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 25,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 25,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 25,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 25,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "address QR",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "publicClose": true
+   }
+  },
+  {
+   "s": "B3/release/expert.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 6,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "mismatch",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "explore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 20,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 20,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "copy warning",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 23,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 23,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "full QR consent",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 5,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "full QR preview",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "split",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 14,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 14,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 13,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 13,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share QR warning",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 1
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true,
+    "copyCanceled": true
+   }
+  },
+  {
+   "s": "B4/release/workbench.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 6,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "mismatch",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "explore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 20,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 20,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "copy warning",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 23,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 23,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "full QR consent",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 5,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "full QR preview",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "split",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 14,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 14,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 13,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 13,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share QR warning",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 1
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true,
+    "copyCanceled": true
+   }
+  },
+  {
+   "s": "B4/release/watch-only.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "watch rows",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 24,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "watch details",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 25,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 25,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 25,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 25,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "address QR",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "publicClose": true
+   }
+  },
+  {
+   "s": "B4/release/expert.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 6,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "mismatch",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 26,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "explore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 20,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 20,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 20,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "copy warning",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 23,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 23,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 23,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "full QR consent",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 5,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "full QR preview",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 3,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "split",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 14,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 14,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 14,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 13,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 13,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 13,
+      "unnamed": []
+     }
+    },
+    {
+     "name": "share QR warning",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 3,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 3,
+       "ok": true
+      }
+     ],
+     "ax": {
+      "roles": 4,
+      "unnamed": []
+     },
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 1
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true,
+    "copyCanceled": true
+   }
+  }
+ ],
+ "interrupted": [
+  {
+   "s": "B2/release/workbench.html",
+   "phase": "share QR warning",
+   "type": "TimeoutError",
+   "line": "45"
+  },
+  {
+   "s": "B2/release/expert.html",
+   "phase": "share QR warning",
+   "type": "TimeoutError",
+   "line": "45"
+  },
+  {
+   "s": "B3/release/workbench.html",
+   "phase": "share QR warning",
+   "type": "TimeoutError",
+   "line": "45"
+  },
+  {
+   "s": "B3/release/expert.html",
+   "phase": "share QR warning",
+   "type": "TimeoutError",
+   "line": "45"
+  },
+  {
+   "s": "B4/release/workbench.html",
+   "phase": "share QR warning",
+   "type": "TimeoutError",
+   "line": "45"
+  },
+  {
+   "s": "B4/release/expert.html",
+   "phase": "share QR warning",
+   "type": "TimeoutError",
+   "line": "45"
+  }
+ ],
+ "version": "153.0.8010.12"
+}

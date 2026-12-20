@@ -1,0 +1,93 @@
+{
+ "revision": "R2",
+ "engine": "webkit",
+ "host": "linux",
+ "localFilesOnly": true,
+ "offlineEmulation": false,
+ "external": 6,
+ "exceptions": 0,
+ "sockets": 0,
+ "csp": 0,
+ "rows": [
+  {
+   "s": "B2",
+   "mode": "combined",
+   "signals": [
+    {
+     "protocol": "blob:",
+     "type": "xhr",
+     "localObject": true
+    }
+   ],
+   "failed": true,
+   "derived": 0
+  },
+  {
+   "s": "B2",
+   "mode": "standalone",
+   "signals": [
+    {
+     "protocol": "blob:",
+     "type": "xhr",
+     "localObject": true
+    }
+   ],
+   "failed": true,
+   "derived": 0
+  },
+  {
+   "s": "B3",
+   "mode": "combined",
+   "signals": [
+    {
+     "protocol": "blob:",
+     "type": "xhr",
+     "localObject": true
+    }
+   ],
+   "failed": true,
+   "derived": 0
+  },
+  {
+   "s": "B3",
+   "mode": "standalone",
+   "signals": [
+    {
+     "protocol": "blob:",
+     "type": "xhr",
+     "localObject": true
+    }
+   ],
+   "failed": true,
+   "derived": 0
+  },
+  {
+   "s": "B4",
+   "mode": "combined",
+   "signals": [
+    {
+     "protocol": "blob:",
+     "type": "xhr",
+     "localObject": true
+    }
+   ],
+   "failed": true,
+   "derived": 0
+  },
+  {
+   "s": "B4",
+   "mode": "standalone",
+   "signals": [
+    {
+     "protocol": "blob:",
+     "type": "xhr",
+     "localObject": true
+    }
+   ],
+   "failed": true,
+   "derived": 0
+  }
+ ],
+ "interrupted": [],
+ "version": "26.6"
+}

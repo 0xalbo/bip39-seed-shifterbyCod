@@ -1,0 +1,60 @@
+{
+  "branch": "Flexible-Dice",
+  "totals": {
+    "engine": "chromium",
+    "version": "153.0.8010.12",
+    "exceptions": 0,
+    "nonlocal": 0,
+    "ws": 0
+  },
+  "rows": [
+    {
+      "edition": "B2",
+      "page": "workbench",
+      "asciiAccepted": true,
+      "showsUnicode": false,
+      "unicodeAccepted": false,
+      "unicodePrompts": true
+    },
+    {
+      "edition": "B2",
+      "page": "expert",
+      "asciiAccepted": true,
+      "showsUnicode": false,
+      "unicodeAccepted": false,
+      "unicodePrompts": true
+    },
+    {
+      "edition": "B3",
+      "page": "workbench",
+      "asciiAccepted": true,
+      "showsUnicode": false,
+      "unicodeAccepted": false,
+      "unicodePrompts": true
+    },
+    {
+      "edition": "B3",
+      "page": "expert",
+      "asciiAccepted": true,
+      "showsUnicode": false,
+      "unicodeAccepted": false,
+      "unicodePrompts": true
+    },
+    {
+      "edition": "B4",
+      "page": "workbench",
+      "asciiAccepted": true,
+      "showsUnicode": false,
+      "unicodeAccepted": false,
+      "unicodePrompts": true
+    },
+    {
+      "edition": "B4",
+      "page": "expert",
+      "asciiAccepted": true,
+      "showsUnicode": false,
+      "unicodeAccepted": false,
+      "unicodePrompts": true
+    }
+  ]
+}

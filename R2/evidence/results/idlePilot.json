@@ -1,0 +1,369 @@
+{
+  "type": "pilot only",
+  "engine": "chromium",
+  "version": "153.0.8010.12",
+  "rows": [
+    {
+      "ed": "B2",
+      "form": "expert",
+      "action": "Extend",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 19,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 88,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 14970
+    },
+    {
+      "ed": "B2",
+      "form": "expert",
+      "action": "Resume",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 9,
+          "foreground": true,
+          "cover": true,
+          "draft": true,
+          "visible": false,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 79,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": false,
+          "reveal": true,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 13717
+    },
+    {
+      "ed": "B2",
+      "form": "workbench",
+      "action": "Extend",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 11,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 53,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 12665
+    },
+    {
+      "ed": "B2",
+      "form": "workbench",
+      "action": "Resume",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 9,
+          "foreground": true,
+          "cover": true,
+          "draft": true,
+          "visible": false,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 55,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": false,
+          "reveal": true,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 11438
+    },
+    {
+      "ed": "B3",
+      "form": "expert",
+      "action": "Extend",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 17,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 44,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 10385
+    },
+    {
+      "ed": "B3",
+      "form": "expert",
+      "action": "Resume",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 22,
+          "foreground": true,
+          "cover": true,
+          "draft": true,
+          "visible": false,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 40,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": false,
+          "reveal": true,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 9456
+    },
+    {
+      "ed": "B3",
+      "form": "workbench",
+      "action": "Extend",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 20,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 38,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 8328
+    },
+    {
+      "ed": "B3",
+      "form": "workbench",
+      "action": "Resume",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 14,
+          "foreground": true,
+          "cover": true,
+          "draft": true,
+          "visible": false,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 42,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": false,
+          "reveal": true,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 6820
+    },
+    {
+      "ed": "B4",
+      "form": "expert",
+      "action": "Extend",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 24,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 53,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 5030
+    },
+    {
+      "ed": "B4",
+      "form": "expert",
+      "action": "Resume",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 20,
+          "foreground": true,
+          "cover": true,
+          "draft": true,
+          "visible": false,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 47,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": false,
+          "reveal": true,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 3523
+    },
+    {
+      "ed": "B4",
+      "form": "workbench",
+      "action": "Extend",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 43,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 46,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": true,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 2221
+    },
+    {
+      "ed": "B4",
+      "form": "workbench",
+      "action": "Resume",
+      "observations": [
+        {
+          "label": "before",
+          "elapsedMs": 9,
+          "foreground": true,
+          "cover": true,
+          "draft": true,
+          "visible": false,
+          "reveal": false,
+          "home": false,
+          "expired": false
+        },
+        {
+          "label": "reset",
+          "elapsedMs": 39,
+          "foreground": true,
+          "cover": false,
+          "draft": true,
+          "visible": false,
+          "reveal": true,
+          "home": false,
+          "expired": false
+        }
+      ],
+      "resetAfterMs": 451
+    }
+  ],
+  "errors": 0,
+  "external": 0
+}

@@ -1,0 +1,670 @@
+{
+  "phase": "baseline",
+  "rows": [
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": false,
+          "stale": true
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true
+      },
+      "complete": true
+    }
+  ],
+  "engines": [
+    {
+      "engine": "Playwright Chromium",
+      "version": "153.0.8010.12"
+    },
+    {
+      "engine": "WebKit",
+      "version": "26.6"
+    }
+  ],
+  "exceptions": 0,
+  "external": 0,
+  "sockets": 0,
+  "total": 48,
+  "pass": 48,
+  "stale": 48,
+  "trials": 48
+}

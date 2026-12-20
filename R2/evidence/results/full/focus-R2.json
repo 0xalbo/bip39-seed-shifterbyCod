@@ -1,0 +1,131 @@
+{
+  "samples": [
+    {
+      "page": "expert",
+      "concurrent": true,
+      "unexpected": 0,
+      "differentExample": true,
+      "initial": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": true,
+        "fixture": false,
+        "outputOriginal": false,
+        "outputFixture": false
+      },
+      "afterFill": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": true,
+        "fixture": false,
+        "outputOriginal": false,
+        "outputFixture": false
+      },
+      "beforeSubmit": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": true,
+        "fixture": false,
+        "outputOriginal": false,
+        "outputFixture": false
+      },
+      "revealed": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": true,
+        "fixture": false,
+        "outputOriginal": true,
+        "outputFixture": false
+      }
+    },
+    {
+      "page": "workbench",
+      "concurrent": true,
+      "unexpected": 0,
+      "differentExample": true,
+      "initial": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": true,
+        "fixture": false,
+        "outputOriginal": false,
+        "outputFixture": false
+      },
+      "afterFill": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": true,
+        "fixture": false,
+        "outputOriginal": false,
+        "outputFixture": false
+      },
+      "beforeSubmit": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": true,
+        "fixture": false,
+        "outputOriginal": false,
+        "outputFixture": false
+      },
+      "revealed": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": true,
+        "fixture": false,
+        "outputOriginal": true,
+        "outputFixture": false
+      }
+    },
+    {
+      "page": "expert",
+      "concurrent": false,
+      "unexpected": 0,
+      "differentExample": true,
+      "initial": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": true,
+        "fixture": false,
+        "outputOriginal": false,
+        "outputFixture": false
+      },
+      "afterFill": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": true,
+        "original": false,
+        "fixture": true,
+        "outputOriginal": false,
+        "outputFixture": false
+      },
+      "beforeSubmit": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": false,
+        "fixture": true,
+        "outputOriginal": false,
+        "outputFixture": false
+      },
+      "revealed": {
+        "focused": true,
+        "visible": true,
+        "fieldFocused": false,
+        "original": false,
+        "fixture": true,
+        "outputOriginal": false,
+        "outputFixture": true
+      }
+    }
+  ],
+  "version": "155.0"
+}

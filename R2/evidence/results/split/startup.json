@@ -1,0 +1,10 @@
+{
+  "case": "ADD-SPLIT-MASK",
+  "engine": "Firefox",
+  "phase": "targeted",
+  "first": "BLOCKED",
+  "reason": "The restricted process environment launched the browser but did not produce a first page. Browser child processes stopped before navigation.",
+  "control": "An empty offline Playwright context also stalled before returning a page. Stopped the stalled test.",
+  "testedApplicationRows": 0,
+  "next": "Retry from the packaged extraction in a fresh process outside the runner restriction. Preserve browser protections and the local file allowlist."
+}

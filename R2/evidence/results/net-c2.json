@@ -1,0 +1,1198 @@
+{
+ "engine": "chromium",
+ "host": "linux",
+ "hostDisconnected": "unverified",
+ "machineTraffic": "unobserved",
+ "externalAttempts": 0,
+ "externalResponses": 0,
+ "blocked": 0,
+ "sockets": 0,
+ "prompts": 0,
+ "downloads": 0,
+ "permissions": 0,
+ "loggedCanary": 0,
+ "exceptions": 0,
+ "consoleErrors": 0,
+ "rows": [
+  {
+   "file": "index.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B2/index.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B2/release/expert.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "invalid",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "clear",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "return",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "clear": true,
+    "pendingCopy": true,
+    "cover": true,
+    "noDraft": true,
+    "reload": true,
+    "fresh": true
+   },
+   "tabHidden": false
+  },
+  {
+   "file": "B2/release/workbench.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "invalid",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "clear",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "return",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "clear": true,
+    "pendingCopy": true,
+    "cover": true,
+    "noDraft": true,
+    "reload": true,
+    "fresh": true
+   },
+   "tabHidden": false
+  },
+  {
+   "file": "B2/release/watch-only.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "public",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "invalid",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "invalid": true,
+    "clear": true,
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B2/release/wallet-record.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B2/release/recovery-card.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B3/index.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B3/release/expert.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "invalid",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "clear",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "return",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "clear": true,
+    "pendingCopy": true,
+    "cover": true,
+    "noDraft": true,
+    "reload": true,
+    "fresh": true
+   },
+   "tabHidden": false
+  },
+  {
+   "file": "B3/release/workbench.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "invalid",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "clear",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "return",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "clear": true,
+    "pendingCopy": true,
+    "cover": true,
+    "noDraft": true,
+    "reload": true,
+    "fresh": true
+   },
+   "tabHidden": false
+  },
+  {
+   "file": "B3/release/watch-only.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "public",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "invalid",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "invalid": true,
+    "clear": true,
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B3/release/wallet-record.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B3/release/recovery-card.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B4/index.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B4/release/expert.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "invalid",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "clear",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "return",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "clear": true,
+    "pendingCopy": true,
+    "cover": true,
+    "noDraft": true,
+    "reload": true,
+    "fresh": true
+   },
+   "tabHidden": false
+  },
+  {
+   "file": "B4/release/workbench.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "invalid",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "clear",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "return",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "clear": true,
+    "pendingCopy": true,
+    "cover": true,
+    "noDraft": true,
+    "reload": true,
+    "fresh": true
+   },
+   "tabHidden": false
+  },
+  {
+   "file": "B4/release/watch-only.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "public",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "invalid",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "invalid": true,
+    "clear": true,
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B4/release/wallet-record.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  },
+  {
+   "file": "B4/release/recovery-card.html",
+   "states": [
+    {
+     "label": "initial",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "reload",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    },
+    {
+     "label": "fresh",
+     "offline": true,
+     "historyNull": true,
+     "clean": true,
+     "routesOnly": true,
+     "storage": 0,
+     "cookies": 0,
+     "databases": 0,
+     "caches": 0,
+     "serviceWorkers": "InvalidStateError"
+    }
+   ],
+   "checks": {
+    "reload": true,
+    "fresh": true
+   }
+  }
+ ],
+ "version": "153.0.8010.12"
+}

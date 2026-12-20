@@ -1,0 +1,47 @@
+{
+  "mode": "make",
+  "engine": "firefox",
+  "rows": [
+    {
+      "ed": "B2",
+      "page": "expert",
+      "sha256": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+      "checks": {},
+      "groups": [],
+      "events": {
+        "network": 0,
+        "sockets": 0,
+        "errors": 0,
+        "popups": 0,
+        "downloads": 0,
+        "dialogs": 0
+      }
+    },
+    {
+      "ed": "B2",
+      "page": "workbench",
+      "sha256": "066be15e6ff75238df633bc66fbe1afeba02ddfbae2a04f0fc7295cee963326b",
+      "checks": {},
+      "groups": [],
+      "events": {
+        "network": 0,
+        "sockets": 0,
+        "errors": 0,
+        "popups": 0,
+        "downloads": 0,
+        "dialogs": 0
+      }
+    }
+  ],
+  "versions": {
+    "Pillow": "13.0.0",
+    "zxing-cpp": "3.2.2",
+    "mnemonic": "0.21",
+    "embit": "0.8.0"
+  },
+  "browserVersion": "155.0",
+  "failure": "TimeoutError",
+  "sandboxReadOnly": false,
+  "passed": 0,
+  "incomplete": 2
+}

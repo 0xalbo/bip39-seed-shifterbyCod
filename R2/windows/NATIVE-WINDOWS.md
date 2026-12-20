@@ -1,0 +1,76 @@
+# Native Windows field procedure · R2
+
+Use this with [WINDOWS-AUDITOR.md](../WINDOWS-AUDITOR.md). Run the same work in **installed Brave and Edge**, each in a clean profile. Test the collection once per browser and each edition separately. All 12 inherited blocks below are independent assignments. No R1 pass or blocked status carries forward.
+
+| Case | Edition | Browser | R1 evidence | Required R2 observation |
+|---|---|---|---|---|
+| WIN-02 | B2 | Brave | E009 | Live Narrator, exhaustive keyboard and dialog traversal, visual checks |
+| WIN-02 | B2 | Edge | E010 | Live Narrator, exhaustive keyboard and dialog traversal, visual checks |
+| NET-01 | B2 | Brave | E013 | Disconnected host, independent attempt and storage observations |
+| NET-01 | B2 | Edge | E014 | Disconnected host, independent attempt and storage observations |
+| WIN-02 | B3 | Brave | E105 | Live Narrator, exhaustive keyboard and dialog traversal, visual checks |
+| WIN-02 | B3 | Edge | E106 | Live Narrator, exhaustive keyboard and dialog traversal, visual checks |
+| NET-01 | B3 | Brave | E109 | Disconnected host, independent attempt and storage observations |
+| NET-01 | B3 | Edge | E110 | Disconnected host, independent attempt and storage observations |
+| WIN-02 | B4 | Brave | E202 | Live Narrator, exhaustive keyboard and dialog traversal, visual checks |
+| WIN-02 | B4 | Edge | E203 | Live Narrator, exhaustive keyboard and dialog traversal, visual checks |
+| NET-01 | B4 | Brave | E206 | Disconnected host, independent attempt and storage observations |
+| NET-01 | B4 | Edge | E207 | Disconnected host, independent attempt and storage observations |
+
+For the first 301 rows, the R1 evidence number is the one-based row number excluding the header. Give the R2 observations new IDs. Record the collection observation once and cross-reference it in the edition records. The structured sheets are local worksheets, outside the published four files. Summarize all attempted combinations, gaps, initial failures and repeats in EVIDENCE.md. A row with a mandatory step missing cannot pass.
+
+## Preparation
+
+1. Before disconnection, stage the pinned package set, trusted offline reference tools and fixtures, installed browsers, an installed local Narrator voice and an approved independent network monitor. Use an authorized, dedicated, disposable Windows environment with a local account. Prefer a physical Windows test PC. Record OS edition, build, locale, architecture, VM status, browser versions and tool versions. Exclude identifying details.
+2. Start clean local profiles with browser sync, extensions, password saving and autofill disabled. Confirm Windows clipboard history and cross-device clipboard sync are off. Keep test folders outside OneDrive or other sync services. No devices attached for wallet or camera workflows. Keep security protections enabled. No traces, cloud speech, OCR services or screen recordings containing values. Never change a shared host or security policies.
+3. Confirm that no live credentials are present. Use disposable public samples only. Prepare an isolated test user session with no other applications handling private data. If using a VM, record guest networking and host isolation separately. A connected host or active interface cannot satisfy the physical disconnection requirement.
+4. Start independent observation. Physically disconnect network cables and docking links on the approved test host. Confirm no wireless, cellular, virtual, VPN, tether or other network path is available. Record checks from Windows network status and interface information without identifiers. Do not probe an internet address. Keep the environment disconnected for all application use. If not authorized or equipped, do not change the host. Record NET-01 as blocked, retain only safely isolated tests and state the limits.
+
+## NET-01 · Host and page observations
+
+Use [NETWORK.csv](NETWORK.csv) to record each stage by browser and edition. Record separate results for every page in EVIDENCE.md, including static pages where only opening, navigation and exit apply.
+
+- Before opening the app, observe a clean browser and the idle OS. Note background activity independent of the app. Use approved OS-level process and connection event records covering DNS, failed socket connection attempts and outbound traffic, together with the browser network panel and security console. A packet count alone can miss blocked or offline attempts. If the monitoring method cannot detect attempts or attribute them, state the missing capability explicitly.
+- Open the combined index and standalone copies through file URLs. Exercise public Watch only, Restore, Create, Legacy and Split, deliberate invalid input, an unsupported local image, a rejected file, cancellation, Hide, Resume, Clear, exit, normal restart, history navigation and a fresh profile restart. Include both paper guides and preview cancellation. Check offline state at startup and throughout each stage. Verify that opening extra browser monitors leaves the intended browser network state intact.
+- Count successful external requests, attempted external requests, blocked attempts, WebSockets and other connections, independent browser and OS background activity, exceptions, unexpected permission prompts and console events separately. Distinguish local files, in-memory blobs and data URLs. Record unknown attribution explicitly. Never upload logs, full URLs, addresses, process IDs or identifiers.
+- Inspect supported browser storage views before and after use, after exit and after restart. Include local and session storage, IndexedDB, Cache Storage, cookies, service worker registrations, history state, query strings, fragments, restored forms and console output. Check that data cannot be inferred from URLs, errors or stored state. Record unavailable APIs and errors by category. A file-origin security denial leaves the API contents unknown. Do not bypass restrictions. Cross-check static code for registration or storage calls and compare supported inspection views. State any residual gap.
+- Inspect local HTML, CSS, generated JavaScript and worker templates for resource references, connection APIs, remote fonts or assets, telemetry, analytics, error and update services, clipboard, export, permissions and worker lifecycle. Verify CSP hashes against exact inline bytes after browser newline normalization. Explain each intentional data path. Treat downloads, printing and allowed clipboard writes as external persistence boundaries. Distinguish a page action from a browser or OS action.
+- Do not claim isolation from browser emulation, zero observed requests, an offline indicator or absence of packets alone. When physical disconnection, independent attempt detection, required observation or attribution is unavailable, state which checks succeeded and leave the relevant assignment blocked. For an observed app defect, preserve FAIL and describe any remaining coverage gap.
+
+## WIN-02 · Keyboard, Narrator and visual checks
+
+Use a working copy of [NARRATOR.csv](NARRATOR.csv). It has one page-level row and separate potential dialog or interaction rows. Add discovered states. For absent states record the exact scope and reason or reference the equivalent inline control. Record first observations before any repeat. Do not transcribe application data, spoken values or raw errors.
+
+1. Start with the keyboard alone on each page, then repeat with live Windows Narrator using **Windows + Ctrl + Enter**. Confirm local speech actually works. If Narrator Home opens, move it out of the way without closing Narrator. Select **Caps Lock** or **Insert** as configured for the Narrator key. Use **Narrator + Space** to toggle scan mode. In scan mode traverse headings, landmarks, labels, links and help in reading order with the arrow keys. Use **Narrator + Tab** to read the current item. Switch scan mode off for editing controls. Do not use cloud-based recognition.
+2. Use Tab and Shift+Tab through every reachable safe control and every safe state. Use Enter, Space, arrows and Escape as appropriate. Include menus, accordion controls, lists, radio groups, custom inputs, file selection cancellation, review controls and validation errors. Check names, roles, states, label associations, accessible descriptions and keyboard focus against the intended operation. Check visibly disabled controls, unavailable choices, hidden focus stops and skip or return paths. A focusable disabled element needs an understandable state and no active action.
+3. Check every safe dialog or corresponding inline state. Include consent, warning, copy cancellation, reveal, QR preview, local file picker, invalid input, Clear, idle warning, hidden session, Resume, print preview, dice review, transcription, reconstruction and reference mismatch. Use cancellation or controlled mocks for copy and export. Never enter protected workflows. Verify initial focus and announcement, keyboard reach, modal containment, background inactivity, close and Escape behavior, expected focus restoration and safe cancellation. A full-page transition should have a usable destination. Record any intentional screen cover after Escape.
+4. Trigger validation without submitting sensitive data. Require useful, correctly associated instructions and errors. Verify meaningful announcements without automatic disclosure of input, shares, outputs or dice values. Hide while visible, inspect reading order and focus, Resume, then deliberately reveal again. Inspect browse mode, control descriptions and any available accessibility tree for stale material. Confirm Clear, Back, tab changes and reload do not restore it. Use only yes/no observations and counts.
+5. Inspect both forward and reverse order, visible focus, fully reachable controls, sticky headers, text and control clipping, long results, 320-pixel reflow, zoom, forced colors and print previews. Use WCAG 2.2 AA where applicable, including minimum normal text contrast 4.5:1, large text 3:1, relevant non-text UI indicators 3:1, keyboard operability, focus visibility and focus not obscured. Measure actual rendered states as well as tokens. Inspect the app's Contrast theme separately from a Windows contrast theme when available. Report unsupported combinations. No automated tree scan can establish live speech behavior or full conformance.
+6. Stop Narrator after the live pass. Record what was actually spoken by function, never the underlying values. Missing live Narrator, exhaustive keyboard coverage or required dialog and visual checks leaves WIN-02 incomplete. Record a concrete defect separately from a blocker.
+
+## WIN-03 · Scaling, zoom and print
+
+Use [PRESENTATION.csv](PRESENTATION.csv) for three separate series. Record actual CSS viewport, browser zoom, Windows display scale and measured result. Repeat all series in both browsers for all 19 pages. Include populated long outputs, error messages and dialogs in addition to initial pages. Add larger available desktop widths.
+
+1. At 100% browser zoom, measure 320, 360, 768 and 1280 CSS pixels with System, Light, Classic, Dark and Contrast. Use the actual available theme controls or local theme navigation. Record actual system theme. Distinguish viewport emulation from native resizing.
+2. Keep Windows scale fixed. In the browser's zoom menu select 100%, 125%, 150% and 200%. Confirm the browser's displayed zoom for each page. Exercise scrolling, wrapping, focused fields, help and dismissal controls. Return to 100% with Ctrl+0. Emulated density or a CSS transform cannot substitute for browser zoom.
+3. On an authorized dedicated display only, use Windows **Settings → System → Display → Scale**. Test actual available 100%, 125%, 150%, 175% and 200% settings independently, keeping browser zoom at 100%. Verify applied settings after any required restart. Record unavailable settings and limitations separately. Do not edit a shared display, registry or protection. Restore the authorized test display's original setting after testing.
+4. Preview A4 and Letter for both guides, plus any supported single-share print view, at 100% print scale without browser headers or footers. Check page count, margins, minimum type, unexpected controls and clipped content. Verify single-share isolation. Cancel before saving or printing. No physical printers. Record native preview and simulated print media separately.
+
+## Real-time sessions
+
+Use separate fresh sessions in both browsers for Expert and Workbench of each edition. Use a public Legacy draft for the core series. Repeat the idle concealment test with both supported Split lengths and digital rolls for their case rows. Keep the active window visible and focused. Avoid synthetic activity, input, focus changes and system sleep during measurement. Use an external timer and record elapsed observation intervals. Keep simulated clock checks separate.
+
+- Start a timer at the last deliberate interaction. At about 9:55 expect the draft still active. By about 10:05 expect Hide and a Resume option. Observe again near 14:50 and 15:05 to bracket automatic Clear. Confirm no prior field or disclosure returns. Report actual transitions and any scheduling uncertainty.
+- In a new trial use Extend partway through inactivity, for example at minute 5. Confirm the draft remains active past its previous deadline. Check hide around ten minutes and Clear around fifteen minutes from Extend.
+- In another trial select Resume after automatic Hide. Verify concealment before any fresh reveal, then remain idle. Confirm no early Clear at the old deadline, another Hide around ten minutes later and Clear around fifteen minutes after Resume. Check Back, Forward, Undo and reload only after the timed observations.
+- Separately check real tab switching and window minimization. Log whether a true visibility change occurred. Do not count a scripted event or a driver's simulated focus as a real tab change. Record interruptions and restart the affected trial without discarding the initial record.
+
+## Avoid false conclusions
+
+- Check an invalid form's disabled submission, visible validation and absence of stale output. Do not wait to click a disabled button. Select unique controls by label, active dialog and form.
+- Recognize equivalent capitalization while still checking substantive warnings. Both signed trillion endpoints are multiples of 2,048 and yield identity. Classic can show a set-size warning earlier than the newer forms.
+- Start each case in its specified demo or blank practice state. Check for a hidden overlay after Escape. Resume only when the scenario requires it. Confirm actual visibility on real tab changes without forced focus emulation.
+- Use matching image bytes, file extension and MIME type. Separate a metadata-free baseline JPEG from a metadata-bearing image. Preserve failed imports. Check the intended local image and size rules.
+- Check actual offline state again after adding any monitor. Distinguish inactive hidden controls from exposed elements when reviewing accessible names. Include generated worker template strings in static review.
+- Keep the original failed attempt, any harness correction, unchanged application hash and every repeat in the evidence. Reconcile observations with the independent findings after the run.

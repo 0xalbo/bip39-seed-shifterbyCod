@@ -1,0 +1,225 @@
+{
+ "revision": "R2",
+ "engine": "webkit",
+ "host": "linux",
+ "localFilesOnly": true,
+ "offlineEmulation": false,
+ "external": 6,
+ "exceptions": 0,
+ "sockets": 0,
+ "csp": 0,
+ "rows": [
+  {
+   "s": "index.html",
+   "checks": {
+    "version": true,
+    "anchors": true,
+    "detailsB2": true,
+    "detailsB3": true,
+    "detailsB4": true,
+    "numbering1": true,
+    "numbering0": true,
+    "jump": true,
+    "compare": true,
+    "localDocs": true
+   },
+   "archives": [
+    {
+     "file": "B3/Lite.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B2/Classic.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B4/Pro.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B3/Lite.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B2/Classic.zip",
+     "name": true,
+     "match": true
+    },
+    {
+     "file": "B4/Pro.zip",
+     "name": true,
+     "match": true
+    }
+   ]
+  },
+  {
+   "s": "B2",
+   "mode": "combined",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B2",
+   "mode": "standalone",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B3",
+   "mode": "combined",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B3",
+   "mode": "standalone",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B4",
+   "mode": "combined",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  },
+  {
+   "s": "B4",
+   "mode": "standalone",
+   "targets": [
+    {
+     "page": "release/workbench.html",
+     "wordList": true,
+     "focus": true,
+     "title": true,
+     "theme": true,
+     "reload": true,
+     "back": true,
+     "forward": true,
+     "returned": true
+    }
+   ],
+   "version": true,
+   "theme": true
+  }
+ ],
+ "interrupted": [
+  {
+   "s": "B2",
+   "mode": "combined",
+   "phase": "release/watch-only.html",
+   "type": "TimeoutError",
+   "line": "71",
+   "navigationInterrupted": false
+  },
+  {
+   "s": "B2",
+   "mode": "standalone",
+   "phase": "release/watch-only.html",
+   "type": "TimeoutError",
+   "line": "71",
+   "navigationInterrupted": false
+  },
+  {
+   "s": "B3",
+   "mode": "combined",
+   "phase": "release/watch-only.html",
+   "type": "TimeoutError",
+   "line": "71",
+   "navigationInterrupted": false
+  },
+  {
+   "s": "B3",
+   "mode": "standalone",
+   "phase": "release/watch-only.html",
+   "type": "TimeoutError",
+   "line": "71",
+   "navigationInterrupted": false
+  },
+  {
+   "s": "B4",
+   "mode": "combined",
+   "phase": "release/watch-only.html",
+   "type": "TimeoutError",
+   "line": "71",
+   "navigationInterrupted": false
+  },
+  {
+   "s": "B4",
+   "mode": "standalone",
+   "phase": "release/watch-only.html",
+   "type": "TimeoutError",
+   "line": "71",
+   "navigationInterrupted": false
+  }
+ ],
+ "version": "26.6"
+}

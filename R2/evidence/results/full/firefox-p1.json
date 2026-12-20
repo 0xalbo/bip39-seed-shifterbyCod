@@ -1,0 +1,31 @@
+{
+  "mode": "qr",
+  "engine": "firefox",
+  "rows": [
+    {
+      "ed": "B2",
+      "page": "expert",
+      "sha256": "9fec1ef214c49043c5cff8e2506a78fa7889b11117ad73895fd7773a64419c8d",
+      "checks": {},
+      "groups": [],
+      "events": {
+        "network": 0,
+        "sockets": 0,
+        "errors": 0,
+        "popups": 0,
+        "downloads": 0,
+        "dialogs": 0
+      }
+    }
+  ],
+  "versions": {
+    "Pillow": "13.0.0",
+    "zxing-cpp": "3.2.2",
+    "mnemonic": "0.21",
+    "embit": "0.8.0"
+  },
+  "browserVersion": "155.0",
+  "failure": "Error",
+  "passed": 0,
+  "incomplete": 1
+}

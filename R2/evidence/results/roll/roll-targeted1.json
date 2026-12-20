@@ -1,0 +1,958 @@
+{
+  "phase": "targeted",
+  "rows": [
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "Playwright Chromium",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B2",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B3",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    },
+    {
+      "edition": "B4",
+      "form": "workbench",
+      "source": "hybrid",
+      "engine": "WebKit",
+      "trials": [
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        },
+        {
+          "open": true,
+          "replaced": true,
+          "disabled": true,
+          "concealed": true,
+          "stale": false
+        }
+      ],
+      "tests": {
+        "replacement_1": true,
+        "replacement_2": true,
+        "replacement_requires_confirmation_or_caution": true,
+        "generation_after_match": true,
+        "invalid_blocked": true,
+        "invalid_kept": true,
+        "oversized_blocked": true,
+        "oversized_kept": true,
+        "empty_blocked": true,
+        "empty_kept": true,
+        "first_open": true
+      },
+      "stage": "first replacement",
+      "error": "TimeoutError",
+      "line": 67,
+      "complete": false
+    }
+  ],
+  "engines": [
+    {
+      "engine": "Playwright Chromium",
+      "version": "153.0.8010.12"
+    },
+    {
+      "engine": "WebKit",
+      "version": "26.6"
+    }
+  ],
+  "exceptions": 0,
+  "external": 0,
+  "sockets": 0,
+  "total": 264,
+  "pass": 264,
+  "stale": 0,
+  "trials": 48
+}

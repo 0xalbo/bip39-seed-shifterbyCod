@@ -1,0 +1,104 @@
+{
+ "engine": "webkit",
+ "version": "26.6",
+ "rows": [
+  {
+   "mode": "routed",
+   "revision": "R1",
+   "external": 0,
+   "localBlobs": 1,
+   "blocked": 0,
+   "route": 2,
+   "failed": [
+    "blob:"
+   ],
+   "errors": 0,
+   "workers": 0,
+   "deniedConnections": true,
+   "errorVisible": true,
+   "workerError": true,
+   "derived": 0
+  },
+  {
+   "mode": "routed",
+   "revision": "R2",
+   "external": 0,
+   "localBlobs": 1,
+   "blocked": 0,
+   "route": 2,
+   "failed": [
+    "blob:"
+   ],
+   "errors": 0,
+   "workers": 0,
+   "deniedConnections": true,
+   "errorVisible": true,
+   "workerError": true,
+   "derived": 0
+  },
+  {
+   "mode": "objectExcluded",
+   "revision": "R1",
+   "external": 0,
+   "localBlobs": 1,
+   "blocked": 0,
+   "route": 1,
+   "failed": [
+    "blob:"
+   ],
+   "errors": 0,
+   "workers": 0,
+   "deniedConnections": true,
+   "errorVisible": true,
+   "workerError": true,
+   "derived": 0
+  },
+  {
+   "mode": "objectExcluded",
+   "revision": "R2",
+   "external": 0,
+   "localBlobs": 1,
+   "blocked": 0,
+   "route": 1,
+   "failed": [
+    "blob:"
+   ],
+   "errors": 0,
+   "workers": 0,
+   "deniedConnections": true,
+   "errorVisible": true,
+   "workerError": true,
+   "derived": 0
+  },
+  {
+   "mode": "noRoute",
+   "revision": "R1",
+   "external": 0,
+   "localBlobs": 1,
+   "blocked": 0,
+   "route": 0,
+   "failed": [],
+   "errors": 0,
+   "workers": 1,
+   "deniedConnections": true,
+   "errorVisible": false,
+   "workerError": false,
+   "derived": 5
+  },
+  {
+   "mode": "noRoute",
+   "revision": "R2",
+   "external": 0,
+   "localBlobs": 1,
+   "blocked": 0,
+   "route": 0,
+   "failed": [],
+   "errors": 0,
+   "workers": 1,
+   "deniedConnections": true,
+   "errorVisible": false,
+   "workerError": false,
+   "derived": 5
+  }
+ ]
+}

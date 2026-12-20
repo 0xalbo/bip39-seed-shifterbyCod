@@ -1,0 +1,809 @@
+{
+ "revision": "R2",
+ "engine": "webkit",
+ "host": "linux",
+ "localFilesOnly": true,
+ "offlineEmulation": false,
+ "external": 0,
+ "exceptions": 0,
+ "sockets": 0,
+ "csp": 0,
+ "rows": [
+  {
+   "s": "B2/release/workbench.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": null
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": null
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true
+   }
+  },
+  {
+   "s": "B2/release/watch-only.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    }
+   ],
+   "checks": {
+    "resumed": true
+   }
+  },
+  {
+   "s": "B2/release/expert.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": null
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 24,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 24,
+       "ok": true
+      }
+     ],
+     "ax": null
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true
+   }
+  },
+  {
+   "s": "B3/release/workbench.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": null
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": null
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true
+   }
+  },
+  {
+   "s": "B3/release/watch-only.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    }
+   ],
+   "checks": {
+    "resumed": true
+   }
+  },
+  {
+   "s": "B3/release/expert.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": null
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": null
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true
+   }
+  },
+  {
+   "s": "B4/release/workbench.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": null
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": null
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true
+   }
+  },
+  {
+   "s": "B4/release/watch-only.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    }
+   ],
+   "checks": {
+    "resumed": true
+   }
+  },
+  {
+   "s": "B4/release/expert.html",
+   "states": [
+    {
+     "name": "hidden",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 2,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 2,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 3,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "restore",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": null
+    },
+    {
+     "name": "local image",
+     "modal": true,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 5,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 5,
+       "ok": true
+      }
+     ],
+     "ax": null,
+     "openFocus": true,
+     "focusStops": 6,
+     "escapes": 0,
+     "unmarked": 0
+    },
+    {
+     "name": "invalid passphrase choice",
+     "modal": false,
+     "measurements": [
+      {
+       "width": 320,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 768,
+       "controls": 26,
+       "ok": true
+      },
+      {
+       "width": 1280,
+       "controls": 26,
+       "ok": true
+      }
+     ],
+     "ax": null
+    }
+   ],
+   "checks": {
+    "resumed": true,
+    "scannerFocus": true,
+    "validationRole": true
+   }
+  }
+ ],
+ "interrupted": [
+  {
+   "s": "B2/release/workbench.html",
+   "phase": "invalid passphrase choice",
+   "type": "TimeoutError",
+   "line": "3"
+  },
+  {
+   "s": "B2/release/watch-only.html",
+   "phase": "hidden",
+   "type": "TimeoutError",
+   "line": "3"
+  },
+  {
+   "s": "B2/release/expert.html",
+   "phase": "invalid passphrase choice",
+   "type": "TimeoutError",
+   "line": "3"
+  },
+  {
+   "s": "B3/release/workbench.html",
+   "phase": "invalid passphrase choice",
+   "type": "TimeoutError",
+   "line": "3"
+  },
+  {
+   "s": "B3/release/watch-only.html",
+   "phase": "hidden",
+   "type": "TimeoutError",
+   "line": "3"
+  },
+  {
+   "s": "B3/release/expert.html",
+   "phase": "invalid passphrase choice",
+   "type": "TimeoutError",
+   "line": "3"
+  },
+  {
+   "s": "B4/release/workbench.html",
+   "phase": "invalid passphrase choice",
+   "type": "TimeoutError",
+   "line": "3"
+  },
+  {
+   "s": "B4/release/watch-only.html",
+   "phase": "hidden",
+   "type": "TimeoutError",
+   "line": "3"
+  },
+  {
+   "s": "B4/release/expert.html",
+   "phase": "invalid passphrase choice",
+   "type": "TimeoutError",
+   "line": "3"
+  }
+ ],
+ "version": "26.6",
+ "localObjects": 9
+}

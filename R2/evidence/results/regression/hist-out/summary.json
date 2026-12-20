@@ -1,0 +1,57 @@
+{
+  "archive": "9d656a97815ae1042e230f423046155829d7aafbc28654ab80c831e212052e35",
+  "editions": {
+    "B2": "9075269ac0f228efe62248f8868933a2b6ff814ffa2a6e14c316b79bbee591d4",
+    "B3": "73ef1162d83096cacc3f01a57e26acf6676b59529120270ef66154486e35de75",
+    "B4": "43974eb6de3cbf7d2e6cbbc826d892b156c7b919758e075b88469462f8cd7a24"
+  },
+  "platform": "linux",
+  "chromium": "153.0.8010.12",
+  "python_playwright": "1.62.0",
+  "embit": "0.8.0",
+  "mode": "offline in-memory route from verified ZIP bytes",
+  "suites": {
+    "flexible": {
+      "script": "flexible.py",
+      "sha256": "2979773143285f9f08517226477b5a4b7199d388c84031ae8d413ea913c5266f",
+      "expected": 74,
+      "passed": true,
+      "checks": 74
+    },
+    "words": {
+      "script": "check.py",
+      "sha256": "b3d09d2507172b7e4bd67c45ffd53cc1d069aba63ab79ef58f5cf8c124395447",
+      "expected": 48,
+      "passed": true,
+      "checks": 48
+    },
+    "flows-results": {
+      "script": "flows.py",
+      "sha256": "f087680cf5a47beb89cb9b0854b6aa6ad2780ea9184eec3a15eeb3ffc981e3c3",
+      "expected": 24,
+      "passed": true,
+      "checks": 24
+    },
+    "other-forms": {
+      "script": "other_forms.py",
+      "sha256": "128188d47270b0d117010a25d6d8ba9be90aa08fc750deeaf7ab9b071711fdf4",
+      "expected": 30,
+      "passed": true,
+      "checks": 30
+    },
+    "layout": {
+      "script": "layout.py",
+      "sha256": "c4ad6f73b9bbd6e406f7bcbb1ae034c19f8862546f4142f873f23d00b866e8d1",
+      "expected": 88,
+      "passed": true,
+      "checks": 88
+    },
+    "public-demo": {
+      "script": "public-demo.py",
+      "sha256": "e9bac44cc7cb2580e090f861d65000c31383d920aae16b24e99ebfe982e9ad16",
+      "expected": 1,
+      "passed": true,
+      "checks": 1
+    }
+  }
+}

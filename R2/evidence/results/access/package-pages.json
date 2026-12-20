@@ -1,0 +1,306 @@
+{
+ "Flexible-Dice": [
+  {
+   "path": "B2/index.html",
+   "sha256": "530994139969a979066c6a8de0eea73d62951b3e5cec611bc502c148384ce8c2",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B2/release/expert.html",
+   "sha256": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B2/release/recovery-card.html",
+   "sha256": "391db91915fa1a8dcbec57095d21386eb5d3facfc7193468ed00b49b087ec95f",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B2/release/wallet-record.html",
+   "sha256": "a1000c3aaac3d291fa25fa4fc636126b1936e8333c25d6afa8bab6cdc5deeb06",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B2/release/watch-only.html",
+   "sha256": "409721d533cddda9d8bb9fd6c0c3982e74a975f2b7cb9e80691fbaed2a5653d1",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B2/release/workbench.html",
+   "sha256": "066be15e6ff75238df633bc66fbe1afeba02ddfbae2a04f0fc7295cee963326b",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B3/index.html",
+   "sha256": "01be4c60c3f7e2d07230ebd92cc80350fa70ac829d9c377071d166fa052b21ad",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B3/release/expert.html",
+   "sha256": "7bc7ab6d2e63a12ba353b987b16d45dd0540f1d33be692801be5aa8bae05deb4",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B3/release/recovery-card.html",
+   "sha256": "7e2c90e20945c7f97b6d2a094a226c5a7007e276480e919dd044def7085ece75",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B3/release/wallet-record.html",
+   "sha256": "7d4d87dd02fef5a04c5bbfdfe0c7ecdc13344e0dcf754db373367ee9e0c3e464",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B3/release/watch-only.html",
+   "sha256": "8219a6281140aa849998ef3050ffa03ad189da2be231a3e77b6ed85f7ec38fce",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B3/release/workbench.html",
+   "sha256": "97ffa31edc7402ed840f2787764557a152f98c791b55ad9985c2dc9bedc56ce4",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B4/index.html",
+   "sha256": "3c76129018e624ecf28a60744e294a2328d19899603ce1152b339e5eb1c29d1f",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B4/release/expert.html",
+   "sha256": "9d65b41f877c9b4fdb12eb8d5aedf0a67be0036ec3ea295f06e4e4b35c17f648",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B4/release/recovery-card.html",
+   "sha256": "33a186cce12a3bf36a7236544a181d482e4929f80b3941674c998b1eadcfa7dd",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B4/release/wallet-record.html",
+   "sha256": "5a4f76cf62e0b54c0da14a241870cd2dae9d6d17bdb0167e083426c91103d12a",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B4/release/watch-only.html",
+   "sha256": "126a775388eaed836d1978e3870714fc2e9c839dcd3d1e5d35168f75e394c544",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "B4/release/workbench.html",
+   "sha256": "c714eb7bc682758fd595b636fe4e27a45778567719f371490c773d966a062ac7",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "index.html",
+   "sha256": "20807953874f9eccd90b5c1f81e61c6883e63e94f65a77016857f9fb81ba1bc1",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  }
+ ],
+ "B2": [
+  {
+   "path": "index.html",
+   "sha256": "530994139969a979066c6a8de0eea73d62951b3e5cec611bc502c148384ce8c2",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/expert.html",
+   "sha256": "62a0280aa53a35ecc04cfec7f1567486b46dc63e91be42ebb94d6238d31964b7",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/recovery-card.html",
+   "sha256": "391db91915fa1a8dcbec57095d21386eb5d3facfc7193468ed00b49b087ec95f",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/wallet-record.html",
+   "sha256": "a1000c3aaac3d291fa25fa4fc636126b1936e8333c25d6afa8bab6cdc5deeb06",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/watch-only.html",
+   "sha256": "409721d533cddda9d8bb9fd6c0c3982e74a975f2b7cb9e80691fbaed2a5653d1",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/workbench.html",
+   "sha256": "066be15e6ff75238df633bc66fbe1afeba02ddfbae2a04f0fc7295cee963326b",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  }
+ ],
+ "B3": [
+  {
+   "path": "index.html",
+   "sha256": "01be4c60c3f7e2d07230ebd92cc80350fa70ac829d9c377071d166fa052b21ad",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/expert.html",
+   "sha256": "7bc7ab6d2e63a12ba353b987b16d45dd0540f1d33be692801be5aa8bae05deb4",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/recovery-card.html",
+   "sha256": "7e2c90e20945c7f97b6d2a094a226c5a7007e276480e919dd044def7085ece75",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/wallet-record.html",
+   "sha256": "7d4d87dd02fef5a04c5bbfdfe0c7ecdc13344e0dcf754db373367ee9e0c3e464",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/watch-only.html",
+   "sha256": "8219a6281140aa849998ef3050ffa03ad189da2be231a3e77b6ed85f7ec38fce",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/workbench.html",
+   "sha256": "97ffa31edc7402ed840f2787764557a152f98c791b55ad9985c2dc9bedc56ce4",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  }
+ ],
+ "B4": [
+  {
+   "path": "index.html",
+   "sha256": "3c76129018e624ecf28a60744e294a2328d19899603ce1152b339e5eb1c29d1f",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/expert.html",
+   "sha256": "9d65b41f877c9b4fdb12eb8d5aedf0a67be0036ec3ea295f06e4e4b35c17f648",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/recovery-card.html",
+   "sha256": "33a186cce12a3bf36a7236544a181d482e4929f80b3941674c998b1eadcfa7dd",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/wallet-record.html",
+   "sha256": "5a4f76cf62e0b54c0da14a241870cd2dae9d6d17bdb0167e083426c91103d12a",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/watch-only.html",
+   "sha256": "126a775388eaed836d1978e3870714fc2e9c839dcd3d1e5d35168f75e394c544",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  },
+  {
+   "path": "release/workbench.html",
+   "sha256": "c714eb7bc682758fd595b636fe4e27a45778567719f371490c773d966a062ac7",
+   "label": true,
+   "lang": true,
+   "viewport": true,
+   "oneTitle": true
+  }
+ ]
+}

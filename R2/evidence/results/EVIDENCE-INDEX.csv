@@ -1,0 +1,362 @@
+ID,R1,Case,Edition,Surface,WindowsTarget,DeveloperMethod,First,Final,Results
+D001,E001,SRC-01,B2,Package,Static,Static review,PASS,PASS,integrity.json | dependencies.json
+D002,E002,SRC-02,B2,Package,Static,Static review,PASS,PASS,integrity.json | static.json
+D003,E003,SRC-03,B2,Package,Static,Static review,PASS,PASS,static.json | net-c2.json | net-f.json | visibility-real.json
+D004,E004,SRC-04,B2,Package,Static,Static review,PASS,PASS,static.json | ../REVIEW.md
+D005,E005,ZIP-01,B2,Launcher,Brave,Chromium 153,PASS,PASS,access/package-chromium-navigate.json | integrity.json
+D006,E006,ZIP-01,B2,Launcher,Edge,WebKit 26.6,BLOCKED,PASS,access/package-webkit-navigate-proxy.json | integrity.json | access/package-webkit-navigate.json | access/worker-matrix.json
+D007,E007,WIN-01,B2,Launcher,Brave,Chromium 153,BLOCKED,BLOCKED,access/package-chromium-navigate.json | access/package-pages.json
+D008,E008,WIN-01,B2,Launcher,Edge,WebKit 26.6,BLOCKED,BLOCKED,access/package-webkit-navigate-proxy.json | access/package-pages.json | access/package-webkit-navigate.json | access/worker-matrix.json
+D009,E009,WIN-02,B2,All pages,Brave,Chromium 153,BLOCKED,BLOCKED,access/package-chromium-layout.json | access/package-chromium-dialogs-repeat.json | access/package-chromium-dialogs.json
+D010,E010,WIN-02,B2,All pages,Edge,WebKit 26.6,BLOCKED,BLOCKED,access/package-webkit-layout.json | access/package-webkit-dialogs-proxy.json | access/package-webkit-dialogs.json
+D011,E011,WIN-03,B2,All pages,Brave,Chromium 153,BLOCKED,BLOCKED,access/package-chromium-layout.json | access/package-chromium-dialogs-repeat.json
+D012,E012,WIN-03,B2,All pages,Edge,WebKit 26.6,BLOCKED,BLOCKED,access/package-webkit-layout.json | access/package-webkit-dialogs-proxy.json
+D013,E013,NET-01,B2,All pages,Brave,Chromium 153 + shared controls,BLOCKED,BLOCKED,net-c2.json | tab-c.json | net-c.json
+D014,E014,NET-01,B2,All pages,Edge,Firefox 155 + shared controls,BLOCKED,BLOCKED,net-f.json | tab-c.json
+D015,E015,GUIDE-01,B2,Recovery card,Brave,Chromium 153,PASS,PASS,regression/guides/checks.json | more-c.json
+D016,E016,GUIDE-01,B2,Recovery card,Edge,Firefox 155,PASS,PASS,regression-firefox/guides/checks.json | more-f.json
+D017,E017,GUIDE-02,B2,Wallet record,Brave,Chromium 153,PASS,PASS,regression/guides/checks.json
+D018,E018,GUIDE-02,B2,Wallet record,Edge,Firefox 155,PASS,PASS,regression-firefox/guides/checks.json
+D019,E019,WATCH-01,B2,Watch only,Brave,Chromium 153,PASS,PASS,regression/watch/Flexible-Dice-B2.json
+D020,E020,WATCH-01,B2,Watch only,Edge,Firefox 155,PASS,PASS,regression-firefox/watch/Flexible-Dice-B2.json
+D021,E021,WATCH-02,B2,Watch only,Brave,Chromium 153,FAIL,PASS,regression/watch/Flexible-Dice-B2.json | net-c2.json | more-c.json | net-c.json | more1.json
+D022,E022,WATCH-02,B2,Watch only,Edge,Firefox 155,PASS,PASS,regression-firefox/watch/Flexible-Dice-B2.json | net-f.json | more-f.json
+D023,E023,MODE-01,B2,Expert,Brave,Chromium 153,PASS,PASS,more-c.json | regression/pc05-Flexible-Dice.json | access/package-chromium-navigate.json
+D024,E024,MODE-01,B2,Expert,Edge,Firefox 155 + WebKit,PASS,PASS,more-f.json | regression-firefox/pc05-Flexible-Dice.json | access/package-webkit-navigate-proxy.json
+D025,E025,MODE-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,more-c.json | regression/pc05-Flexible-Dice.json | access/package-chromium-navigate.json
+D026,E026,MODE-01,B2,Workbench,Edge,Firefox 155 + WebKit,PASS,PASS,more-f.json | regression-firefox/pc05-Flexible-Dice.json | access/package-webkit-navigate-proxy.json
+D027,E027,MAKE-01,B2,Expert,Brave,Chromium 153,PASS,PASS,full/make-R2-chromium-1.json
+D028,E028,MAKE-01,B2,Expert,Edge,Firefox 155,BLOCKED,PASS,full/make-R2-firefox-2.json | full/make-R2-firefox-1.json
+D029,E029,MAKE-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,full/make-R2-chromium-1.json
+D030,E030,MAKE-01,B2,Workbench,Edge,Firefox 155,BLOCKED,PASS,full/make-R2-firefox-2.json | full/make-R2-firefox-1.json
+D031,E031,MAKE-02,B2,Expert,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-chromium-1.json
+D032,E032,MAKE-02,B2,Expert,Edge,Firefox 155 + WebKit,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-firefox-2.json
+D033,E033,MAKE-02,B2,Workbench,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-chromium-1.json
+D034,E034,MAKE-02,B2,Workbench,Edge,Firefox 155 + WebKit,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-firefox-2.json
+D035,E035,WORDS-01,B2,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D036,E036,WORDS-01,B2,Expert,Edge,Firefox 155 + shared controls,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D037,E037,WORDS-01,B2,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D038,E038,WORDS-01,B2,Workbench,Edge,Firefox 155 + shared controls,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D039,E039,REST-01,B2,Expert,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json
+D040,E040,REST-01,B2,Expert,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json
+D041,E041,REST-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json
+D042,E042,REST-01,B2,Workbench,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json
+D043,E043,REST-02,B2,Expert,Brave,Chromium 153,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D044,E044,REST-02,B2,Expert,Edge,Firefox 155,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D045,E045,REST-02,B2,Workbench,Brave,Chromium 153,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D046,E046,REST-02,B2,Workbench,Edge,Firefox 155,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D047,E047,REST-03,B2,Expert,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D048,E048,REST-03,B2,Expert,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D049,E049,REST-03,B2,Workbench,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D050,E050,REST-03,B2,Workbench,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D051,E051,EXP-01,B2,Expert,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D052,E052,EXP-01,B2,Expert,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D053,E053,EXP-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D054,E054,EXP-01,B2,Workbench,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D055,E055,SPLIT-01,B2,Expert,Brave,Chromium 153,PASS,PASS,split/final-chromium.json
+D056,E056,SPLIT-01,B2,Expert,Edge,Firefox 155,FAIL,PASS,split/isolated-firefox.json | split/final-firefox.json | split/delivery.json
+D057,E057,SPLIT-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,split/final-chromium.json
+D058,E058,SPLIT-01,B2,Workbench,Edge,Firefox 155,FAIL,PASS,split/isolated-firefox.json | split/final-firefox.json | split/delivery.json
+D059,E059,SPLIT-02,B2,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | split/advanced-firefox.json | access/package-chromium-dialogs-repeat.json
+D060,E060,SPLIT-02,B2,Expert,Edge,Firefox 155 + WebKit + shared controls,PASS,PASS,split/isolated-firefox.json | split/advanced-firefox.json | access/package-webkit-dialogs-proxy.json
+D061,E061,SPLIT-02,B2,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | split/advanced-firefox.json | access/package-chromium-dialogs-repeat.json
+D062,E062,SPLIT-02,B2,Workbench,Edge,Firefox 155 + WebKit + shared controls,PASS,PASS,split/isolated-firefox.json | split/advanced-firefox.json | access/package-webkit-dialogs-proxy.json
+D063,E063,SHIFT-01,B2,Expert,Brave,Chromium 153,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | more-c.json
+D064,E064,SHIFT-01,B2,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | more-f.json
+D065,E065,SHIFT-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | more-c.json
+D066,E066,SHIFT-01,B2,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | more-f.json
+D067,E067,QR-01,B2,Expert,Brave,Chromium 153,PASS,PASS,full/qr-R2-chromium-1.json
+D068,E068,QR-01,B2,Expert,Edge,Firefox 155,FAIL,PASS,full/qr-R2-firefox-2.json | full/qr-R2-firefox-1.json | full/focus-R2.json
+D069,E069,QR-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,full/qr-R2-chromium-1.json
+D070,E070,QR-01,B2,Workbench,Edge,Firefox 155,FAIL,PASS,full/qr-R2-firefox-2.json | full/qr-R2-firefox-1.json | full/focus-R2.json
+D071,E071,SESSION-01,B2,Expert,Brave,Chromium 153 + shared controls,BLOCKED,PASS,net-c2.json | regression/privacy/flexible-chromium.json | visibility-real.json | idle.json | visibility.json
+D072,E072,SESSION-01,B2,Expert,Edge,Firefox 155 + shared controls,BLOCKED,PASS,net-f.json | regression-firefox/privacy/flexible-firefox.json | visibility-real.json | idle.json | visibility.json
+D073,E073,SESSION-01,B2,Workbench,Brave,Chromium 153 + shared controls,BLOCKED,PASS,net-c2.json | regression/privacy/flexible-chromium.json | visibility-real.json | idle.json | visibility.json
+D074,E074,SESSION-01,B2,Workbench,Edge,Firefox 155 + shared controls,BLOCKED,PASS,net-f.json | regression-firefox/privacy/flexible-firefox.json | visibility-real.json | idle.json | visibility.json
+D075,E075,EXPERT-01,B2,Expert,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D076,E076,EXPERT-01,B2,Expert,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D077,E077,CLASSIC-01,B2,Expert,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D078,E078,CLASSIC-01,B2,Expert,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D079,E079,CLASSIC-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D080,E080,CLASSIC-01,B2,Workbench,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D081,E081,PC-01,B2,Expert,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D082,E082,PC-01,B2,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D083,E083,PC-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D084,E084,PC-01,B2,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D085,E085,PC-04,B2,Expert,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D086,E086,PC-04,B2,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D087,E087,PC-04,B2,Workbench,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D088,E088,PC-04,B2,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D089,E089,PC-05,B2,Expert,Brave,Chromium 153,PASS,PASS,regression/pc05-Flexible-Dice.json
+D090,E090,PC-05,B2,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/pc05-Flexible-Dice.json
+D091,E091,PC-05,B2,Workbench,Brave,Chromium 153,PASS,PASS,regression/pc05-Flexible-Dice.json
+D092,E092,PC-05,B2,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/pc05-Flexible-Dice.json
+D093,E093,PC-07,B2,Expert,Brave,Chromium 153,PASS,PASS,regression/pc07-Flexible-Dice.json
+D094,E094,PC-07,B2,Expert,Edge,Firefox 155,BLOCKED,PASS,regression-firefox/pc07-Flexible-Dice.json | initial-firefox/pc07-Flexible-Dice.json
+D095,E095,PC-07,B2,Workbench,Brave,Chromium 153,PASS,PASS,regression/pc07-Flexible-Dice.json
+D096,E096,PC-07,B2,Workbench,Edge,Firefox 155,BLOCKED,PASS,regression-firefox/pc07-Flexible-Dice.json | initial-firefox/pc07-Flexible-Dice.json
+D097,E097,SRC-01,B3,Package,Static,Static review,PASS,PASS,integrity.json | dependencies.json
+D098,E098,SRC-02,B3,Package,Static,Static review,PASS,PASS,integrity.json | static.json
+D099,E099,SRC-03,B3,Package,Static,Static review,PASS,PASS,static.json | net-c2.json | net-f.json | visibility-real.json
+D100,E100,SRC-04,B3,Package,Static,Static review,PASS,PASS,static.json | ../REVIEW.md
+D101,E101,ZIP-01,B3,Launcher,Brave,Chromium 153,PASS,PASS,access/package-chromium-navigate.json | integrity.json
+D102,E102,ZIP-01,B3,Launcher,Edge,WebKit 26.6,BLOCKED,PASS,access/package-webkit-navigate-proxy.json | integrity.json | access/package-webkit-navigate.json | access/worker-matrix.json
+D103,E103,WIN-01,B3,Launcher,Brave,Chromium 153,BLOCKED,BLOCKED,access/package-chromium-navigate.json | access/package-pages.json
+D104,E104,WIN-01,B3,Launcher,Edge,WebKit 26.6,BLOCKED,BLOCKED,access/package-webkit-navigate-proxy.json | access/package-pages.json | access/package-webkit-navigate.json | access/worker-matrix.json
+D105,E105,WIN-02,B3,All pages,Brave,Chromium 153,BLOCKED,BLOCKED,access/package-chromium-layout.json | access/package-chromium-dialogs-repeat.json | access/package-chromium-dialogs.json
+D106,E106,WIN-02,B3,All pages,Edge,WebKit 26.6,BLOCKED,BLOCKED,access/package-webkit-layout.json | access/package-webkit-dialogs-proxy.json | access/package-webkit-dialogs.json
+D107,E107,WIN-03,B3,All pages,Brave,Chromium 153,BLOCKED,BLOCKED,access/package-chromium-layout.json | access/package-chromium-dialogs-repeat.json
+D108,E108,WIN-03,B3,All pages,Edge,WebKit 26.6,BLOCKED,BLOCKED,access/package-webkit-layout.json | access/package-webkit-dialogs-proxy.json
+D109,E109,NET-01,B3,All pages,Brave,Chromium 153 + shared controls,BLOCKED,BLOCKED,net-c2.json | tab-c.json | net-c.json
+D110,E110,NET-01,B3,All pages,Edge,Firefox 155 + shared controls,BLOCKED,BLOCKED,net-f.json | tab-c.json
+D111,E111,GUIDE-01,B3,Recovery card,Brave,Chromium 153,PASS,PASS,regression/guides/checks.json | more-c.json
+D112,E112,GUIDE-01,B3,Recovery card,Edge,Firefox 155,PASS,PASS,regression-firefox/guides/checks.json | more-f.json
+D113,E113,GUIDE-02,B3,Wallet record,Brave,Chromium 153,PASS,PASS,regression/guides/checks.json
+D114,E114,GUIDE-02,B3,Wallet record,Edge,Firefox 155,PASS,PASS,regression-firefox/guides/checks.json
+D115,E115,WATCH-01,B3,Watch only,Brave,Chromium 153,PASS,PASS,regression/watch/Flexible-Dice-B3.json
+D116,E116,WATCH-01,B3,Watch only,Edge,Firefox 155,PASS,PASS,regression-firefox/watch/Flexible-Dice-B3.json
+D117,E117,WATCH-02,B3,Watch only,Brave,Chromium 153,FAIL,PASS,regression/watch/Flexible-Dice-B3.json | net-c2.json | more-c.json | net-c.json | more1.json
+D118,E118,WATCH-02,B3,Watch only,Edge,Firefox 155,PASS,PASS,regression-firefox/watch/Flexible-Dice-B3.json | net-f.json | more-f.json
+D119,E119,MODE-01,B3,Expert,Brave,Chromium 153,PASS,PASS,more-c.json | regression/pc05-Flexible-Dice.json | access/package-chromium-navigate.json
+D120,E120,MODE-01,B3,Expert,Edge,Firefox 155 + WebKit,PASS,PASS,more-f.json | regression-firefox/pc05-Flexible-Dice.json | access/package-webkit-navigate-proxy.json
+D121,E121,MODE-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,more-c.json | regression/pc05-Flexible-Dice.json | access/package-chromium-navigate.json
+D122,E122,MODE-01,B3,Workbench,Edge,Firefox 155 + WebKit,PASS,PASS,more-f.json | regression-firefox/pc05-Flexible-Dice.json | access/package-webkit-navigate-proxy.json
+D123,E123,MAKE-01,B3,Expert,Brave,Chromium 153,PASS,PASS,full/make-R2-chromium-1.json
+D124,E124,MAKE-01,B3,Expert,Edge,Firefox 155,PASS,PASS,full/make-R2-firefox-2.json
+D125,E125,MAKE-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,full/make-R2-chromium-1.json
+D126,E126,MAKE-01,B3,Workbench,Edge,Firefox 155,PASS,PASS,full/make-R2-firefox-2.json
+D127,E127,MAKE-02,B3,Expert,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-chromium-1.json
+D128,E128,MAKE-02,B3,Expert,Edge,Firefox 155 + WebKit,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-firefox-2.json
+D129,E129,MAKE-02,B3,Workbench,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-chromium-1.json
+D130,E130,MAKE-02,B3,Workbench,Edge,Firefox 155 + WebKit,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-firefox-2.json
+D131,E131,WORDS-01,B3,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D132,E132,WORDS-01,B3,Expert,Edge,Firefox 155 + shared controls,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D133,E133,WORDS-01,B3,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D134,E134,WORDS-01,B3,Workbench,Edge,Firefox 155 + shared controls,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D135,E135,REST-01,B3,Expert,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json
+D136,E136,REST-01,B3,Expert,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json
+D137,E137,REST-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json
+D138,E138,REST-01,B3,Workbench,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json
+D139,E139,REST-02,B3,Expert,Brave,Chromium 153,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D140,E140,REST-02,B3,Expert,Edge,Firefox 155,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D141,E141,REST-02,B3,Workbench,Brave,Chromium 153,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D142,E142,REST-02,B3,Workbench,Edge,Firefox 155,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D143,E143,REST-03,B3,Expert,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D144,E144,REST-03,B3,Expert,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D145,E145,REST-03,B3,Workbench,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D146,E146,REST-03,B3,Workbench,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D147,E147,EXP-01,B3,Expert,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D148,E148,EXP-01,B3,Expert,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D149,E149,EXP-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D150,E150,EXP-01,B3,Workbench,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D151,E151,SPLIT-01,B3,Expert,Brave,Chromium 153,PASS,PASS,split/final-chromium.json
+D152,E152,SPLIT-01,B3,Expert,Edge,Firefox 155,FAIL,PASS,split/isolated-firefox.json | split/final-firefox.json | split/delivery.json
+D153,E153,SPLIT-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,split/final-chromium.json
+D154,E154,SPLIT-01,B3,Workbench,Edge,Firefox 155,FAIL,PASS,split/isolated-firefox.json | split/final-firefox.json | split/delivery.json
+D155,E155,SPLIT-02,B3,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | split/advanced-firefox.json | access/package-chromium-dialogs-repeat.json
+D156,E156,SPLIT-02,B3,Expert,Edge,Firefox 155 + WebKit + shared controls,PASS,PASS,split/isolated-firefox.json | split/advanced-firefox.json | access/package-webkit-dialogs-proxy.json
+D157,E157,SPLIT-02,B3,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | split/advanced-firefox.json | access/package-chromium-dialogs-repeat.json
+D158,E158,SPLIT-02,B3,Workbench,Edge,Firefox 155 + WebKit + shared controls,PASS,PASS,split/isolated-firefox.json | split/advanced-firefox.json | access/package-webkit-dialogs-proxy.json
+D159,E159,SHIFT-01,B3,Expert,Brave,Chromium 153,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | more-c.json
+D160,E160,SHIFT-01,B3,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | more-f.json
+D161,E161,SHIFT-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | more-c.json
+D162,E162,SHIFT-01,B3,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | more-f.json
+D163,E163,QR-01,B3,Expert,Brave,Chromium 153,PASS,PASS,full/qr-R2-chromium-1.json
+D164,E164,QR-01,B3,Expert,Edge,Firefox 155,FAIL,PASS,full/qr-R2-firefox-2.json | full/qr-R2-firefox-1.json | full/focus-R2.json
+D165,E165,QR-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,full/qr-R2-chromium-1.json
+D166,E166,QR-01,B3,Workbench,Edge,Firefox 155,FAIL,PASS,full/qr-R2-firefox-2.json | full/qr-R2-firefox-1.json | full/focus-R2.json
+D167,E167,SESSION-01,B3,Expert,Brave,Chromium 153 + shared controls,BLOCKED,PASS,net-c2.json | regression/privacy/flexible-chromium.json | visibility-real.json | idle.json | visibility.json
+D168,E168,SESSION-01,B3,Expert,Edge,Firefox 155 + shared controls,BLOCKED,PASS,net-f.json | regression-firefox/privacy/flexible-firefox.json | visibility-real.json | idle.json | visibility.json
+D169,E169,SESSION-01,B3,Workbench,Brave,Chromium 153 + shared controls,BLOCKED,PASS,net-c2.json | regression/privacy/flexible-chromium.json | visibility-real.json | idle.json | visibility.json
+D170,E170,SESSION-01,B3,Workbench,Edge,Firefox 155 + shared controls,BLOCKED,PASS,net-f.json | regression-firefox/privacy/flexible-firefox.json | visibility-real.json | idle.json | visibility.json
+D171,E171,EXPERT-01,B3,Expert,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D172,E172,EXPERT-01,B3,Expert,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D173,E173,PAIR-01,B3,Expert,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json | rest/09-r2-reference.json
+D174,E174,PAIR-01,B3,Expert,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json | rest/09-r2-reference.json
+D175,E175,PAIR-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json | rest/09-r2-reference.json
+D176,E176,PAIR-01,B3,Workbench,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json | rest/09-r2-reference.json
+D177,E177,LITE-01,B3,Package,Static,Static review,PASS,PASS,static.json | dependencies.json | ../REVIEW.md
+D178,E178,PC-01,B3,Expert,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D179,E179,PC-01,B3,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D180,E180,PC-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D181,E181,PC-01,B3,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D182,E182,PC-04,B3,Expert,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D183,E183,PC-04,B3,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D184,E184,PC-04,B3,Workbench,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D185,E185,PC-04,B3,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D186,E186,PC-05,B3,Expert,Brave,Chromium 153,PASS,PASS,regression/pc05-Flexible-Dice.json
+D187,E187,PC-05,B3,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/pc05-Flexible-Dice.json
+D188,E188,PC-05,B3,Workbench,Brave,Chromium 153,PASS,PASS,regression/pc05-Flexible-Dice.json
+D189,E189,PC-05,B3,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/pc05-Flexible-Dice.json
+D190,E190,PC-07,B3,Expert,Brave,Chromium 153,PASS,PASS,regression/pc07-Flexible-Dice.json
+D191,E191,PC-07,B3,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/pc07-Flexible-Dice.json
+D192,E192,PC-07,B3,Workbench,Brave,Chromium 153,PASS,PASS,regression/pc07-Flexible-Dice.json
+D193,E193,PC-07,B3,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/pc07-Flexible-Dice.json
+D194,E194,SRC-01,B4,Package,Static,Static review,PASS,PASS,integrity.json | dependencies.json
+D195,E195,SRC-02,B4,Package,Static,Static review,PASS,PASS,integrity.json | static.json
+D196,E196,SRC-03,B4,Package,Static,Static review,PASS,PASS,static.json | net-c2.json | net-f.json | visibility-real.json
+D197,E197,SRC-04,B4,Package,Static,Static review,PASS,PASS,static.json | ../REVIEW.md
+D198,E198,ZIP-01,B4,Launcher,Brave,Chromium 153,PASS,PASS,access/package-chromium-navigate.json | integrity.json
+D199,E199,ZIP-01,B4,Launcher,Edge,WebKit 26.6,BLOCKED,PASS,access/package-webkit-navigate-proxy.json | integrity.json | access/package-webkit-navigate.json | access/worker-matrix.json
+D200,E200,WIN-01,B4,Launcher,Brave,Chromium 153,BLOCKED,BLOCKED,access/package-chromium-navigate.json | access/package-pages.json
+D201,E201,WIN-01,B4,Launcher,Edge,WebKit 26.6,BLOCKED,BLOCKED,access/package-webkit-navigate-proxy.json | access/package-pages.json | access/package-webkit-navigate.json | access/worker-matrix.json
+D202,E202,WIN-02,B4,All pages,Brave,Chromium 153,BLOCKED,BLOCKED,access/package-chromium-layout.json | access/package-chromium-dialogs-repeat.json | access/package-chromium-dialogs.json
+D203,E203,WIN-02,B4,All pages,Edge,WebKit 26.6,BLOCKED,BLOCKED,access/package-webkit-layout.json | access/package-webkit-dialogs-proxy.json | access/package-webkit-dialogs.json
+D204,E204,WIN-03,B4,All pages,Brave,Chromium 153,BLOCKED,BLOCKED,access/package-chromium-layout.json | access/package-chromium-dialogs-repeat.json
+D205,E205,WIN-03,B4,All pages,Edge,WebKit 26.6,BLOCKED,BLOCKED,access/package-webkit-layout.json | access/package-webkit-dialogs-proxy.json
+D206,E206,NET-01,B4,All pages,Brave,Chromium 153 + shared controls,BLOCKED,BLOCKED,net-c2.json | tab-c.json | net-c.json
+D207,E207,NET-01,B4,All pages,Edge,Firefox 155 + shared controls,BLOCKED,BLOCKED,net-f.json | tab-c.json
+D208,E208,GUIDE-01,B4,Recovery card,Brave,Chromium 153,PASS,PASS,regression/guides/checks.json | more-c.json
+D209,E209,GUIDE-01,B4,Recovery card,Edge,Firefox 155,PASS,PASS,regression-firefox/guides/checks.json | more-f.json
+D210,E210,GUIDE-02,B4,Wallet record,Brave,Chromium 153,PASS,PASS,regression/guides/checks.json
+D211,E211,GUIDE-02,B4,Wallet record,Edge,Firefox 155,PASS,PASS,regression-firefox/guides/checks.json
+D212,E212,WATCH-01,B4,Watch only,Brave,Chromium 153,PASS,PASS,regression/watch/Flexible-Dice-B4.json
+D213,E213,WATCH-01,B4,Watch only,Edge,Firefox 155,PASS,PASS,regression-firefox/watch/Flexible-Dice-B4.json
+D214,E214,WATCH-02,B4,Watch only,Brave,Chromium 153,FAIL,PASS,regression/watch/Flexible-Dice-B4.json | net-c2.json | more-c.json | net-c.json | more1.json
+D215,E215,WATCH-02,B4,Watch only,Edge,Firefox 155,PASS,PASS,regression-firefox/watch/Flexible-Dice-B4.json | net-f.json | more-f.json
+D216,E216,MODE-01,B4,Expert,Brave,Chromium 153,PASS,PASS,more-c.json | regression/pc05-Flexible-Dice.json | access/package-chromium-navigate.json
+D217,E217,MODE-01,B4,Expert,Edge,Firefox 155 + WebKit,PASS,PASS,more-f.json | regression-firefox/pc05-Flexible-Dice.json | access/package-webkit-navigate-proxy.json
+D218,E218,MODE-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,more-c.json | regression/pc05-Flexible-Dice.json | access/package-chromium-navigate.json
+D219,E219,MODE-01,B4,Workbench,Edge,Firefox 155 + WebKit,PASS,PASS,more-f.json | regression-firefox/pc05-Flexible-Dice.json | access/package-webkit-navigate-proxy.json
+D220,E220,MAKE-01,B4,Expert,Brave,Chromium 153,PASS,PASS,full/make-R2-chromium-1.json
+D221,E221,MAKE-01,B4,Expert,Edge,Firefox 155,PASS,PASS,full/make-R2-firefox-2.json
+D222,E222,MAKE-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,full/make-R2-chromium-1.json
+D223,E223,MAKE-01,B4,Workbench,Edge,Firefox 155,PASS,PASS,full/make-R2-firefox-2.json
+D224,E224,MAKE-02,B4,Expert,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-chromium-1.json
+D225,E225,MAKE-02,B4,Expert,Edge,Firefox 155 + WebKit,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-firefox-2.json
+D226,E226,MAKE-02,B4,Workbench,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-chromium-1.json
+D227,E227,MAKE-02,B4,Workbench,Edge,Firefox 155 + WebKit,PASS,PASS,roll/roll-packaged.json | roll/digital-packaged.json | full/make-R2-firefox-2.json
+D228,E228,WORDS-01,B4,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D229,E229,WORDS-01,B4,Expert,Edge,Firefox 155 + shared controls,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D230,E230,WORDS-01,B4,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D231,E231,WORDS-01,B4,Workbench,Edge,Firefox 155 + shared controls,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | rest/09-r2-reference.json | regression/hist-out/summary.json | regression/hist-out/words.json
+D232,E232,REST-01,B4,Expert,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json
+D233,E233,REST-01,B4,Expert,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json
+D234,E234,REST-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json
+D235,E235,REST-01,B4,Workbench,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json
+D236,E236,REST-02,B4,Expert,Brave,Chromium 153,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D237,E237,REST-02,B4,Expert,Edge,Firefox 155,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D238,E238,REST-02,B4,Workbench,Brave,Chromium 153,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D239,E239,REST-02,B4,Workbench,Edge,Firefox 155,BLOCKED,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json | rest/07-r2-supplement-interrupted.json
+D240,E240,REST-03,B4,Expert,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D241,E241,REST-03,B4,Expert,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D242,E242,REST-03,B4,Workbench,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D243,E243,REST-03,B4,Workbench,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D244,E244,EXP-01,B4,Expert,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D245,E245,EXP-01,B4,Expert,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D246,E246,EXP-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D247,E247,EXP-01,B4,Workbench,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D248,E248,SPLIT-01,B4,Expert,Brave,Chromium 153,PASS,PASS,split/final-chromium.json
+D249,E249,SPLIT-01,B4,Expert,Edge,Firefox 155,FAIL,PASS,split/isolated-firefox.json | split/final-firefox.json | split/delivery.json
+D250,E250,SPLIT-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,split/final-chromium.json
+D251,E251,SPLIT-01,B4,Workbench,Edge,Firefox 155,FAIL,PASS,split/isolated-firefox.json | split/final-firefox.json | split/delivery.json
+D252,E252,SPLIT-02,B4,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | split/advanced-firefox.json | access/package-chromium-dialogs-repeat.json
+D253,E253,SPLIT-02,B4,Expert,Edge,Firefox 155 + WebKit + shared controls,PASS,PASS,split/isolated-firefox.json | split/advanced-firefox.json | access/package-webkit-dialogs-proxy.json
+D254,E254,SPLIT-02,B4,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | split/advanced-firefox.json | access/package-chromium-dialogs-repeat.json
+D255,E255,SPLIT-02,B4,Workbench,Edge,Firefox 155 + WebKit + shared controls,PASS,PASS,split/isolated-firefox.json | split/advanced-firefox.json | access/package-webkit-dialogs-proxy.json
+D256,E256,SHIFT-01,B4,Expert,Brave,Chromium 153,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | more-c.json
+D257,E257,SHIFT-01,B4,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | more-f.json
+D258,E258,SHIFT-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,regression/shift/Flexible-Dice-chromium.json | more-c.json
+D259,E259,SHIFT-01,B4,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/shift/Flexible-Dice-firefox.json | more-f.json
+D260,E260,QR-01,B4,Expert,Brave,Chromium 153,PASS,PASS,full/qr-R2-chromium-1.json
+D261,E261,QR-01,B4,Expert,Edge,Firefox 155,FAIL,PASS,full/qr-R2-firefox-2.json | full/qr-R2-firefox-1.json | full/focus-R2.json
+D262,E262,QR-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,full/qr-R2-chromium-1.json
+D263,E263,QR-01,B4,Workbench,Edge,Firefox 155,FAIL,PASS,full/qr-R2-firefox-2.json | full/qr-R2-firefox-1.json | full/focus-R2.json
+D264,E264,SESSION-01,B4,Expert,Brave,Chromium 153 + shared controls,BLOCKED,PASS,net-c2.json | regression/privacy/flexible-chromium.json | visibility-real.json | idle.json | visibility.json
+D265,E265,SESSION-01,B4,Expert,Edge,Firefox 155 + shared controls,BLOCKED,PASS,net-f.json | regression-firefox/privacy/flexible-firefox.json | visibility-real.json | idle.json | visibility.json
+D266,E266,SESSION-01,B4,Workbench,Brave,Chromium 153 + shared controls,BLOCKED,PASS,net-c2.json | regression/privacy/flexible-chromium.json | visibility-real.json | idle.json | visibility.json
+D267,E267,SESSION-01,B4,Workbench,Edge,Firefox 155 + shared controls,BLOCKED,PASS,net-f.json | regression-firefox/privacy/flexible-firefox.json | visibility-real.json | idle.json | visibility.json
+D268,E268,EXPERT-01,B4,Expert,Brave,Chromium 153,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D269,E269,EXPERT-01,B4,Expert,Edge,Firefox 155,PASS,PASS,rest/09-r2-reference.json | rest/08-r2-limits.json
+D270,E270,PAIR-01,B4,Expert,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json | rest/09-r2-reference.json
+D271,E271,PAIR-01,B4,Expert,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json | rest/09-r2-reference.json
+D272,E272,PAIR-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json | rest/09-r2-reference.json
+D273,E273,PAIR-01,B4,Workbench,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json | rest/09-r2-reference.json
+D274,E274,PRO-01,B4,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,full/make-R2-chromium-1.json | regression/results.json | regression/hist-out/summary.json | regression/hist-out/flexible.json
+D275,E275,PRO-01,B4,Expert,Edge,Firefox 155 + shared controls,PASS,PASS,full/make-R2-firefox-2.json | regression-firefox/results.json | regression/hist-out/summary.json | regression/hist-out/flexible.json
+D276,E276,PRO-02,B4,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,full/make-R2-chromium-1.json | regression/results.json | regression/hist-out/summary.json | regression/hist-out/flexible.json
+D277,E277,PRO-02,B4,Expert,Edge,Firefox 155 + shared controls,PASS,PASS,full/make-R2-firefox-2.json | regression-firefox/results.json | regression/hist-out/summary.json | regression/hist-out/flexible.json
+D278,E278,PRO-03,B4,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,full/make-R2-chromium-1.json | regression/imports-Flexible-Dice.json | regression/hist-out/summary.json | regression/hist-out/flexible.json
+D279,E279,PRO-03,B4,Workbench,Edge,Firefox 155 + shared controls,PASS,PASS,full/make-R2-firefox-2.json | regression-firefox/imports-Flexible-Dice.json | regression/hist-out/summary.json | regression/hist-out/flexible.json
+D280,E280,PC-01,B4,Expert,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D281,E281,PC-01,B4,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D282,E282,PC-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D283,E283,PC-01,B4,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D284,E284,PC-02,B4,Expert,Brave,Chromium 153,PASS,PASS,regression/results.json
+D285,E285,PC-02,B4,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/results.json
+D286,E286,PC-03,B4,Expert,Brave,Chromium 153,PASS,PASS,regression/results.json
+D287,E287,PC-03,B4,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/results.json
+D288,E288,PC-04,B4,Expert,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D289,E289,PC-04,B4,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D290,E290,PC-04,B4,Workbench,Brave,Chromium 153,PASS,PASS,regression/imports-Flexible-Dice.json
+D291,E291,PC-04,B4,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/imports-Flexible-Dice.json
+D292,E292,PC-05,B4,Expert,Brave,Chromium 153,PASS,PASS,regression/pc05-Flexible-Dice.json
+D293,E293,PC-05,B4,Expert,Edge,Firefox 155,FAIL,PASS,regression-firefox/pc05-Flexible-Dice.json | initial-firefox/pc05-Flexible-Dice.json
+D294,E294,PC-05,B4,Workbench,Brave,Chromium 153,PASS,PASS,regression/pc05-Flexible-Dice.json
+D295,E295,PC-05,B4,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/pc05-Flexible-Dice.json
+D296,E296,PC-06,B4,Expert,Brave,Chromium 153,PASS,PASS,regression/results.json
+D297,E297,PC-06,B4,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/results.json
+D298,E298,PC-07,B4,Expert,Brave,Chromium 153,PASS,PASS,regression/pc07-Flexible-Dice.json
+D299,E299,PC-07,B4,Expert,Edge,Firefox 155,PASS,PASS,regression-firefox/pc07-Flexible-Dice.json
+D300,E300,PC-07,B4,Workbench,Brave,Chromium 153,PASS,PASS,regression/pc07-Flexible-Dice.json
+D301,E301,PC-07,B4,Workbench,Edge,Firefox 155,PASS,PASS,regression-firefox/pc07-Flexible-Dice.json
+D302,New,R2-SPLIT-01,B2,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | visibility-real.json
+D303,New,R2-SPLIT-01,B2,Expert,Edge,Firefox 155 + shared controls,FAIL,PASS,split/isolated-firefox.json | visibility-real.json | split/final-firefox.json | split/delivery.json
+D304,New,R2-SPLIT-01,B2,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | visibility-real.json
+D305,New,R2-SPLIT-01,B2,Workbench,Edge,Firefox 155 + shared controls,FAIL,PASS,split/isolated-firefox.json | visibility-real.json | split/final-firefox.json | split/delivery.json
+D306,New,R2-SPLIT-01,B3,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | visibility-real.json
+D307,New,R2-SPLIT-01,B3,Expert,Edge,Firefox 155 + shared controls,FAIL,PASS,split/isolated-firefox.json | visibility-real.json | split/final-firefox.json | split/delivery.json
+D308,New,R2-SPLIT-01,B3,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | visibility-real.json
+D309,New,R2-SPLIT-01,B3,Workbench,Edge,Firefox 155 + shared controls,FAIL,PASS,split/isolated-firefox.json | visibility-real.json | split/final-firefox.json | split/delivery.json
+D310,New,R2-SPLIT-01,B4,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | visibility-real.json
+D311,New,R2-SPLIT-01,B4,Expert,Edge,Firefox 155 + shared controls,FAIL,PASS,split/isolated-firefox.json | visibility-real.json | split/final-firefox.json | split/delivery.json
+D312,New,R2-SPLIT-01,B4,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,split/final-chromium.json | visibility-real.json
+D313,New,R2-SPLIT-01,B4,Workbench,Edge,Firefox 155 + shared controls,FAIL,PASS,split/isolated-firefox.json | visibility-real.json | split/final-firefox.json | split/delivery.json
+D314,New,R2-ROLL-01,B2,Expert,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json
+D315,New,R2-ROLL-01,B2,Expert,Edge,WebKit 26.6,PASS,PASS,roll/roll-packaged.json
+D316,New,R2-ROLL-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json
+D317,New,R2-ROLL-01,B2,Workbench,Edge,WebKit 26.6,PASS,PASS,roll/roll-packaged.json
+D318,New,R2-ROLL-01,B3,Expert,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json
+D319,New,R2-ROLL-01,B3,Expert,Edge,WebKit 26.6,PASS,PASS,roll/roll-packaged.json
+D320,New,R2-ROLL-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json
+D321,New,R2-ROLL-01,B3,Workbench,Edge,WebKit 26.6,PASS,PASS,roll/roll-packaged.json
+D322,New,R2-ROLL-01,B4,Expert,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json
+D323,New,R2-ROLL-01,B4,Expert,Edge,WebKit 26.6,PASS,PASS,roll/roll-packaged.json
+D324,New,R2-ROLL-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,roll/roll-packaged.json
+D325,New,R2-ROLL-01,B4,Workbench,Edge,WebKit 26.6,PASS,PASS,roll/roll-packaged.json
+D326,New,R2-REST-01,B2,Expert,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D327,New,R2-REST-01,B2,Expert,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D328,New,R2-REST-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D329,New,R2-REST-01,B2,Workbench,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D330,New,R2-REST-CONTROL-01,B3,Expert,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D331,New,R2-REST-CONTROL-01,B3,Expert,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D332,New,R2-REST-CONTROL-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D333,New,R2-REST-CONTROL-01,B3,Workbench,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D334,New,R2-REST-CONTROL-01,B4,Expert,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D335,New,R2-REST-CONTROL-01,B4,Expert,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D336,New,R2-REST-CONTROL-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,rest/06-r2-pairs.json
+D337,New,R2-REST-CONTROL-01,B4,Workbench,Edge,Firefox 155,PASS,PASS,rest/06-r2-pairs.json
+D338,New,R2-DIGITAL-MASK,B2,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D339,New,R2-DIGITAL-MASK,B2,Expert,Edge,WebKit 26.6 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D340,New,R2-DIGITAL-MASK,B2,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D341,New,R2-DIGITAL-MASK,B2,Workbench,Edge,WebKit 26.6 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D342,New,R2-DIGITAL-MASK,B3,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D343,New,R2-DIGITAL-MASK,B3,Expert,Edge,WebKit 26.6 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D344,New,R2-DIGITAL-MASK,B3,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D345,New,R2-DIGITAL-MASK,B3,Workbench,Edge,WebKit 26.6 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D346,New,R2-DIGITAL-MASK,B4,Expert,Brave,Chromium 153 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D347,New,R2-DIGITAL-MASK,B4,Expert,Edge,WebKit 26.6 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D348,New,R2-DIGITAL-MASK,B4,Workbench,Brave,Chromium 153 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D349,New,R2-DIGITAL-MASK,B4,Workbench,Edge,WebKit 26.6 + shared controls,PASS,PASS,roll/digital-packaged.json | visibility-real.json
+D350,New,R2-AX-01,B2,Expert,Brave,Chromium 153,PASS,PASS,access/package-chromium-qr-focus.json
+D351,New,R2-AX-01,B2,Expert,Edge,WebKit 26.6,PASS,PASS,access/package-webkit-qr-focus.json
+D352,New,R2-AX-01,B2,Workbench,Brave,Chromium 153,PASS,PASS,access/package-chromium-qr-focus.json
+D353,New,R2-AX-01,B2,Workbench,Edge,WebKit 26.6,PASS,PASS,access/package-webkit-qr-focus.json
+D354,New,R2-AX-01,B3,Expert,Brave,Chromium 153,PASS,PASS,access/package-chromium-qr-focus.json
+D355,New,R2-AX-01,B3,Expert,Edge,WebKit 26.6,PASS,PASS,access/package-webkit-qr-focus.json
+D356,New,R2-AX-01,B3,Workbench,Brave,Chromium 153,PASS,PASS,access/package-chromium-qr-focus.json
+D357,New,R2-AX-01,B3,Workbench,Edge,WebKit 26.6,PASS,PASS,access/package-webkit-qr-focus.json
+D358,New,R2-AX-01,B4,Expert,Brave,Chromium 153,PASS,PASS,access/package-chromium-qr-focus.json
+D359,New,R2-AX-01,B4,Expert,Edge,WebKit 26.6,PASS,PASS,access/package-webkit-qr-focus.json
+D360,New,R2-AX-01,B4,Workbench,Brave,Chromium 153,PASS,PASS,access/package-chromium-qr-focus.json
+D361,New,R2-AX-01,B4,Workbench,Edge,WebKit 26.6,PASS,PASS,access/package-webkit-qr-focus.json

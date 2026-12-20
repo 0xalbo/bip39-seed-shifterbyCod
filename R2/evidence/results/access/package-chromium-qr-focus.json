@@ -1,0 +1,369 @@
+{
+ "revision": "R2",
+ "engine": "chromium",
+ "host": "linux",
+ "localFilesOnly": true,
+ "offlineEmulation": true,
+ "external": 0,
+ "exceptions": 0,
+ "sockets": 0,
+ "csp": 0,
+ "rows": [
+  {
+   "s": "B2/release/workbench.html",
+   "scenarios": [
+    {
+     "kind": "legacy",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "legacy",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "s": "B2/release/expert.html",
+   "scenarios": [
+    {
+     "kind": "legacy",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "legacy",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "s": "B3/release/workbench.html",
+   "scenarios": [
+    {
+     "kind": "legacy",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "legacy",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "s": "B3/release/expert.html",
+   "scenarios": [
+    {
+     "kind": "legacy",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "legacy",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "s": "B4/release/workbench.html",
+   "scenarios": [
+    {
+     "kind": "legacy",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "legacy",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "s": "B4/release/expert.html",
+   "scenarios": [
+    {
+     "kind": "legacy",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "legacy",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "split",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Escape",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    },
+    {
+     "kind": "backup",
+     "dismissChoice": "Close",
+     "opened": true,
+     "afterReveal": true,
+     "restored": true,
+     "concealed": true,
+     "pass": true
+    }
+   ]
+  }
+ ],
+ "interrupted": [],
+ "version": "153.0.8010.12"
+}

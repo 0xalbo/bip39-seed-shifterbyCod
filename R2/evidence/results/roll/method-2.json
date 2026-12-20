@@ -1,0 +1,50 @@
+{
+  "phase": "baseline",
+  "rows": [
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "physical",
+      "engine": "Playwright Chromium",
+      "trials": [],
+      "tests": {
+        "reviewClosed": true,
+        "earlierPairKept": true,
+        "blocked": true,
+        "interruptShown": true
+      },
+      "complete": true
+    },
+    {
+      "edition": "B4",
+      "form": "expert",
+      "source": "physical",
+      "engine": "WebKit",
+      "trials": [],
+      "tests": {
+        "reviewClosed": true,
+        "earlierPairKept": true,
+        "blocked": true,
+        "interruptShown": true
+      },
+      "complete": true
+    }
+  ],
+  "engines": [
+    {
+      "engine": "Playwright Chromium",
+      "version": "153.0.8010.12"
+    },
+    {
+      "engine": "WebKit",
+      "version": "26.6"
+    }
+  ],
+  "exceptions": 0,
+  "external": 0,
+  "sockets": 0,
+  "total": 8,
+  "pass": 8,
+  "stale": 0,
+  "trials": 0
+}
