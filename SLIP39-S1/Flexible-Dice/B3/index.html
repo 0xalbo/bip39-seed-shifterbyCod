@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-WnnklTfUIdnz2KgiV9FiuoKZOM9Gr6+Muo0ChqJXiz0='; script-src 'sha256-iJ7a5xE1vnlpqgGC1rUkD/Saig/U6pr/Kwddk2kOm0o='">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Seed Shifter · B3 Lite · Offline practice · R3.1 · Design 1 · SLIP39 preview</title>
+<style>
+:root {
+  color-scheme:light;
+  --ink:#123c34;--muted:#49645e;--paper:#f8f8f3;--surface:#fffefa;
+  --accent:#096656;--wash:#e0f2e9;--line:#cedcd4;--edge:#6d877e;
+  --risk:#754417;--gold:#fff2d9;--focus:#2651cd;
+  --panel:#105549;--panel-text:#fffefa;--panel-soft:#bdedd6;
+  --shadow:0 2px 4px #143d2f06,0 8px 22px #143d2f04;
+  --mono:Consolas,"Liberation Mono",monospace;
+  --serif:Georgia,"Times New Roman",serif;--sans:"Segoe UI",Arial,sans-serif;
+  --gutter:clamp(16px,4.5vw,68px);
+  font:1rem/1.5 var(--sans);
+  color:var(--ink);background:var(--paper)
+}
+@media screen and (prefers-color-scheme:dark) {
+  :root:not([data-theme=light],[data-theme=classic],[data-theme=contrast]) {
+    color-scheme:dark;
+    --ink:#f1f5ed;--muted:#becec7;--paper:#101e1c;--surface:#192c28;
+    --accent:#99e5c3;--wash:#25433a;--line:#3c5c53;--edge:#8bab9e;
+    --risk:#ffcf91;--gold:#392c1a;--focus:#ffde85;
+    --panel:#b5ead4;--panel-text:#093f34;--panel-soft:#1a5548
+  }
+}
+:root[data-theme=dark] {
+  color-scheme:dark;
+  --ink:#f1f5ed;--muted:#becec7;--paper:#101e1c;--surface:#192c28;
+  --accent:#99e5c3;--wash:#25433a;--line:#3c5c53;--edge:#8bab9e;
+  --risk:#ffcf91;--gold:#392c1a;--focus:#ffde85;
+  --panel:#b5ead4;--panel-text:#093f34;--panel-soft:#1a5548
+}
+:root[data-theme=classic] {
+  --ink:#172e2b;--muted:#475f5b;--paper:#f7f7f2;--surface:#fffefa;
+  --accent:#08665a;--wash:#def2ea;--line:#cfdcd6;--edge:#708881;
+  --panel:#1a594e;--panel-soft:#cff5e3;--risk:#844608;--gold:#fff3dc
+}
+:root[data-theme=contrast] {
+  color-scheme:dark;--ink:white;--muted:white;--paper:black;--surface:black;
+  --accent:#9cffe4;--line:white;--edge:white;--risk:#ffea48;--gold:#141100;
+  --focus:#ffed00;--wash:#00261d;--panel:black;--panel-text:white;--panel-soft:#9cffe4
+}
+* {box-sizing:border-box;min-width:0}
+html {scrollbar-gutter:stable}
+body,h1,h2,p {margin:0}
+body {overflow-wrap:anywhere}
+h1,h2 {font:400 1.8rem/1.08 var(--serif);letter-spacing:-.035em}
+a {color:inherit;text-decoration:none}
+:focus-visible {outline:3px solid var(--focus);outline-offset:4px}
+.ico {width:1.25rem;height:1.25rem;flex:none;vertical-align:middle}
+.wrap {width:min(1160px,100% - 2 * var(--gutter));margin-inline:auto}
+header {background:var(--surface);border-bottom:1px solid var(--line)}
+.mast,.identity,.brand,#openWords,.skin,.skin-name,.strip,.offline,.tag,.warning {display:flex;align-items:center}
+.mast {min-height:74px;padding-block:10px;gap:22px;flex-wrap:wrap}
+.identity {margin-right:auto;gap:12px}
+.brand {font:700 1.66rem/1 var(--serif);letter-spacing:-.055em;gap:8px}
+.mark {width:28px;height:34px;color:var(--accent);flex:none}
+#openWords,.skin {min-height:44px;gap:.48rem;font-size:.9rem;font-weight:600}
+#openWords {color:var(--accent)}
+#openWords:is(:hover,:focus-visible) span,.item:is(:hover,:focus-visible) strong,.task:is(:hover,:focus-visible) h2 {text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:.065em}
+.skin {padding-left:18px;border-left:1px solid var(--line);gap:8px}
+.skin-name span {display:none}
+.skin-name svg {width:19px;height:19px;flex:none;color:var(--accent)}
+#theme {min-height:40px;cursor:pointer;font:500 .9rem/1.3 var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--edge);border-radius:9px;padding:4px 5px;max-width:115px}
+#theme:hover {background:var(--wash);border-color:var(--accent)}
+main {padding-block:clamp(22px,2.5vw,32px) 22px}
+.intro {display:grid;grid-template-columns:1.42fr 1fr;grid-template-rows:auto auto auto auto;align-content:center;column-gap:clamp(18px,5vw,80px);padding-bottom:clamp(20px,2vw,30px)}
+.strip {align-self:end;gap:14px;flex-wrap:wrap;color:var(--muted);font:500 .8rem/1.4 var(--mono)}
+.flag {font:600 .81rem/1.3 var(--sans);color:var(--risk);background:var(--gold);padding:5px 10px;border-radius:6px}
+.version {white-space:nowrap;font:500 .77rem/1.2 var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+h1 {font-size:clamp(3.6rem,5.4vw,4.4rem);letter-spacing:-.046em;word-spacing:.05em;margin:.14em 0 .12em;align-self:center}
+.lede {font-size:clamp(1.055rem,1.37vw,1.22rem);line-height:1.42;max-width:53ch;text-wrap:pretty}
+.offline {align-items:flex-start;gap:.6rem;color:var(--muted);font-size:.96rem;line-height:1.45;margin-top:16px;max-width:65ch}
+.offline .ico {margin-top:.1rem;color:var(--accent)}
+.preview-art {
+  grid-area:1/2/5/3;position:relative;align-self:stretch;overflow:hidden;border-radius:16px;
+  background:radial-gradient(ellipse at 48% 25%,#fffa,transparent 77%),var(--art);
+  box-shadow:inset 0 0 0 1px #0e4d381a;color:var(--tone)
+}
+.preview-art .drawing {display:block;position:absolute;inset:0;width:100%;height:100%}
+#b2 {--art:#f5e7d2;--tone:#674523;--face:#fff3d0;--light:#ffe9b2;--shade:#b97d44;--dark:#7b431d;--edge:#654021}
+#b3 {--art:#d8f0e7;--tone:#105847;--face:#e5fff3;--light:#b9f4d4;--shade:#46a589;--dark:#126855;--edge:#1c6c56}
+#b4 {--art:#103e3a;--tone:#effbf3;--face:#6bc6ae;--light:#3b9886;--shade:#166157;--dark:#103c39;--edge:#8ed9bd;
+  background:radial-gradient(ellipse at 48% 28%,#2f675c,transparent 76%),var(--art)}
+.tasks {display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.35vw,20px)}
+.task {
+  display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto 1fr;
+  padding:clamp(18px,2vw,26px);border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)
+}
+.task h2,.task p {grid-column:1/-1}
+.task h2 {font-size:clamp(1.8rem,2.6vw,2.25rem);margin:1.15rem 0 .48rem}
+.task p {line-height:1.48;color:var(--muted);text-wrap:pretty}
+.task .tag {gap:.65rem;font-size:.9rem;font-weight:600;color:var(--accent)}
+.task .tag .ico {width:1.55rem;height:1.55rem}
+.arrow-ico {color:var(--accent);align-self:center}
+.task>.arrow-ico {width:1.55rem;height:1.55rem}
+.task.lead {color:var(--panel-text);background:var(--panel);border-color:var(--panel)}
+.lead .tag,.lead>.arrow-ico {color:var(--panel-soft)}
+.lead p {color:var(--panel-text)}
+.task:is(:hover,:focus-visible),:root[data-theme=contrast] .task {border-color:var(--accent)}
+.resources {display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(28px,5vw,76px);margin-block:clamp(26px,2.5vw,36px) 23px}
+.resources h2 {padding-bottom:14px}
+.item {display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:14px 1px;border-top:1px solid var(--line)}
+.item span span {display:block;color:var(--muted);font-size:.92rem;line-height:1.4;margin-top:2px}
+.item strong {font-weight:600;font-size:1.045rem}
+.item>.ico:first-child {width:23px;height:23px;color:var(--accent)}
+.item:is(:hover,:focus-visible) {color:var(--accent);border-color:var(--accent)}
+.warning {align-items:flex-start;gap:.7rem;background:var(--gold);color:var(--risk);border:1px solid color-mix(in srgb, var(--risk) 27%,var(--gold));padding:15px 18px;border-radius:12px;font-size:.91rem;line-height:1.48}
+.warning p+p {margin-top:.25rem}
+footer {font:.78rem/1.45 var(--mono);color:var(--muted);margin-top:18px}
+@media (max-width:950px) {
+  .intro {grid-template-columns:1.35fr 1fr;column-gap:20px}
+  .task p {font-size:.94rem}
+  .offline {font-size:.91rem}
+  .task {padding:16px}
+  .task h2 {font-size:1.8rem}
+  .item {gap:10px}
+}
+@media (max-width:760px) {
+  .mast {min-height:66px;gap:14px;padding-block:8px}
+  .brand {font-size:1.58rem}
+  .skin-name {display:none}
+  .skin {padding-left:12px}
+  .intro {grid-template-columns:1fr .84fr;grid-template-rows:auto auto auto auto;gap:0 12px}
+  .strip {gap:6px 10px}
+  .preview-art {grid-area:1/2/4/3}
+  .offline {grid-column:1/-1;max-width:none;margin-top:14px}
+  h1 {font-size:clamp(2.6rem,8vw,3.5rem)}
+  .lede {font-size:1rem}
+  .tasks,.resources {grid-template-columns:1fr}
+  .tasks {gap:10px}
+  .task {grid-template-columns:1fr auto;gap:4px 12px;padding:16px 19px}
+  .task .tag {gap:6px;font-size:.82rem}
+  .task .tag .ico {width:1.2rem;height:1.2rem}
+  .task h2 {font-size:1.72rem;margin:.08em 0}
+  .task h2,.task p {grid-column:1}
+  .task>.arrow-ico {grid-area:1/2/4/3}
+  .resources {gap:20px;margin-bottom:12px}
+  .resources h2 {font-size:1.65rem}
+}
+@media (max-width:550px) {
+  .mast {min-height:60px;gap:8px}
+  .brand {font-size:1.37rem;gap:5px}
+  .mark {width:22px;height:28px}
+  #theme {font-size:.855rem;padding-inline:3px}
+  #openWords {justify-content:center;width:42px}
+  #openWords span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #openWords .ico {width:21px;height:21px}
+  .intro {grid-template-columns:1fr .7fr;gap:0 10px}
+  .strip {align-self:center}
+  .skin {padding-left:0;border-left:0}
+  .identity {flex-direction:column;align-items:start;gap:4px}
+  .version {font-size:.72rem;letter-spacing:.04em;border:0;padding:0 0 0 27px}
+  .preview-art {grid-area:1/2/3/3;border-radius:11px}
+  .lede {grid-column:1/-1;margin-top:14px;max-width:none}
+  .offline {margin-top:10px}
+  .item strong {font-size:1rem}
+  .task,.warning {padding:14px}
+  .warning {font-size:.875rem}
+}
+@media (max-width:385px) {
+  .brand {font-size:1.17rem}
+  .mast {column-gap:3px}
+  .version {padding-left:24px}
+  #openWords {width:38px}
+  #theme {max-width:97px}
+  .mark {width:19px}
+  .intro {grid-template-columns:1fr .65fr}
+  h1 {font-size:clamp(2rem,9.5vw,2.45rem)}
+  .task {gap:5px 8px}
+}
+@media (forced-colors:active) {
+  .task,.warning,.task.lead,.flag {border:1px solid CanvasText}
+  .task h2,.item strong,#openWords {color:LinkText}
+  :focus-visible {outline-color:Highlight}
+  .preview-art {forced-color-adjust:none}
+}
+@media print {
+  :root,:root[data-theme] {color-scheme:light;--ink:black;--surface:white;--paper:white;--line:#777;--muted:black;--risk:black;--gold:white;--accent:black;--panel:white;--panel-soft:black;--panel-text:black}
+  header .skin,.preview-art {display:none}
+  .intro,.resources {display:block}
+  .task,.task.lead {break-inside:avoid;border-color:black}
+}
+
+.collection-nav{display:none}
+@media screen {
+ .collection-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 12px;margin:0 auto;padding-top:7px}
+ .collection-nav a{display:inline-flex;align-items:center;gap:8px;min-height:38px;color:var(--teal,var(--accent,var(--ink)));text-decoration:none;font:600 .91rem/1.35 "Segoe UI",Arial,sans-serif}
+ .collection-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+ .collection-nav a:focus-visible{outline:3px solid var(--focus,Highlight);outline-offset:2px}
+ .collection-nav a:last-child{margin-left:auto}
+ .collection-nav a:first-child:before{content:"←" / "";font-size:1.14rem}
+ .collection-nav a:last-child:after{content:"↗︎" / "";font-size:1.1rem}
+ .collection-nav+.strip.wrap{padding-top:4px}
+ @media(max-width:420px){.collection-nav a{font-size:.83rem;gap:4px}.collection-nav{column-gap:5px}}
+}
+.task.native-entry{grid-column:1/-1;display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;padding:16px 20px;border-color:var(--accent)}
+.task.native-entry h2{font-size:1.6rem;margin:0}
+.task.native-entry p{flex:1 1 250px}
+</style>
+<script>(() => {
+  "use strict";
+  const root = document.documentElement;
+  const allow = value => ["light", "classic", "dark", "contrast"].includes(value) ? value : "auto";
+  const selection = () => allow(new URLSearchParams(location.search).get("theme"));
+  root.dataset.theme = selection();
+  document.addEventListener("DOMContentLoaded", () => {
+    const picker = document.getElementById("theme");
+    if (!picker) return;
+    const landing = !!picker.closest(".skin");
+    if (!landing) {
+      // The working tools already supply the native Theme menu.
+      picker.add(new Option("Original light", "classic"), picker.querySelector('[value="dark"]'));
+      picker.setAttribute("autocomplete", "off");
+    }
+    // Only carry the chosen appearance to known application pages.
+    const destination = /^((?:(?:\.\/)?B[234]\/index|(?:B[234]\/)?release\/(?:workbench|expert|watch-only|recovery-card|wallet-record))\.html)(?:\?theme=(?:light|classic|dark|contrast))?(#(?:word-list|create|restore))?$/;
+    const nav = document.createElement("nav");
+    nav.className = "collection-nav wrap";
+    nav.setAttribute("aria-label", "Collection");
+    const home = document.createElement("a");
+    home.textContent = "All editions";
+    const companion = document.createElement("a");
+    companion.href = "../Ethereum-Broadcaster/Seed-Shifter-Broadcast.html";
+    companion.textContent = "Broadcaster";
+    companion.title = "Open Ethereum Broadcaster in a separate tab. Use Try example only.";
+    companion.target = "_blank";
+    companion.rel = "noopener noreferrer";
+    companion.referrerPolicy = "no-referrer";
+    nav.append(home, companion);
+    document.querySelector("header").after(nav);
+    function updateLinks() {
+      const mode = allow(picker.value);
+      const query = mode === "auto" ? "" : "?theme=" + mode;
+      home.href = "../index.html" + query;
+      if (!landing) return;
+      for (const link of document.querySelectorAll("a[href]:not([download])")) {
+        const match = destination.exec(link.getAttribute("href"));
+        if (match) link.setAttribute("href", match[1] + query + (match[2] || ""));
+      }
+    }
+    function sync() {
+      picker.value = root.dataset.theme = selection();
+      updateLinks();
+    }
+    sync();
+    if (landing && root.hasAttribute("data-mode")) {
+      new MutationObserver(updateLinks).observe(root, {attributes:true, attributeFilter:["data-mode"]});
+    }
+    window.addEventListener("pageshow", event => { if (event.persisted) sync(); });
+    picker.addEventListener("change", () => {
+      const mode = allow(picker.value);
+      root.dataset.theme = mode;
+      updateLinks();
+      // Keep the current anchor intact. Some browsers restrict local history.
+      if (!location.search || /^\?theme=(auto|light|classic|dark|contrast)$/.test(location.search)) {
+        try {
+          const url = new URL(location.href);
+          url.search = mode === "auto" ? "" : "?theme=" + mode;
+          history.replaceState(history.state, "", url.href);
+        } catch { /* The menu and links also work without history access. */ }
+      }
+    });
+  }, {once:true});
+})();
+</script></head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="identity"><div class="brand"><svg class="mark" viewBox="0 0 34 40" aria-hidden="true"><path d="M1 2Q1 0 3 0H31Q33 0 33 2V39L17 32 1 39Z" fill="currentColor"/><path d="M17 28Q16 11 27 7Q29 16 18 19M16 23Q6 22 6 12Q15 13 16 23" fill="var(--paper)"/><path d="M17 28Q16 12 26 8" stroke="var(--paper)" fill="none" stroke-width="1.6"/></svg>Seed Shifter</div><span class="version">R3.1 D1 · S1</span></div>
+    <a id="openWords" href="release/workbench.html#word-list" aria-label="Word list · BIP39 and SLIP39 English words" title="Word list · BIP39 and SLIP39 English words"><svg class="ico book-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M17 4v8l1.5-1.4L20 12V5"/></svg><span>Word list</span></a>
+    <label class="skin" title="Theme">
+<span class="skin-name"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2"/></svg><span>Theme</span></span>
+<select id="theme" aria-label="Theme" autocomplete="off"><option value="auto">System</option><option value="light">Light</option><option value="classic">Original light</option><option value="dark">Dark</option><option value="contrast">Contrast</option></select></label>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="welcome">
+    <div class="strip"><span class="flag">Experimental</span><span>Offline practice</span></div>
+    <h1 id="welcome">B3 Lite</h1>
+    <div class="preview-art" id="b3" aria-hidden="true"><svg class="drawing" viewBox="0 0 360 205" aria-hidden="true">
+     <defs><symbol id="classic-plate3" viewBox="-110 -65 220 130">
+ <g stroke="var(--edge)" stroke-width="1.3" stroke-linejoin="round">
+  <path d="M-96 -3V6Q-96 9 -90 12L-7 56Q0 60 7 56L90 12Q96 9 96 6V-3Z" fill="var(--shade)"/>
+  <path d="M0 58Q3 58 7 56L90 12Q96 9 96 6V-3L0 48Z" fill="var(--dark)"/>
+  <path d="M-92 -7 -7 -52Q0 -56 7 -52L92 -7Q100 -3 92 1L7 46Q0 50 -7 46L-92 1Q-100 -3 -92 -7Z" fill="var(--face)"/>
+  <path d="M-82 -3 0 -47 82 -3 0 41Z" fill="var(--light)" stroke-width=".8"/>
+  <path d="M-87 9 -8 51" stroke="#fff" stroke-opacity=".53"/>
+  <path d="M68 19l11 -6M58 24l4 -2" stroke="#fff" stroke-opacity=".82" stroke-width="2.5" stroke-linecap="round"/>
+ </g>
+</symbol>
+      <pattern id="classic-lines3" width="54" height="30" patternUnits="userSpaceOnUse" x="18" y="13">
+       <path d="M0 0 54 30M0 30 54 0" stroke="currentColor" stroke-width=".65" opacity=".2"/>
+      </pattern>
+      <radialGradient id="classic-shadow3"><stop stop-color="var(--dark)" stop-opacity=".46"/><stop offset="1" stop-color="var(--dark)" stop-opacity="0"/></radialGradient>
+     </defs>
+     <rect x="-200" y="-100" width="760" height="405" fill="url(#classic-lines3)"/>
+     <g stroke="currentColor" stroke-width=".8" fill="none">
+      <path d="M180 0V205M22 103H338" stroke-dasharray="2 4" opacity=".35"/>
+      <ellipse cx="180" cy="106" rx="133" ry="77" opacity=".3"/>
+      <ellipse cx="180" cy="106" rx="139" ry="82" stroke-dasharray="2 5" opacity=".36"/>
+      <path d="M42 106h10m-5-5v10M308 106h10m-5-5v10" opacity=".68"/>
+     </g>
+     <ellipse cx="180" cy="152" rx="120" ry="50" fill="url(#classic-shadow3)"/>
+     <use href="#classic-plate3" x="70" y="64" width="220" height="130"/>
+ <ellipse cx="180" cy="125" rx="43" ry="21" fill="none" stroke="#23755b" stroke-dasharray="2 3"/>
+ <ellipse cx="180" cy="125" rx="26" ry="11.5" fill="#40886a" opacity=".23"/>
+ <g stroke="#125945" stroke-width="1.4" stroke-linejoin="round">
+  <path d="M181 113Q184 52 111 60Q112 116 181 113Z" fill="#77d6a7"/>
+  <path d="M111 60Q134 89 181 113Q130 123 111 60Z" fill="#309671"/>
+  <path d="M181 100Q167 40 248 26Q258 96 181 100Z" fill="#98ecc7"/>
+  <path d="M181 100Q219 79 248 26Q258 96 181 100Z" fill="#107158"/>
+  <path d="M181 126Q178 82 230 45M180 113Q163 85 127 69" fill="none" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M189 92Q191 70 197 66M202 71Q207 58 211 54M166 96Q151 95 142 91" fill="none"/>
+  <path d="M192 97Q216 92 231 76M214 84Q232 74 238 59M163 112Q149 110 139 103" fill="none" stroke="#d8ffdf" stroke-width="1"/>
+ </g>
+    </svg></div>
+    <p class="lede">Practise recovery and compare addresses at different paths. Lite excludes Wallet Lab, signing and device connections.</p>
+    <p class="offline"><svg class="ico offline-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 2l20 20M2 8a16 16 0 0 1 4.2-2.5M9.8 4.2A16 16 0 0 1 22 8M5 12a11 11 0 0 1 5-2.8M14.2 9.3A11 11 0 0 1 19 12M8 16q3.5-3.5 8 0M12 20v.2"/></svg><span>Use public examples on a disconnected computer. Never enter real recovery words or private keys, sign or connect devices.</span></p>
+  </section>
+  <nav class="tasks" aria-label="Offline practice shortcuts">
+    <a class="task lead" href="release/watch-only.html" aria-labelledby="watch" aria-describedby="watch-source public">
+      <span class="tag" id="watch-source"><svg class="ico watch-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12ZM15 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0"/></svg>Start here</span><svg class="ico arrow-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      <h2 id="watch">Watch only</h2>
+      <p id="public">Choose <strong>Load public BIP84 example</strong> to explore two addresses without a seed or device.</p>
+    </a>
+    <a class="task" href="release/expert.html#create" aria-labelledby="create" aria-describedby="create-source create-detail">
+      <span class="tag" id="create-source"><svg class="ico create-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6v12M6 12h12M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0"/></svg>Expert</span><svg class="ico arrow-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      <h2 id="create">Create</h2>
+      <p id="create-detail">Make a disposable recovery phrase with dice or this device.</p>
+    </a>
+    <a class="task" href="release/expert.html#restore" aria-labelledby="restore" aria-describedby="restore-source restore-detail">
+      <span class="tag" id="restore-source"><svg class="ico restore-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4v6h6M3.4 10A9 9 0 1 1 5 18M9 13l2 2 5-5"/></svg>Expert</span><svg class="ico arrow-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      <h2 id="restore">Restore</h2>
+      <p id="restore-detail">Check a sample recovery phrase against known addresses.</p>
+    </a>
+    <a class="task native-entry" href="release/expert.html#slip39"><h2>SLIP39 wallet</h2><p>Create or restore a practice wallet with 20- or 33-word shares.</p><span class="tag">Open preview →</span></a>
+  </nav>
+  <div class="resources">
+    <section aria-labelledby="tools">
+      <h2 id="tools">Full tools</h2>
+      <a class="item edition choice workbench" href="release/workbench.html" title="Open Workbench" aria-labelledby="workbench" aria-describedby="backup">
+        <svg class="ico workbench-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4h7v7H3zm11 0h7v7h-7zM3 15h7v5H3zm11 0h7v5h-7z"/></svg><span><strong id="workbench">Workbench</strong><span id="backup">Practise BIP39 recovery and combine example shares.</span></span><svg class="ico arrow-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+      <a class="item edition choice expert" href="release/expert.html" title="Open Expert" aria-labelledby="expert" aria-describedby="signing">
+        <svg class="ico expert-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 6l-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg><span><strong id="expert">Expert</strong><span id="signing">Explore custom paths and recovery checks.</span></span><svg class="ico arrow-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+    </section>
+    <section aria-labelledby="guides" class="guides">
+      <h2 id="guides">Paper guides</h2>
+      <a class="item" href="release/recovery-card.html" aria-labelledby="recovery-card" aria-describedby="recovery-card-detail">
+        <svg class="ico print-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zm11-2h1"/></svg><span><strong id="recovery-card">Recovery card</strong><span id="recovery-card-detail">Rehearse recovery with the printable example.</span></span><svg class="ico arrow-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+      <a class="item" href="release/wallet-record.html" aria-labelledby="wallet-record" aria-describedby="wallet-record-detail">
+        <svg class="ico record-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></svg><span><strong id="wallet-record">Wallet settings record</strong><span id="wallet-record-detail">Keep a paper record of the settings for your example.</span></span><svg class="ico arrow-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+    </section>
+  </div>
+  <aside class="warning" aria-label="Offline practice limits">
+    <svg class="ico shield-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2 3.5 5.5v6c0 4.5 3 7.8 8.5 10.5 5.5-2.7 8.5-6 8.5-10.5v-6ZM12 7v5m0 3v.1"/></svg><div><p><strong>Do not fund examples or broadcast.</strong> Leave key inspection unused.</p>
+    <p>This build is unsigned. A bundled checksum cannot identify the publisher. Verify the download against a separately trusted record.</p></div>
+  </aside>
+  <footer>Seed Shifter · 2.5.0 PC · B3 Lite · Flexible Dice</footer>
+</main>
+</body>
+</html>

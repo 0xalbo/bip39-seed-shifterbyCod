@@ -1,0 +1,37 @@
+v24.22.3
+Python 3.12.14
+1.63.0
+B2 Expert
+Trezor public vectors 15 matched both addresses 30 invalid rejected
+B3 Expert
+Trezor public vectors 15 matched both addresses 30 invalid rejected
+B4 Expert
+Trezor public vectors 15 matched both addresses 30 invalid rejected
+START complete B2 expert
+OK 128 one 1 groups, reference and recovery
+START complete B3 expert
+OK 256 many 1 groups, reference and recovery
+START complete B4 expert
+OK 128 groups 3 groups, reference and recovery
+START individual B2 workbench
+OK 256 groups 2 groups, reference and recovery
+START individual B3 workbench
+OK 128 many 1 groups, reference and recovery
+START individual B4 workbench
+OK 256 one 1 groups, reference and recovery
+START all B3 expert
+OK 128 many 1 groups, reference and recovery
+START all B4 expert
+OK 256 many 1 groups, reference and recovery
+START all B2 expert
+OK 128 many 1 groups, reference and recovery
+B2 expert original BIP84 OK
+B2 workbench original BIP84 OK
+B3 expert original BIP84 OK
+B3 workbench original BIP84 OK
+B4 expert original BIP84 OK
+B4 workbench original BIP84 OK
+interruption OK
+B3 links OK
+B4 links OK
+B2 links OK
