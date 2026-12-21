@@ -1,0 +1,78 @@
+Seed Shifter R3.1 D1 SLIP39 S2 · developer checks · Linux Chromium
+Experimental offline practice only. No real wallet, hardware, transaction or broadcast.
+Original S1 packages were reproduced byte for byte before making S2 changes.
+The tests below ran against the extracted S2 package contents. No external requests
+were allowed in the browser tests.
+
+Dice-only tests
+The main page's getRandomValues was set to throw before startup. Existing
+dependency startup checks can probe RNG support. After initialization there
+were zero additional calls on the page during the tested physical flow.
+A separate Python implementation used HMAC-SHA256 for HKDF and Trezor's
+shamir-mnemonic and embit libraries. Each share and the first two BIP84
+addresses matched the S2 convention. This convention is specific to S2.
+
+dice-test
+OK B3 expert 128 one reference, no new RNG calls after startup
+OK B2 expert 128 one reference, no new RNG calls after startup
+OK B4 expert 128 one reference, no new RNG calls after startup
+OK B2 workbench 256 many reference, no new RNG calls after startup
+OK B3 workbench 128 groups reference, no new RNG calls after startup
+OK B4 workbench 256 groups reference, no new RNG calls after startup
+
+legacy-test
+B3 expert legacy OK
+B3 workbench legacy OK
+B2 expert legacy OK
+B2 workbench legacy OK
+B4 expert legacy OK
+B4 workbench legacy OK
+
+mode-test
+digital, mask, import, replay, hybrid OK
+
+links
+B3 links OK
+B4 links OK
+B2 links OK
+
+old
+B2 expert original BIP84 OK
+B2 workbench original BIP84 OK
+B3 expert original BIP84 OK
+B3 workbench original BIP84 OK
+B4 expert original BIP84 OK
+B4 workbench original BIP84 OK
+interruption OK
+
+rounds
+START complete B2 expert
+OK 128 one 1 groups, reference and recovery
+START complete B3 expert
+OK 256 many 1 groups, reference and recovery
+START complete B4 expert
+OK 128 groups 3 groups, reference and recovery
+START individual B2 workbench
+OK 256 groups 2 groups, reference and recovery
+START individual B3 workbench
+OK 128 many 1 groups, reference and recovery
+START individual B4 workbench
+OK 256 one 1 groups, reference and recovery
+START all B3 expert
+OK 128 many 1 groups, reference and recovery
+START all B4 expert
+OK 256 many 1 groups, reference and recovery
+START all B2 expert
+OK 128 many 1 groups, reference and recovery
+
+B2
+Trezor public vectors 15 matched both addresses 30 invalid rejected
+
+B3
+Trezor public vectors 15 matched both addresses 30 invalid rejected
+
+B4
+Trezor public vectors 15 matched both addresses 30 invalid rejected
+B3 Expert · 33-word disposable text QR export, file scan and address match passed.
+All five package hashes, ZIP integrity, extracted manifests, inline CSP hashes and nested downloads matched.
+No S2 independent security review, native Windows validation or physical Trezor test.
