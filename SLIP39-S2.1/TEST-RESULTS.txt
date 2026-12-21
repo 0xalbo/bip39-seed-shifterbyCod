@@ -1,0 +1,72 @@
+Seed Shifter R3.1 D1 · S2.1 preview
+B2 Classic, B3 Lite and B4 Pro
+Focused developer checks on fresh extractions of the five ZIPs in downloads/
+Previous S2 commit 984b20456c9b2c788e483a40f515a203aab66567
+
+Environment
+Linux x86_64, Node.js 24.22.3, Playwright 1.63.0, Chromium 153.0.8010.12
+The browser ran offline against local files. The harness blocked network
+requests and WebSockets. Only disposable and public examples were used.
+The copy checks simulated clipboard acceptance, denial and delayed completion.
+No system clipboard, real wallet, hardware, transaction or broadcast was used.
+
+Results
+All three focused suites exited successfully. Counts describe tested
+combinations, not individual assertions or a security assessment.
+
+12/12 copy and conversion combinations in the full collection
+Each edition, both interfaces and both English word lists. Verified the
+default numbering, zero-based boundaries, conversion in both directions
+without a shift, restored and disguised output, copy confirmation, cancel,
+manual fallback, stale clipboard response handling, rejected input, failed
+check warnings and clearing the result on a simulated session mask.
+The width check used a 360-pixel viewport after switching back to BIP39.
+
+6/6 Legacy checks in the standalone packages
+SLIP39 signed shift and reversal, numbering, text QR display, invalid input,
+word lookup and returning to the BIP39 example in both interfaces.
+
+3/3 edition navigation checks
+SLIP39 links from the collection and individual editions, create and restore
+navigation, short share rejection and a narrow layout check in B3.
+
+Package checks
+Five ZIP SHA-256 hashes matched downloads/SHA256SUMS.txt. All five ZIPs
+passed integrity checks. All 771 entries matched the previously tested
+folders byte for byte. All 766 entries in the five root SHA-256 manifests
+verified. Both bundles contain exact copies of the standalone ZIPs.
+The separate Ethereum Broadcaster in the full collection is unchanged.
+
+Scope
+No native Windows or physical-device testing, independent security review
+or full cryptographic regression run was performed for S2.1. The earlier
+S2 results apply only to that version. Experimental offline practice only.
+
+Sanitized suite output
+
+copy-test
+B4 expert BIP39 copy & conversion OK
+B4 expert SLIP39 copy & conversion OK
+B4 workbench BIP39 copy & conversion OK
+B4 workbench SLIP39 copy & conversion OK
+B3 expert BIP39 copy & conversion OK
+B3 expert SLIP39 copy & conversion OK
+B3 workbench BIP39 copy & conversion OK
+B3 workbench SLIP39 copy & conversion OK
+B2 expert BIP39 copy & conversion OK
+B2 expert SLIP39 copy & conversion OK
+B2 workbench BIP39 copy & conversion OK
+B2 workbench SLIP39 copy & conversion OK
+
+legacy-test
+B3 expert legacy OK
+B3 workbench legacy OK
+B2 expert legacy OK
+B2 workbench legacy OK
+B4 expert legacy OK
+B4 workbench legacy OK
+
+links
+B3 links OK
+B4 links OK
+B2 links OK
