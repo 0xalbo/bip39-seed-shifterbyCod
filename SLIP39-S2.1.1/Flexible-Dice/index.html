@@ -1,0 +1,3283 @@
+<!doctype html>
+<html lang="en" data-mode="download" translate="no">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-F3qPv659dhSyXp/oBFzXFi9V6tcC5BVr10xKgzn9qwU='; script-src 'sha256-mUymBllbxp7n9wlPd7ddYlEsST7U1OvsMekKOe7XrHM=' 'sha256-fJ/VQwL7skBMbRC+ZV1TfBoM7IJ1Ph6xJKHSmjDYfKc='">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<title>Seed Shifter · Choose your edition · R3.1 · Design 1 · SLIP39 S2.1.1 preview</title>
+<style>:root{
+ --ink:#172f29;--muted:#50645b;--paper:#f8f7ef;--surface:#fffef9;--accent:#00634d;--wash:#e3eee5;--line:#c9d0c5;--edge:#788980;--risk:#824212;--gold:#fff0d8;--error:#a32924;--pink:#ffebe6;--focus:#244dcc;--button:#00634d;--onbutton:white;--banner:#104c3f;--tab:#e6ba65;
+ --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--serif:Georgia,"Times New Roman",serif;--sans:"Segoe UI",Arial,sans-serif;
+ --r:9px;--gutter:clamp(18px,5vw,68px);--panel:clamp(350px,31vw,470px);--jump:102px;
+ font-family:var(--sans);font-variant-numeric:tabular-nums;line-height:1.5;color:var(--ink);background:var(--paper);accent-color:var(--accent);color-scheme:light
+}
+@media(prefers-color-scheme:dark){:root{
+ color-scheme:dark;--ink:#f1f4e9;--muted:#bfcbc4;--paper:#101e1c;--surface:#192c28;--accent:#91e2bf;--wash:#243e36;--line:#405b53;--edge:#829e92;--risk:#ffcf91;--gold:#392c1a;--error:#ffbbb7;--pink:#492827;--focus:#ffde85;--button:#98e6c2;--onbutton:#0c3025;--banner:#154d40;
+}}
+@media(prefers-contrast:more){:root{
+ color-scheme:dark;--paper:#000;--surface:black;--ink:#fff;--muted:#fff;--accent:#9cffe4;--line:white;--edge:white;--risk:#ffea48;--gold:#141100;--error:#ffb6ad;--pink:black;--focus:#ffed00;--button:#a1ffea;--onbutton:#000;--wash:#00261d;--banner:#000
+}}
+*{box-sizing:border-box;min-width:0;scroll-margin-top:var(--jump);scroll-margin-bottom:12px}
+[hidden]{display:none!important}html{scrollbar-gutter:stable}body,h1,h2,h3,p,ul,ol{margin:0}body{overflow-wrap:anywhere}h1,h2,h3{line-height:1.1;font-weight:400;font-family:var(--serif);letter-spacing:-.035em}
+h1{font-size:clamp(2.4rem,4vw,3.8rem)}h2{font-size:clamp(1.65rem,2.2vw,2.05rem)}h3{font-size:1.28rem;letter-spacing:-.025em;font:600 1.13rem/1.3 var(--sans)}
+a,.textlink{color:var(--accent)}
+:is(button,.control),input,textarea,select{font:inherit;color:inherit;max-width:100%;line-height:1.35;border:1px solid var(--edge);border-radius:var(--r);background:var(--surface)}
+:is(button,.control),.quiet{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:44px;padding:10px 16px;cursor:pointer;font-size:.92rem;font-weight:600;transition:none}
+:is(button,.control):hover:not(:disabled){background-color:var(--wash);border-color:var(--accent)}
+:is(button,.control):disabled,input:disabled,select:disabled{cursor:not-allowed;opacity:.7;border-style:dashed;background:var(--paper)}
+:is(button,.control).primary{color:var(--onbutton);background:var(--button);border-color:var(--button);min-height:48px}
+:is(button,.control).primary:disabled{background:var(--line);border-color:var(--edge);color:var(--ink);opacity:.85}
+:is(button,.control).primary:hover:not(:disabled){background:var(--ink);color:var(--paper);border-color:var(--ink)}
+:is(button,.control).textlink,:is(button,.control).quiet,.brand,.hubnav :is(button,.control),.location :is(button,.control){background:none;border-color:transparent}
+:is(button,.control).textlink{padding:4px 0;min-height:34px;justify-content:flex-start;text-align:left}
+:is(button,.control).textlink:hover:not(:disabled),.hubnav :is(button,.control):hover:not(:disabled),.location :is(button,.control):hover:not(:disabled),:is(button,.control).brand:hover:not(:disabled){background:none;color:var(--accent);border-color:transparent;text-decoration:underline;text-underline-offset:.24em}
+.ico{width:1.24rem;height:1.24rem;flex:none;vertical-align:middle}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+#main:focus,h1:focus,#results:focus{outline:none}
+.skip{position:fixed;top:-100px;left:20px;z-index:10;padding:8px;background:var(--surface)}
+.skip:focus{top:12px}
+code,.code,.addr,pre{font:500 .94rem/1.6 var(--mono);overflow-wrap:anywhere;white-space:pre-wrap;user-select:text}
+label{display:grid;font-size:.9rem;font-weight:600;gap:.42rem}
+input,textarea,select{width:100%;padding:.68rem .75rem;min-height:45px;font-size:1rem;font-weight:400}
+input[readonly],textarea[readonly],.read{border:1px solid var(--line);background:var(--wash);font-family:var(--mono);color:var(--ink);font-size:.92rem;line-height:1.6}
+textarea{resize:vertical;overflow-wrap:anywhere}
+::placeholder{opacity:1;color:var(--muted)}
+input[type=checkbox]{width:1.2rem;height:1.2rem;min-height:0;flex:none;margin:0;cursor:pointer}
+.check{display:flex;align-items:center;gap:.65rem}
+.wrap{width:min(1160px,100% - 2 * var(--gutter));margin-inline:auto}
+.row,.sep,.actions,.mast,.privacy,.location,.hubnav,.links,.caution,.panelend,.wordtop .label,.strip,.strip>span{display:flex;align-items:center;gap:12px}
+.row,.sep,.links,.panelend,.privacy{flex-wrap:wrap}.sep{justify-content:space-between}.grow{flex:1}
+.stack,.docs,.copy,.setup,.home,.launch,.tool,.inputcol{display:grid;gap:18px;align-content:start;grid-template-columns:minmax(0,1fr)}
+.duo,.grid3,.toolChoices,.tasks{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.smallgap{gap:6px}.muted,.minor,.small,.meta{color:var(--muted)}.minor,.small{font-size:.92rem}
+.label,.meta,.ribbon,.edition b,.steps b,#timer,#wordTotal{font:600 .78rem/1.45 var(--mono);letter-spacing:.025em;font-variant-numeric:tabular-nums}
+.label,.cap{text-transform:uppercase;letter-spacing:.1em;color:var(--accent)}
+.cap{display:flex;align-items:center;gap:10px}
+.cap:before{content:"";width:12px;display:inline-block;height:17px;flex:none;background:currentColor;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.note,.bad,.info,.ok,.caution{display:flex;align-items:flex-start;gap:.75rem;color:var(--risk);background:var(--gold);padding:15px 18px;font-size:.94rem;border-left:3px solid}
+.note .ico,.bad .ico,.info .ico,.ok .ico{margin-top:2px}
+.bad{color:var(--error);background:var(--pink)}.info,.ok{background:var(--wash);color:var(--accent)}.ok{border-left-width:6px}
+#noticebar{background:var(--wash);border-bottom:1px solid var(--line)}
+.strip{font-size:.78rem;min-height:34px;gap:18px;color:var(--muted)}
+.strip>span{margin-right:auto;gap:.4em}
+.strip .ico{width:15px;height:15px}
+.strip :is(button,.control).textlink{font-size:.8rem;min-height:32px;padding:4px 0}
+#head{position:sticky;top:0;z-index:4;background:var(--paper);border-bottom:1px solid var(--line)}
+.mast{min-height:80px;gap:clamp(14px,2vw,34px)}
+.brand{padding:0;line-height:1;letter-spacing:-.05em;font:600 1.65rem/1 var(--serif);white-space:nowrap}
+.mark{width:28px;height:34px;color:var(--accent);flex:none}
+.hubnav{gap:clamp(16px,2.1vw,34px);margin:auto}
+.hubnav :is(button,.control){font-weight:500;letter-spacing:-.01em;font-size:.94rem;color:var(--muted);padding:0;min-height:44px;border:0}
+.hubnav .selected{font-weight:700;color:var(--accent)}
+.actions{margin-left:auto;gap:10px}.hubnav+.actions{margin:0}
+#openWords{border-color:var(--accent);color:var(--accent);background:transparent}
+#openWords:hover{background:var(--wash)}#settings,#closeDlg{padding:0;width:44px;background:none;border-color:var(--line)}
+.location{color:var(--muted);gap:14px}
+.location :is(button,.control){padding:0;font-size:1rem;color:var(--ink)}
+.edition{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;font-size:1.08rem;white-space:nowrap;letter-spacing:-.02em}
+.edition b{background:var(--wash);color:var(--accent);padding:.32rem .45rem;border:1px solid var(--line);border-radius:4px;letter-spacing:.04em}
+.B2 b{border-bottom:3px double var(--ink)}.B4 b{border-bottom:3px solid var(--ink)}
+.home{gap:38px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;padding-top:34px;margin-bottom:-16px}
+.intro{padding-block:10px}
+.intro .cap{color:var(--risk)}
+.hero h1{font-size:clamp(3.35rem,5.7vw,5.55rem);line-height:.97;letter-spacing:-.052em;margin:21px 0}
+.hero em{color:var(--accent);font-weight:400}
+.hero p,.lede{font-size:clamp(1.04rem,1.4vw,1.2rem);line-height:1.55;color:var(--muted);max-width:64ch}
+.hero p{max-width:48ch}.hero p strong{color:var(--ink)}
+.illustration svg{display:block;width:100%;height:auto}
+.lead{position:relative;display:grid;grid-template-columns:1fr .91fr;align-items:center;gap:6%;background:var(--banner);color:#fffefa;padding:clamp(22px,3vw,40px) clamp(24px,3.35vw,48px);border-radius:14px;border:1px solid #245749}
+.lead h2{font-size:clamp(2.35rem,3.3vw,3.18rem);letter-spacing:-.04em}
+.lead p{color:#e1efe9;max-width:50ch;margin:12px 0;font-size:1.04rem;line-height:1.5}
+.lead .row{gap:21px}
+.ribbon{text-transform:uppercase;letter-spacing:.075em;color:#283524;background:#f6d891;padding:.32rem .64rem;border-radius:4px;font-size:.75rem}
+.lead .textlink,.lead :is(button,.control).textlink:hover:not(:disabled){color:#d9f9e5}
+.lead .textlink{min-height:32px;font-size:.92rem;border-bottom-color:#77a591;border-radius:0}
+.lead :focus-visible{outline-color:#ffe794}
+.lead .primary{background:#faf8eb;color:#103f34;border-color:#faf8eb;font-size:1.06rem;gap:14px;min-height:56px}
+.lead :is(button,.control).primary:hover:not(:disabled){background:#f6d891;color:#172f29;border-color:#f6d891}
+.download small{font:500 .81rem var(--mono);border-left:1px solid;padding-left:14px}
+.cta{display:grid;gap:16px;padding-left:clamp(20px,3.7vw,56px);border-left:1px solid #709889}
+.cta>div{display:flex;align-items:flex-start;gap:12px;font-size:.95rem;color:#effbf5;line-height:1.48}
+.cta .ico{margin-top:2px}
+.setup{gap:16px}.steps{display:grid;grid-template-columns:repeat(5,1fr);list-style:none;padding:0;border-block:1px solid var(--line)}
+.steps li{display:flex;gap:.65rem;align-items:center;padding:21px 0;font-weight:600}
+.steps b{color:var(--accent);font-weight:500}
+.steps li:not(:last-child)::after{content:"";margin:0 auto;border-top:1px solid var(--muted);border-right:1px solid var(--muted);width:8px;height:8px;transform:rotate(45deg)}
+.lineitem{display:grid;grid-template-columns:1fr 2.5fr 1.48fr;align-items:center;gap:38px;padding-block:28px;border-bottom:1px solid var(--line)}
+.lineitem .edition{font:400 2rem var(--serif)}
+.lineitem p{color:var(--muted);max-width:50ch}.lineitem .row{justify-content:center;gap:16px}
+#compareArea>.sep{border-bottom:1px solid var(--line);padding-bottom:15px}
+@media (max-width:1120px){
+ .mast{gap:15px;min-height:72px}.brand{font-size:1.48rem}.mast .privacy{gap:6px;padding-left:12px}.privacy :is(button,.control){padding:9px}.location{gap:8px}
+ .hubnav{gap:20px}.intro p{font-size:1.05rem}.lineitem{grid-template-columns:.8fr 1.4fr 1.1fr;gap:20px}
+ .lead{gap:4%}.cta{padding-left:24px}.launch .lead .row{gap:13px}.steps li{font-size:.92rem}
+}
+@media (max-width:1049px){
+ :root{--jump:130px}.hubnav{gap:14px}.hubnav :is(button,.control){font-size:.87rem}
+ .lineitem .download{width:100%;padding-inline:9px}.download small{padding-left:8px}.steps li{flex-wrap:wrap;gap:7px}
+ .lead .row{gap:14px}
+ .steps li:not(:last-child)::after{display:none}
+}
+@media (max-width:900px){
+ .mast:has(.hubnav){flex-wrap:wrap;gap:2px 10px;padding:10px 0 0}
+ .hubnav{width:100%;order:3;justify-content:space-between;gap:10px}.hubnav+.actions{margin-left:auto}
+ .hero{grid-template-columns:1.2fr 1fr}.hero h1{font-size:clamp(2.95rem,6.1vw,3.6rem)}
+ .home>.lead{grid-template-columns:1fr;gap:18px}.cta{border:none;padding:0;grid-template-columns:1fr 1fr;gap:20px}.cta>div{font-size:.89rem}
+ .lineitem{grid-template-columns:1fr 1fr}.lineitem p{grid-column:1}.lineitem .stack{grid-column:2;grid-row:1/3}
+ .steps{grid-template-columns:repeat(4,1fr) 1.36fr}.steps li{display:grid;gap:6px}.toolChoices,.tasks{column-gap:26px}
+}
+@media (max-width:760px){
+ :root{--gutter:5vw;--jump:132px}
+ .hero{position:relative;display:block;padding-top:16px}
+ .hero h1{width:66%;font-size:clamp(2.65rem,7vw,3.4rem);margin:18px 0}
+ .hero p{max-width:none;font-size:1rem}.hero .illustration{position:absolute;right:-3%;width:45%;top:25px;z-index:-1}
+ .mast{flex-wrap:wrap;gap:4px 14px;padding:10px 0}.mast .location{order:3;width:100%}
+ .lead h2{font-size:2.25rem}.lead p{font-size:1rem}.lead .row{gap:10px 14px}
+ .lineitem{gap:16px}.lineitem .edition{font-size:1.75rem}.steps li{font-size:.86rem}
+ .dwide{display:none}.lead .download{font-size:1rem;gap:10px}
+ .strip{gap:12px}.strip>span{font-size:.75rem}
+ .cta{grid-template-columns:1fr;gap:13px}.toolmeta{gap:13px}
+ #notice{font-size:.93rem}.sep{gap:8px}.links{gap:10px 14px}
+}
+@media (max-width:575px){
+ :root{--jump:159px}
+ .brand{font-size:1.38rem;gap:7px}.mark{width:23px;height:30px}
+ .actions{gap:7px}#openWords{padding:7px 10px;gap:6px;font-size:.875rem}
+ .hubnav{gap:8px}.hubnav :is(button,.control){font-size:clamp(.75rem,3.2vw,.87rem);letter-spacing:-.025em}
+ .mast:has(.hubnav){gap:0}
+ .hero .illustration{width:49%;top:43px}
+ .hero h1{width:56%;font-size:clamp(2.35rem,9.4vw,3.1rem);letter-spacing:-.045em;line-height:1;max-width:9ch}
+ .hero p{font-size:1rem;line-height:1.45}
+ .hero{padding-top:14px;margin-bottom:-9px}.intro{padding:5px 0 8px}
+ .home{gap:22px}.cap,.label{font-size:.72rem}.lead{padding:20px 18px;gap:17px;border-radius:10px}
+ .lead p,.lead .textlink{font-size:.94rem;line-height:1.45}.lead p{margin:8px 0}.lead .textlink{font-size:.83rem}.lead .textlink .ico{width:16px}.lead .row{gap:6px 12px}
+ .cta>div{gap:9px;font-size:.89rem}.lead .primary{min-height:48px}
+ .steps{display:block;padding-block:5px}.steps li{display:flex;gap:14px;font-size:1rem;padding-block:7px}.setup{gap:10px}
+ .lineitem{display:flex;flex-direction:column;align-items:start;gap:13px;padding-block:20px}.lineitem .stack{width:100%}
+ .note,.info,.bad,.ok,.caution{padding:12px 10px;gap:9px;font-size:.9rem}
+ .location{gap:10px}.lead .download{width:100%;padding:9px 6px}
+}
+@media (max-width:375px){
+ .strip{gap:10px}.strip .ico,.strip .textlink .ico{display:none}.strip .textlink{font-size:.77rem}
+ .brand{font-size:1.23rem}.mark{width:21px}.mast{gap:4px}.actions{gap:4px}
+ #openWords{padding:6px 8px}#settings{width:40px}
+ .hubnav :is(button,.control){font-size:.73rem}.hubnav{gap:5px}.lead .row{gap:6px 9px}.lead .textlink{font-size:.82rem}.lead .textlink .ico{display:none}
+ .lead .download{font-size:.94rem;gap:8px}.lead .download small{font-size:.72rem;padding-left:7px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(forced-colors:active){:is(button,.control),input,select,textarea,.lead,.box,.choice,.edition b{border:1px solid ButtonText!important}:is(button,.control):focus-visible{outline:3px solid Highlight}.illustration{forced-color-adjust:none}.cap:before,.mark{display:none}}
+#head *{scroll-margin-top:0}
+[data-mode=local] .web,[data-mode=download] .offline{display:none!important}
+.defs{position:absolute}
+.control{text-decoration:none}
+.control.textlink,.control.textlink:hover,.control.brand:hover{color:var(--accent)}
+.control.brand{color:var(--ink)}
+.control.brand:hover{background:transparent;border-color:transparent}
+.control#openWords{color:var(--accent)}
+#head .actions a:last-child{padding:0;width:44px;background:transparent;border-color:var(--line)}
+#head .actions a:last-child:hover{background:var(--wash);border-color:var(--accent)}
+.hubnav .control[href="#editions"]{color:var(--accent);font-weight:700}
+.ico,.icon{width:1.24rem;height:1.24rem;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;flex:none;vertical-align:middle}
+.lineitem .actions,.lead .actions{margin:0}
+.lineitem .actions{display:grid;gap:6px}
+.lineitem p,.lineitem .actions{width:100%}
+.lineitem button.more,.lead button.more{background:none;padding:0;border:none;color:inherit;min-height:38px;gap:.45rem;font:inherit;letter-spacing:inherit}
+.lineitem .more .ico,.lead .more .ico{opacity:.84;width:1.08rem}
+.lineitem .more:hover,.lineitem .more:focus-visible,.lineitem .more[aria-expanded=true]{color:var(--accent)}
+.lead .more:hover,.lead .more:focus-visible,.lead .more[aria-expanded=true]{color:#f6d891}
+.lineitem .more[aria-expanded=true] .info-icon,.lead .more[aria-expanded=true] .info-icon,
+.lineitem .more[aria-expanded=false] .close-icon,.lead .more[aria-expanded=false] .close-icon{display:none}
+.lead .cta{display:grid}
+.facts{margin:10px 0 0;font-size:.94rem}
+.facts ul{padding-left:1.2rem}
+.facts h3{font-size:.98rem;margin:0 0 .35rem}
+.lead .facts{margin-bottom:10px}
+.lineitem .edition{color:var(--ink)}
+.lineitem .row{gap:8px 16px}
+.lineitem p{min-height:48px}
+#top{scroll-margin-top:0}
+[href="#editions"].skip{color:var(--accent)}
+.setup .control,.home .control.textlink{flex-wrap:wrap}
+#head .hubnav a{white-space:nowrap}
+#head .hubnav a:hover,#head .actions a:hover{color:var(--accent)}
+#head .hubnav .control{background:transparent}
+#compareArea,#checksums,#guide{scroll-margin-top:var(--jump)}
+#checksums .label,#guide .label{display:block;margin-bottom:6px}
+#checksums>p{max-width:80ch}
+#checksums .stack{gap:8px}
+#checksums summary .edition{white-space:normal}
+#checksums summary small{font:500 .83rem/1.3 var(--mono);color:var(--muted)}
+#checksums .factsline{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+#checksums .factsline .control{padding-inline:10px}
+.links{gap:8px 18px;flex-wrap:wrap}
+.group{padding-top:16px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.rows{border-top:1px solid var(--line)}
+.rows>details{border-bottom:1px solid var(--line)}
+summary{display:flex;align-items:center;list-style:none;gap:12px;font-weight:600;min-height:60px;padding:12px 1px;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary .icon,summary .ico,summary:hover{color:var(--accent)}
+summary:after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-5px .5rem 0 auto;color:var(--accent);flex:none}
+details[open]>summary:after{transform:rotate(225deg);margin-top:4px}
+.panel{padding:0 0 22px;max-width:960px;color:var(--muted);line-height:1.6}
+.panel strong,.panel h3,.panel dt,.panel th{color:var(--ink)}
+.panel p+p,.panel p+dl,.panel table+p,.panel p+table,.panel>dl+p,.panel>dl+.row{margin-top:16px}
+.panel a{font-weight:600;text-underline-offset:.17em}
+.panel code,.filelist{color:var(--ink)}
+.panel dl{display:grid;gap:10px 24px;grid-template-columns:1fr 3fr;margin:0}
+.panel dd{margin:0}
+.panel dt{font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.96rem;line-height:1.35}
+th,td{text-align:left;padding:12px 15px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+#word-list .panel{max-width:none}
+.word-controls{display:flex;gap:14px;flex-wrap:wrap;margin:17px 0 13px;align-items:end}
+.word-controls label{display:grid;gap:4px;color:var(--ink);font-size:.87rem;font-weight:600}
+.word-controls select{background:var(--surface);border:1px solid var(--edge);padding:7px 20px 7px 10px;border-radius:7px;min-height:44px;font-size:1rem}
+#english-words{font:1rem/1.55 var(--mono);max-height:min(50vh,430px);overflow:auto;white-space:pre-line;background:var(--surface);padding:.7rem;margin:0;border:1px solid var(--line);border-radius:12px;color:var(--ink)}
+#english-words ol{padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,9.25rem),1fr));list-style:none;gap:4px 12px;font:1rem/1.55 var(--sans)}
+#english-words li{border-bottom:1px solid var(--line);padding:6px 0}
+#english-words span{display:inline-block;min-width:4.15ch;text-align:right;margin-right:.55em;color:var(--accent);font:.86rem/1.45 var(--mono)}
+.hashbox{border-left:3px solid var(--accent);background:var(--surface);padding:16px;display:grid;gap:6px;margin-bottom:12px}
+.hashbox strong:not(:first-child){margin-top:10px}
+.filelist{overflow:auto;max-height:48vh;padding:0 12px;border:1px solid var(--line);background:var(--surface);border-radius:8px}
+.filelist>div{padding:12px 0;display:grid;gap:4px}
+.filelist>div+div{border-top:1px solid var(--line)}
+.filelist code{font-size:.87rem}
+.guide{padding-left:1.25rem;color:var(--muted)}
+.guide strong{color:var(--ink)}
+.guide li+li{margin-top:.5rem}
+footer{padding:28px 0 36px;margin-top:42px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+@media(max-width:900px){
+ .lineitem>div{grid-column:1}
+ .lineitem .actions{grid-column:2}
+ .lineitem,.lineitem .stack{gap:8px 26px}
+ .lead .actions{gap:18px}
+}
+@media(max-width:620px){
+ .panel dl{grid-template-columns:minmax(0,1fr);gap:5px}
+ .panel dt:not(:first-child){margin-top:8px}
+ .panel,summary,.lineitem{font-size:.95rem}
+ th,td{font-size:.85rem;line-height:1.35;padding:9px 6px 9px 0}
+ #checksums summary{gap:8px}
+ #checksums summary .edition{font-size:1rem}
+ #checksums summary small{font-size:.78rem}
+ .strip .extra{display:none}
+ .panel .links{gap:6px 12px}
+ .setup .control{font-size:.9rem}
+ .hero .illustration{z-index:0;pointer-events:none}
+ .hero .intro{position:relative;z-index:1}
+}
+@media(max-width:575px){
+ .lineitem .actions{width:100%}
+ .strip{gap:14px}
+ .lineitem .edition{font-size:1.75rem}
+ .lead .actions{gap:13px}
+ .lead .row{gap:6px 12px}
+ .lead .more .ico{width:1rem}
+ .hubnav .control{font-size:clamp(.75rem,3.2vw,.87rem)}
+}
+@media(max-width:375px){
+ #head .actions a:last-child{width:40px}
+ .strip{gap:10px}
+ .strip .control.textlink{font-size:.75rem}
+ .lead .more .ico{width:.92rem}
+ .hubnav .control{font-size:.73rem}
+}
+@media(max-width:349px){
+ .mast .actions a:last-child{display:none}
+ .strip .optional{display:none}
+ .hubnav{flex-wrap:wrap;gap:0 7px}
+ #head .hubnav a{white-space:normal}
+ .hero .illustration{width:45%;right:0}
+ .lead .row{gap:5px 9px}
+ .lead .ribbon{font-size:.68rem;padding:.25rem .42rem}
+ #checksums summary small{display:none}
+ .lead .primary{flex-wrap:wrap}
+ .setup .sep{gap:0}
+}
+@media(max-height:540px){
+ #head{position:static}
+ :root{--jump:8px}
+}
+@media print{
+ #head,#noticebar,.actions,.control,.illustration,.skip,footer,.more .ico{display:none!important}
+ .lead{background:transparent;color:black;border:1px solid black}
+ .lead p{color:black}
+ #english-words,.filelist{max-height:none;overflow:visible}
+}
+
+.lead .control.textlink,.lead .control.textlink:hover{color:#d9f9e5}
+.lead .control.textlink:hover{background:none;border-color:transparent;border-bottom-color:#d9f9e5}
+.art{cursor:pointer}
+.lead h2,.lineitem h3{display:flex;align-items:center;gap:.24rem}
+.lineitem h3{justify-content:flex-start}
+.lead h2 .more,.lineitem h3 .more{min-height:32px;min-width:28px;align-self:center}
+.lead .more:hover,.lineitem .more:hover{background:transparent}
+.lead h2:has(.art:hover) .more{color:#f6d891}
+.lineitem h3:has(.art:hover) .more{color:var(--accent)}
+.panel h3{margin-top:1.1rem;margin-bottom:.55rem}
+.panel p+table{margin-top:1.2rem}
+@media(max-width:575px){.lead h2{gap:1px}.lead .ribbon{padding-inline:.5rem}}
+@media(max-width:375px){.lead .row{gap:6px}.lead .ribbon{font-size:.69rem;padding-inline:.46rem}}
+@media(max-width:760px){html{scrollbar-gutter:auto}}
+
+@media screen {
+  :root[data-theme="light"] {
+    color-scheme:light;--ink:#172f29;--muted:#50645b;--paper:#f8f7ef;--surface:#fffef9;
+    --accent:#00634d;--wash:#e3eee5;--line:#c9d0c5;--edge:#788980;--risk:#824212;
+    --gold:#fff0d8;--error:#a32924;--pink:#ffebe6;--focus:#244dcc;
+    --button:#00634d;--onbutton:white;--banner:#104c3f;
+  }
+  :root[data-theme="classic"][data-theme] {
+    color-scheme:light;--ink:#172e2b;--muted:#475f5b;--paper:#f7f7f2;--surface:#fffefa;
+    --accent:#08665a;--wash:#def2ea;--line:#cfdcd6;--edge:#708881;--risk:#844608;
+    --gold:#fff3dc;--error:#a32924;--pink:#ffebe6;--focus:#244dcc;
+    --button:#1a594e;--onbutton:white;--banner:#18463f;
+  }
+  :root[data-theme="dark"] {
+    color-scheme:dark;--ink:#f1f4e9;--muted:#bfcbc4;--paper:#101e1c;--surface:#192c28;
+    --accent:#91e2bf;--wash:#243e36;--line:#405b53;--edge:#829e92;--risk:#ffcf91;
+    --gold:#392c1a;--error:#ffbbb7;--pink:#492827;--focus:#ffde85;
+    --button:#98e6c2;--onbutton:#0c3025;--banner:#154d40;
+  }
+  :root[data-theme="contrast"] {
+    color-scheme:dark;--paper:#000;--surface:black;--ink:#fff;--muted:#fff;--accent:#9cffe4;
+    --line:white;--edge:white;--risk:#ffea48;--gold:#141100;--error:#ffb6ad;--pink:black;
+    --focus:#ffed00;--button:#a1ffea;--onbutton:#000;--wash:#00261d;--banner:#000;
+  }
+  :root[data-theme]:not([data-theme=auto]) {--teal:var(--accent);--on:var(--onbutton)}
+  .skin {
+    display:inline-flex;position:relative;align-items:center;flex:none;gap:8px;
+    font:600 .875rem/1.3 "Segoe UI",Arial,sans-serif;color:var(--ink);cursor:pointer;
+  }
+  .skin svg {width:18px;height:18px;flex:none;color:var(--accent)}
+  .skin .skin-name {display:inline-flex;align-items:center;gap:6px}
+  .skin #theme {
+    box-sizing:border-box;width:auto;min-height:44px;padding:6px 9px;
+    font:500 .9rem/1.3 "Segoe UI",Arial,sans-serif;cursor:pointer;
+    border:1px solid var(--edge,currentColor);border-radius:9px;
+    color:var(--ink);background:var(--surface,var(--paper))
+  }
+  .skin #theme:hover {border-color:var(--accent);background:var(--wash)}
+  .skin #theme:focus-visible {outline:3px solid var(--focus,Highlight);outline-offset:3px}
+  .pf-mast .skin {margin-left:0}
+  :root[data-theme]:not([data-theme=auto]) .paper {
+    color-scheme:inherit;--pf-ink:var(--ink);--pf-accent:var(--accent);
+    --pf-muted:var(--muted);--pf-line:var(--line);--pf-rule:var(--edge);--pf-warn:var(--risk);
+    background:var(--surface);border-color:var(--line)
+  }
+  :root[data-theme]:not([data-theme=auto]) .paper .pf-warning {background:var(--gold);color:var(--risk)}
+  :root[data-theme]:not([data-theme=auto]) .paper .pf-example {background:var(--wash)}
+  @media(max-width:1150px) {
+    .skin .skin-name span {display:none}
+    #head .hubnav {gap:14px}
+    #head .mast {gap:14px}
+  }
+  @media(max-width:1049px) {
+    #head .mast {flex-wrap:wrap;gap:2px 10px;padding:10px 0 0}
+    #head .hubnav {width:100%;order:3;justify-content:space-between;gap:10px}
+    #head .actions {margin-left:auto}
+    #head .skin .skin-name span {display:inline}
+    .pf-mast .pf-wrap {gap:10px 14px}
+  }
+  @media(max-width:900px) {
+    .pf-mast .pf-status {width:100%;order:4;margin:0}
+    .pf-mast .skin {margin-left:auto}
+    header .mast #openWords .full {display:none}
+    header .mast #openWords {text-transform:capitalize}
+  }
+  @media(max-width:640px) {
+    #head .skin .skin-name span {display:none}
+    #head .hubnav {gap:4px}
+    .skin #theme {padding-inline:5px;font-size:.855rem}
+  }
+  @media(max-width:540px) {
+    #head .mast {gap:0 4px}
+    #head .actions {gap:5px}
+    #head .brand {font-size:1.25rem;gap:5px}
+    #head .mark {width:21px}
+    #head #openWords {font-size:0;gap:0;width:42px;padding:0}
+    #head #openWords .ico {width:20px;height:20px}
+    .skin .skin-name span,#head .skin .skin-name span {display:inline}
+    .skin .skin-name {position:absolute;inset:0;gap:4px;justify-content:center;pointer-events:none;font-size:.8rem}
+    .skin .skin-name:after {content:"";width:5px;height:5px;transform:translateY(-1px) rotate(45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0}
+    .skin #theme {width:98px;color:transparent;appearance:none;background:var(--surface,var(--paper));forced-color-adjust:none}
+    .skin #theme option {color:var(--ink);background:var(--surface,var(--paper))}
+    .pf-mast .pf-edition {order:3}
+  }
+  @media(max-width:385px) {
+    .skin .skin-name svg {display:none}
+    .skin #theme {width:72px}
+    #head .actions {gap:3px}
+    #head .mast {gap:0 3px}
+    #head .actions a:last-child,#head #openWords {width:40px}
+    #head .brand {font-size:1.14rem}
+    header:not(#head) .mast {column-gap:5px}
+  }
+  @media(max-width:359px) {
+    #head .mast .actions a:last-child {display:none}
+    .strip #theme {font-size:.78rem;padding-inline:1px;width:auto}
+  }
+}
+@media print {.skin {display:none!important}}
+/* Offline edition chooser */
+:root {--depth:0 3px 7px -5px #103a3022,0 12px 36px -16px #103a3014;--jump:24px;--desk-radius:18px}
+:root[data-theme=light] {--paper:#f8f8f3;--ink:#123c34;--accent:#096656;--button:#096656;--wash:#e4f2e9;--line:#d2dcd5;--surface:#fffefa}
+@media(prefers-color-scheme:light) and (prefers-contrast:no-preference){
+ :root[data-theme=auto]{--paper:#f8f8f3;--ink:#123c34;--accent:#096656;--button:#096656;--wash:#e4f2e9;--line:#d2dcd5;--surface:#fffefa}
+}
+#desk-mast{border-bottom:1px solid var(--line);background:var(--surface)}
+#desk-mast .desk-nav,.desk-id,.desk-util,.desk-nav nav,.desk-nav a,.desk-heading,.compare-link,.desk-notice,.desk-notice a,.desk-title,.desk-title h2,.desk-choices a,.quick,.desk-files {display:flex;align-items:center}
+#desk-mast .desk-nav{gap:22px;min-height:74px;flex-wrap:wrap;justify-content:space-between;padding-block:12px}
+.desk-nav a,.desk-choices a,.compare-link,.desk-notice a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.9rem;gap:8px;min-height:40px}
+.desk-nav a:hover,.desk-choices a:not(.main-link):hover,.desk-notice a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.desk-id{gap:12px}
+#desk-mast .brand{border:0;font:700 1.66rem/1 var(--serif);letter-spacing:-.055em;padding:0;color:var(--ink);background:none}
+.desk-id .mark{width:28px;height:34px;color:var(--accent)}
+.desk-id>span{color:var(--muted);font:500 .77rem var(--mono);border:1px solid var(--line);padding:5px 8px;border-radius:6px}
+#desk-mast nav{gap:clamp(14px,2vw,30px)}
+.desk-nav nav a{font-weight:500;color:var(--muted)}
+.desk-util{gap:22px}
+#desk-mast #openWords{color:var(--accent);border:0;background:none;padding:0}
+#desk-mast .skin{border-left:1px solid var(--line);padding-left:18px;gap:6px}
+#desk-mast .skin-name span{display:none}
+#desk-mast .skin #theme{border-color:var(--edge);min-height:40px;width:auto;padding:4px 3px;max-width:115px}
+#desk-mast .skin #theme:hover{border-color:var(--accent)}
+main#editions{padding-top:clamp(28px,3.3vw,46px);padding-bottom:38px}
+.desk-heading{justify-content:space-between;gap:24px;align-items:center;margin-bottom:26px}
+.desk-heading h1{margin:0;max-width:none;font-size:clamp(2.55rem,4.45vw,4.2rem);line-height:1.06;letter-spacing:-.052em}
+.desk-heading p{margin-top:12px;font-size:1.03rem;color:var(--muted)}
+.compare-link{flex:none;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:10px 16px;font-size:.91rem;color:var(--accent);min-height:44px}
+.compare-link:hover{background:var(--wash);border-color:var(--accent)}
+.desk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.65vw,22px)}
+.desk-card{--pad:clamp(17px,1.74vw,24px);position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--desk-radius);background:var(--surface);box-shadow:var(--depth)}
+#b3.desk-card{border-color:color-mix(in srgb,var(--accent) 63%,var(--surface))}
+#b2{--art:#f5e7d2;--tone:#694722;--face:#fff3d0;--light:#ffe9b2;--shade:#b97d44;--dark:#7b431d;--edge:#654021}
+#b3{--art:#d8f0e7;--tone:#105847;--face:#e5fff3;--light:#b9f4d4;--shade:#46a589;--dark:#126855;--edge:#1c6c56}
+#b4{--art:#103e3a;--tone:#effbf3;--face:#6bc6ae;--light:#3b9886;--shade:#166157;--dark:#103c39;--edge:#8ed9bd}
+.desk-visual{position:relative;isolation:isolate;color:var(--tone);background:radial-gradient(ellipse at 50% 40%,#fff9,transparent 76%),var(--art);overflow:hidden;border-radius:17px 17px 0 0;height:clamp(175px,14.7vw,206px);border-bottom:1px solid #17382c18}
+#b4 .desk-visual{background:radial-gradient(ellipse at 48% 28%,#2f675c,transparent 76%),var(--art)}
+.desk-card .art{display:block;position:static;width:100%;height:100%;background:none;cursor:pointer;margin:0;padding:0;overflow:hidden}
+.desk-card .art svg{width:100%;height:100%;display:block;overflow:visible}
+.desk-card .art:before,.desk-card .art:after{display:none}
+.desk-card .more{background:none;border:none;position:absolute;top:8px;right:9px;width:42px;height:42px;color:var(--tone);z-index:3;padding:0;border-radius:50%;display:flex;justify-content:center;align-items:center}
+.desk-card .more .ico{width:21px;height:21px;opacity:1;stroke-width:1.75}
+.desk-card .more:hover:not(:disabled){background:var(--art)}
+.desk-card .more:focus-visible{outline-color:currentColor}
+.desk-card .facts{position:absolute;inset:0;background:var(--art);color:var(--tone);padding:15px 22px;overflow:auto;font-size:.9rem;z-index:1;border:0;margin:0;max-width:none;max-height:none;cursor:pointer}
+.desk-card .facts h3{display:block;margin:2px 30px 9px 0;font-size:1.04rem;color:inherit}
+.desk-card .facts ul{padding-left:17px;line-height:1.4}
+.desk-card .facts li+li{margin-top:.26em}
+.desk-text{padding:20px var(--pad) 17px;flex-grow:1}
+.desk-title{gap:12px;flex-wrap:wrap}
+.desk-title h2{gap:10px;font:600 1.85rem/1.15 var(--serif);letter-spacing:-.045em}
+.desk-title h2 span{border-radius:6px;font:600 .85rem/1.1 var(--mono);letter-spacing:0;padding:6px 8px;background:var(--art);color:var(--tone)}
+.desk-badge{margin-left:auto;border-radius:20px;padding:4px 10px;font-size:.76rem;color:var(--accent);font-weight:600;background:var(--wash)}
+.desk-text p{font-size:.978rem;line-height:1.5;color:var(--muted);margin:11px 0 0}
+.desk-choices.actions{display:block;padding:0 var(--pad)}
+.desk-choices .main-link{width:100%;display:flex;justify-content:space-between;padding:12px 16px;border-radius:10px;font-weight:600;font-size:.98rem;background:var(--wash);color:var(--accent);border:1px solid var(--line);min-height:48px}
+.desk-choices .main-link .ico{order:1}
+[data-mode=download] .desk-choices .main-link .ico{order:-1}
+[data-mode=download] .desk-choices small{margin-left:auto;font:500 .8rem var(--mono)}
+#b3 .desk-choices .main-link,.desk-choices .main-link:hover{background:var(--button);color:var(--onbutton);border-color:var(--button)}
+#b3 .desk-choices .main-link:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.quick,.desk-files{justify-content:space-between;gap:6px;flex-wrap:wrap}
+.quick{padding:6px 0 8px}
+.quick a{font-size:.9rem;gap:6px;min-height:44px;color:var(--accent)}
+.quick a svg{flex:none;width:17px;height:17px}
+.desk-files{border-top:1px solid var(--line);padding:5px 0 6px}
+[data-mode=download] .desk-files{margin-top:12px}
+.desk-files a{font-size:.825rem;color:var(--muted);font-weight:500;gap:6px}
+.desk-files .ico{width:16px;height:16px}
+.desk-notice{margin-top:22px;padding:13px 20px;border:1px solid color-mix(in srgb,var(--risk) 26%,transparent);background:color-mix(in srgb,var(--gold) 65%,var(--surface));border-radius:12px;gap:14px;color:var(--risk);font-size:.9rem}
+.desk-notice>svg{flex:none;width:22px;height:22px}
+.desk-notice a{flex:none;color:inherit;margin-left:auto}
+.desk-notice a .ico{width:16px;height:16px}
+#setup{margin:30px 0 12px;border-top:1px solid var(--line);padding-top:22px}
+.desk-safety{color:var(--muted);font-size:.93rem;margin:0}
+#editions .group{margin-top:30px}
+@media (max-width:1090px){
+ #desk-mast nav {gap:15px}
+ .desk-nav nav a{font-size:.86rem}
+ .quick a{font-size:.83rem;gap:4px}
+ .quick a svg{width:15px}
+ .desk-title{gap:8px}
+ .desk-title h2{font-size:1.58rem}
+ .desk-badge{font-size:.7rem}
+ .desk-card{--pad:15px}
+ .desk-text p{font-size:.93rem}
+}
+@media (min-width:831px) and (max-width:1000px){
+ .desk-grid .quick a{flex-direction:column;justify-content:center;font-size:.8rem;gap:4px}
+ .desk-grid .quick{justify-content:space-around}
+}
+@media(max-width:960px){
+ #desk-mast nav{display:none}
+ .desk-util{margin-left:auto}
+ .desk-heading .compare-link{display:none}
+}
+@media(max-width:830px){
+ .desk-grid{grid-template-columns:minmax(0,1fr)}
+ .desk-card{--pad:20px}
+ .desk-visual{height:175px}
+ .desk-text{padding-block:17px}
+ .desk-title h2{font-size:1.8rem}
+ .desk-title .desk-badge{font-size:.75rem}
+ .desk-notice{align-items:flex-start;flex-wrap:wrap;gap:7px 12px}
+ .desk-notice div{flex:1 1 75%}
+ .desk-notice a{margin:0 0 0 34px;min-height:30px}
+ .desk-choices a{min-height:42px}
+ #desk-mast .desk-nav{gap:7px;min-height:64px}
+ .desk-util{gap:8px}
+ #desk-mast .skin{padding-left:8px}
+ .desk-heading{margin-bottom:20px}
+ .quick{padding-block:4px}
+ .quick a{font-size:.88rem}
+ .desk-files{padding-block:2px}
+ .desk-files a{font-size:.83rem}
+}
+@media (min-width:560px) and (max-width:830px) {
+ .desk-card{display:grid;grid-template-columns:31% minmax(0,1fr);grid-template-rows:auto auto}
+ .desk-visual{grid-row:1/3;height:100%;border-radius:17px 0 0 17px}
+ .desk-card .drawing{max-width:100%}
+}
+@media(max-width:590px){
+ .desk-id>span,#desk-mast .skin-name{display:none}
+ #desk-mast .brand{font-size:1.34rem;gap:6px}
+ #desk-mast .mark{width:21px;height:29px}
+ #desk-mast .desk-nav{min-height:60px}
+ #desk-mast #openWords{font-size:0;gap:0;width:32px;justify-content:center}
+ #desk-mast #openWords .ico{width:21px;height:21px}
+ .desk-heading p{font-size:.94rem}
+ #desk-mast .skin #theme{font-size:.825rem;padding:0;max-width:92px}
+}
+@media (max-width:380px){
+ .quick a{flex-direction:column;gap:3px;justify-content:center;font-size:.82rem}
+ .desk-card{--pad:15px}
+ .desk-visual{height:155px}
+ .desk-heading h1{font-size:2.15rem}
+ .desk-badge{padding:4px 7px}
+}
+@media (forced-colors:active){.desk-card,.main-link,.desk-notice,.desk-badge,.desk-visual,.desk-title h2 span{border:1px solid CanvasText}}
+.desk-choices.actions{margin:0;width:100%;align-self:stretch}
+.desk-card .more[aria-expanded=false] .close-icon,.desk-card .more[aria-expanded=true] .info-icon{display:none}
+.desk-card .more:focus-visible{outline-offset:-2px}
+.desk-card .facts{pointer-events:none}
+.desk-card.expanded .art{opacity:.02}
+.desk-card .art svg>rect{pointer-events:none}
+.desk-grid .desk-card .actions .quick a{padding-inline:2px}
+.desk-heading p strong{color:var(--ink)}
+@media(max-width:830px){
+ .desk-heading h1{font-size:clamp(2.1rem,8.6vw,3.2rem)}
+ .desk-heading p{margin-top:8px}
+ .desk-heading{margin-bottom:16px}
+ .desk-grid .quick a{font-size:.84rem}
+}
+#desk-mast .skin #theme{appearance:auto;color:var(--ink);forced-color-adjust:auto;background:var(--surface);width:112px;padding-inline:6px}
+#desk-mast .skin-name{position:static;font-size:inherit}
+#desk-mast .skin-name:after{content:none}
+.desk-card .facts{pointer-events:auto}
+@media(max-width:590px){
+ #desk-mast .skin #theme{max-width:105px}
+ .desk-id{flex-wrap:wrap;max-width:135px;gap:0}
+ .desk-id>span{display:block;font-size:.68rem;border:0;padding:0 0 5px 27px}
+}
+@media(max-width:360px){
+ #desk-mast .skin #theme{max-width:88px;padding-inline:1px}
+ #desk-mast .brand{font-size:1.14rem}
+ .desk-id{max-width:120px}
+ .desk-util{gap:4px}
+}
+
+.eth-download{--eth:var(--accent,var(--teal));display:flex;align-items:center;gap:16px;margin:18px 0 0;padding:16px 20px;background:var(--surface);border:1px solid var(--line);border-radius:15px;color:var(--ink)}
+.eth-download .eth-symbol{display:block;flex:none;width:44px;height:44px;color:var(--eth);background:var(--wash);border-radius:12px;padding:7px}
+.eth-download h2{display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px;margin:0;color:inherit;letter-spacing:-.02em;font-family:inherit;font-size:1.08rem;font-weight:600;line-height:1.35}
+.eth-download h2 span{font:500 .76rem/1.4 var(--mono);letter-spacing:0;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+.eth-download p{margin:4px 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.eth-download a{display:inline-flex;flex:none;align-items:center;justify-content:center;gap:9px;margin-left:auto;min-height:44px;padding:9px 16px;border:1px solid currentColor;border-radius:9px;color:var(--eth);font-weight:600;font-size:.92rem;text-decoration:none}
+.eth-download a:hover{background:var(--wash);text-decoration:underline;text-underline-offset:3px}
+.eth-download a svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){
+ .eth-download{display:grid;grid-template-columns:36px 1fr;gap:12px;padding:16px;align-items:start}
+ .eth-download .eth-symbol{width:36px;height:36px;padding:4px}
+ .eth-download a{grid-column:1/-1;width:100%}
+}
+.eth-download .eth-open + a{margin-left:0}.eth-download .eth-open{margin-left:auto}.eth-download{flex-wrap:wrap}.eth-download>div{flex:1 1 260px}.eth-download a{white-space:nowrap}@media(max-width:950px){.eth-download .eth-open+a{margin-left:auto}}@media(max-width:760px){.eth-download .eth-open+a{margin:0}}
+.reference-picker,.share-reference{--ref:var(--teal,var(--accent));--ref-on:var(--on,var(--onbutton));font-family:var(--sans)}
+.reference-picker{display:flex;gap:5px;border-radius:13px;background:var(--wash);padding:5px;max-width:385px;margin:0 0 18px}
+.reference-picker button{display:block;flex:1 1 0;min-width:0;border:1px solid transparent;background:transparent;color:var(--ink);border-radius:9px;cursor:pointer;font:600 .93rem/1.35 var(--sans);padding:9px 7px;min-height:44px}
+.reference-picker button[aria-pressed=true]{color:var(--ref-on);background:var(--button);border-color:var(--button)}
+.reference-picker button:hover:not([aria-pressed=true]){color:var(--ref);border-color:currentColor;background:var(--surface)}
+.share-reference[hidden],.bip-reference[hidden],.share-words[hidden]{display:none!important}
+.share-reference>p{margin:0 0 12px;line-height:1.55;max-width:80ch;color:var(--muted)}
+.share-reference>p strong{color:var(--ink);font-weight:600;line-height:1.9}
+.share-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:16px 0}
+.share-controls label{display:grid;gap:6px;flex:1 1 125px;max-width:230px;font-size:.9rem;font-weight:600}
+.share-controls :is(select,input){font:400 1rem/1.3 var(--sans);width:100%;margin:0;border:1px solid var(--edge);background:var(--surface);border-radius:8px;min-height:44px;padding:8px;color:var(--ink)}
+.share-reference p[role=status]{font-size:.9rem;color:var(--ref);font-weight:600}
+.share-reference .share-words{margin:0;list-style:none;padding:7px 15px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(156px,100%),1fr));gap:0 16px;max-height:clamp(220px,39vh,460px);overflow:auto;overscroll-behavior:contain}
+.share-reference .share-words li{margin:0;padding:9px 0;border-bottom:1px solid var(--line);font:1rem/1.4 var(--sans);color:var(--ink)}
+.share-words li span{display:inline-block;text-align:right;min-width:4ch;margin-right:5px;color:var(--ref);font:.84rem var(--mono)}
+.share-reference p.share-foot{font-size:.88rem;margin-top:12px}
+.bip-reference>details{margin-top:14px}
+@media(max-width:500px){.share-reference .share-words{padding:4px 8px;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px}.share-words li span{font-size:.76rem;margin-right:2px}.share-reference .share-words li{font-size:.91rem}.reference-picker button{font-size:.84rem}}
+@media(max-width:368px){.share-reference .share-words{grid-template-columns:1fr}}
+@media(forced-colors:active){.reference-picker button[aria-pressed=true]{border:3px solid Highlight}}
+.quick a.native-entry{flex:1 0 100%;flex-direction:row;justify-content:center;border:1px solid var(--line);background:var(--wash);border-radius:10px;font-weight:600}
+</style>
+<script>(() => {
+  "use strict";
+  const root = document.documentElement;
+  const allow = value => ["light", "classic", "dark", "contrast"].includes(value) ? value : "auto";
+  const selection = () => allow(new URLSearchParams(location.search).get("theme"));
+  root.dataset.theme = selection();
+  document.addEventListener("DOMContentLoaded", () => {
+    const picker = document.getElementById("theme");
+    if (!picker) return;
+    const landing = !!picker.closest(".skin");
+    if (!landing) {
+      // The working tools already supply the native Theme menu.
+      picker.add(new Option("Original light", "classic"), picker.querySelector('[value="dark"]'));
+      picker.setAttribute("autocomplete", "off");
+    }
+    // Only carry the chosen appearance to known application pages.
+    const destination = /^((?:(?:\.\/)?B[234]\/index|(?:B[234]\/)?release\/(?:workbench|expert|watch-only|recovery-card|wallet-record))\.html)(?:\?theme=(?:light|classic|dark|contrast))?(#(?:word-list|create|restore))?$/;
+    function updateLinks() {
+      if (!landing) return;
+      const mode = allow(picker.value);
+      const query = mode === "auto" ? "" : "?theme=" + mode;
+      for (const link of document.querySelectorAll("a[href]:not([download])")) {
+        const match = destination.exec(link.getAttribute("href"));
+        if (match) link.setAttribute("href", match[1] + query + (match[2] || ""));
+      }
+    }
+    function sync() {
+      picker.value = root.dataset.theme = selection();
+      updateLinks();
+    }
+    sync();
+    if (landing && root.hasAttribute("data-mode")) {
+      new MutationObserver(updateLinks).observe(root, {attributes:true, attributeFilter:["data-mode"]});
+    }
+    window.addEventListener("pageshow", event => { if (event.persisted) sync(); });
+    picker.addEventListener("change", () => {
+      const mode = allow(picker.value);
+      root.dataset.theme = mode;
+      updateLinks();
+      // Keep the current anchor intact. Some browsers restrict local history.
+      if (!location.search || /^\?theme=(auto|light|classic|dark|contrast)$/.test(location.search)) {
+        try {
+          const url = new URL(location.href);
+          url.search = mode === "auto" ? "" : "?theme=" + mode;
+          history.replaceState(history.state, "", url.href);
+        } catch { /* The menu and links also work without history access. */ }
+      }
+    });
+  }, {once:true});
+})();
+</script></head>
+<body id="top">
+<svg aria-hidden="true" class="defs" focusable="false" width="0" height="0"><defs><symbol id="hash" viewBox="0 0 24 24"><path d="M8 6H21M8 12H21M8 18H21M3 6h.2M3 12h.2M3 18h.2"/></symbol><symbol id="doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></symbol><symbol id="offline" viewBox="0 0 24 24"><path d="M3 3l18 18M2 8q2-2 4-2m4-1q6-1 12 3M5 12q2-2 5-2m4-.5q3 1 5 2.5M9 16q3-2 6 0M12 20h.1"/></symbol><symbol id="compare" viewBox="0 0 24 24"><path d="M8 6H21M8 12H21M8 18H21M3 6h.2M3 12h.2M3 18h.2"/></symbol><symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M17 4v8l1.5-1.4L20 12V5"/></symbol><symbol id="package" viewBox="0 0 24 24"><path d="M2 5h8l2 3h10v12H2zM2 11h20"/></symbol><symbol id="monitor" viewBox="0 0 24 24"><path d="M3 4h18v13H3zM12 17v3m-4 0h8"/></symbol><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol><symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol><symbol id="info" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v5m0-9v.5"/></symbol><symbol id="warn" viewBox="0 0 24 24"><path d="M12 3 2 21h20zM12 9v5m0 3v.2"/></symbol><symbol id="folder" viewBox="0 0 24 24"><path d="M2 5h8l2 3h10v12H2zM2 11h20"/></symbol><symbol id="up" viewBox="0 0 24 24"><path d="M10 3H3v18h7M9 12h13m-6-6 6 6-6 6"/></symbol><symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol><symbol id="check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol><symbol id="jump" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol></defs></svg>
+<a href="#editions" class="skip">Skip to editions</a>
+<header id="desk-mast"><div class="wrap desk-nav">
+ <div class="desk-id"><a class="control brand" href="#top"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="40" class="mark" viewBox="0 0 34 40" aria-hidden="true"><path d="M1 2Q1 0 3 0H31Q33 0 33 2V39L17 32 1 39Z" fill="currentColor"/><path d="M17 28Q16 11 27 7Q29 16 18 19M16 23Q6 22 6 12Q15 13 16 23" fill="var(--paper,#faf9f2)"/><path d="M17 28Q16 12 26 8" stroke="var(--paper,#faf9f2)" fill="none" stroke-width="1.6"/></svg>Seed Shifter</a><span>R3.1 D1 · S2.1.1</span></div>
+ <nav aria-label="On this page"><a href="#setup">Offline setup</a><a href="#checksums">Files &amp; hashes</a><a href="#audit">Audit history</a><a href="#guide">Guide</a></nav>
+ <div class="desk-util"><a href="#word-list" id="openWords" aria-label="Word list · BIP39 and SLIP39"><svg class="ico" aria-hidden="true"><use href="#book"/></svg> Word list</a><label class="skin" title="Theme">
+<span class="skin-name"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2"/></svg><span>Theme</span></span>
+<select id="theme" aria-label="Theme" autocomplete="off"><option value="auto">System</option><option value="light">Light</option><option value="classic">Original light</option><option value="dark">Dark</option><option value="contrast">Contrast</option></select></label></div>
+</div></header>
+<main class="wrap editions" id="editions" tabindex="-1">
+ <div class="desk-heading">
+ <div><h1>Choose your edition</h1>
+ <p class="offline"><strong>Experimental offline practice.</strong> Disconnect from the internet and use public examples only.</p>
+ <p class="web">Download an edition, verify the ZIP, then extract it on a disconnected computer.</p></div>
+ <a class="compare-link" href="#compare-editions"><svg class="ico" aria-hidden="true"><use href="#compare"/></svg> Compare features</a></div>
+ <section class="desk-grid" aria-label="Available editions" id="compareArea"><article class="desk-card" id="b3" aria-labelledby="name3">
+    <div class="desk-visual"><div class="art"><svg class="drawing" viewBox="0 0 360 205" aria-hidden="true">
+     <defs><symbol id="classic-plate3" viewBox="-110 -65 220 130">
+ <g stroke="var(--edge)" stroke-width="1.3" stroke-linejoin="round">
+  <path d="M-96 -3V6Q-96 9 -90 12L-7 56Q0 60 7 56L90 12Q96 9 96 6V-3Z" fill="var(--shade)"/>
+  <path d="M0 58Q3 58 7 56L90 12Q96 9 96 6V-3L0 48Z" fill="var(--dark)"/>
+  <path d="M-92 -7 -7 -52Q0 -56 7 -52L92 -7Q100 -3 92 1L7 46Q0 50 -7 46L-92 1Q-100 -3 -92 -7Z" fill="var(--face)"/>
+  <path d="M-82 -3 0 -47 82 -3 0 41Z" fill="var(--light)" stroke-width=".8"/>
+  <path d="M-87 9 -8 51" stroke="#fff" stroke-opacity=".53"/>
+  <path d="M68 19l11 -6M58 24l4 -2" stroke="#fff" stroke-opacity=".82" stroke-width="2.5" stroke-linecap="round"/>
+ </g>
+</symbol>
+      <pattern id="classic-lines3" width="54" height="30" patternUnits="userSpaceOnUse" x="18" y="13">
+       <path d="M0 0 54 30M0 30 54 0" stroke="currentColor" stroke-width=".65" opacity=".2"/>
+      </pattern>
+      <radialGradient id="classic-shadow3"><stop stop-color="var(--dark)" stop-opacity=".46"/><stop offset="1" stop-color="var(--dark)" stop-opacity="0"/></radialGradient>
+     </defs>
+     <rect x="-200" y="-100" width="760" height="405" fill="url(#classic-lines3)"/>
+     <g stroke="currentColor" stroke-width=".8" fill="none">
+      <path d="M180 0V205M22 103H338" stroke-dasharray="2 4" opacity=".35"/>
+      <ellipse cx="180" cy="106" rx="133" ry="77" opacity=".3"/>
+      <ellipse cx="180" cy="106" rx="139" ry="82" stroke-dasharray="2 5" opacity=".36"/>
+      <path d="M42 106h10m-5-5v10M308 106h10m-5-5v10" opacity=".68"/>
+     </g>
+     <ellipse cx="180" cy="152" rx="120" ry="50" fill="url(#classic-shadow3)"/>
+     <use href="#classic-plate3" x="70" y="64" width="220" height="130"/>
+ <ellipse cx="180" cy="125" rx="43" ry="21" fill="none" stroke="#23755b" stroke-dasharray="2 3"/>
+ <ellipse cx="180" cy="125" rx="26" ry="11.5" fill="#40886a" opacity=".23"/>
+ <g stroke="#125945" stroke-width="1.4" stroke-linejoin="round">
+  <path d="M181 113Q184 52 111 60Q112 116 181 113Z" fill="#77d6a7"/>
+  <path d="M111 60Q134 89 181 113Q130 123 111 60Z" fill="#309671"/>
+  <path d="M181 100Q167 40 248 26Q258 96 181 100Z" fill="#98ecc7"/>
+  <path d="M181 100Q219 79 248 26Q258 96 181 100Z" fill="#107158"/>
+  <path d="M181 126Q178 82 230 45M180 113Q163 85 127 69" fill="none" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M189 92Q191 70 197 66M202 71Q207 58 211 54M166 96Q151 95 142 91" fill="none"/>
+  <path d="M192 97Q216 92 231 76M214 84Q232 74 238 59M163 112Q149 110 139 103" fill="none" stroke="#d8ffdf" stroke-width="1"/>
+ </g>
+    </svg></div><button type="button" class="more" aria-label="About B3 Lite" aria-controls="facts3" aria-expanded="false"><svg class="ico info-icon" aria-hidden="true"><use href="#info"/></svg><svg class="ico close-icon" aria-hidden="true"><use href="#x"/></svg></button><div class="facts" id="facts3" hidden><h3>Inside B3 Lite</h3><ul><li>Compare nonconsecutive address paths</li><li>Passphrases hide automatically</li><li>Dice warnings and revised forms</li><li>Wallet Lab is excluded</li></ul></div></div>
+    <div class="desk-text">
+      <div class="desk-title"><h2 id="name3"><span>B3</span> Lite</h2><span class="desk-badge">Recommended</span></div>
+      <p>Practise recovery and check addresses. No signing or device connections.</p>
+    </div>
+    <div class="actions desk-choices">
+      <a class="main-link" data-folder="B3" data-name="Lite" href="B3/Lite.zip"><svg class="ico" aria-hidden="true"><use href="#download"/></svg><span>Download Lite.zip</span><small class="web">0.84 MB</small></a>
+      <div class="quick offline" role="group" aria-label="B3 direct tasks">
+        <a href="B3/release/expert.html#create" aria-label="Create in B3 Expert" title="Create a practice wallet in B3 Expert"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>Create</a>
+        <a href="B3/release/expert.html#restore" aria-label="Restore in B3 Expert" title="Restore and verify in B3 Expert"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2"/></svg>Restore</a>
+        <a href="B3/release/watch-only.html" aria-label="Watch only in B3" title="Explore public addresses"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Zm13 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Watch only</a>
+        <a class="native-entry" href="B3/release/expert.html#slip39" aria-label="SLIP39 wallet in B3">SLIP39 wallet · Create or restore →</a>
+      </div>
+      <div class="desk-files"><a class="offline" href="B3/Lite.zip" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Save Lite.zip</a><a class="web" href="#guide"><svg class="ico" aria-hidden="true"><use href="#book"/></svg>How to open</a><a href="#files-B3" aria-label="B3 files and SHA-256">Files &amp; hash</a></div>
+    </div>
+ </article>
+<article class="desk-card" id="b2" aria-labelledby="name2">
+    <div class="desk-visual"><div class="art"><svg class="drawing" viewBox="0 0 360 205" aria-hidden="true">
+     <defs><symbol id="classic-plate2" viewBox="-110 -65 220 130">
+ <g stroke="var(--edge)" stroke-width="1.3" stroke-linejoin="round">
+  <path d="M-96 -3V6Q-96 9 -90 12L-7 56Q0 60 7 56L90 12Q96 9 96 6V-3Z" fill="var(--shade)"/>
+  <path d="M0 58Q3 58 7 56L90 12Q96 9 96 6V-3L0 48Z" fill="var(--dark)"/>
+  <path d="M-92 -7 -7 -52Q0 -56 7 -52L92 -7Q100 -3 92 1L7 46Q0 50 -7 46L-92 1Q-100 -3 -92 -7Z" fill="var(--face)"/>
+  <path d="M-82 -3 0 -47 82 -3 0 41Z" fill="var(--light)" stroke-width=".8"/>
+  <path d="M-87 9 -8 51" stroke="#fff" stroke-opacity=".53"/>
+  <path d="M68 19l11 -6M58 24l4 -2" stroke="#fff" stroke-opacity=".82" stroke-width="2.5" stroke-linecap="round"/>
+ </g>
+</symbol>
+      <pattern id="classic-lines2" width="54" height="30" patternUnits="userSpaceOnUse" x="18" y="13">
+       <path d="M0 0 54 30M0 30 54 0" stroke="currentColor" stroke-width=".65" opacity=".2"/>
+      </pattern>
+      <radialGradient id="classic-shadow2"><stop stop-color="var(--dark)" stop-opacity=".46"/><stop offset="1" stop-color="var(--dark)" stop-opacity="0"/></radialGradient>
+     </defs>
+     <rect x="-200" y="-100" width="760" height="405" fill="url(#classic-lines2)"/>
+     <g stroke="currentColor" stroke-width=".8" fill="none">
+      <path d="M180 0V205M22 103H338" stroke-dasharray="2 4" opacity=".35"/>
+      <ellipse cx="180" cy="106" rx="133" ry="77" opacity=".3"/>
+      <ellipse cx="180" cy="106" rx="139" ry="82" stroke-dasharray="2 5" opacity=".36"/>
+      <path d="M42 106h10m-5-5v10M308 106h10m-5-5v10" opacity=".68"/>
+     </g>
+     <ellipse cx="180" cy="152" rx="120" ry="50" fill="url(#classic-shadow2)"/>
+     <use href="#classic-plate2" x="70" y="68" width="220" height="130"/>
+<use href="#classic-plate2" x="70" y="43" width="220" height="130"/>
+<use href="#classic-plate2" x="70" y="18" width="220" height="130"/>
+ <g transform="translate(180 80) scale(1 .535) rotate(-45)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="-41" y="-37" width="82" height="74" rx="10" fill="#ffefca" stroke="#995f2a" stroke-width="2"/>
+  <path d="M-27-21h14m10 0h28m-52 14h37m11 0h5m-53 14h22m10 0h21m-53 14h12m10 0h20" stroke="#8b5627" stroke-width="5"/>
+ </g>
+    </svg></div><button type="button" class="more" aria-label="About B2 Classic" aria-controls="facts2" aria-expanded="false"><svg class="ico info-icon" aria-hidden="true"><use href="#info"/></svg><svg class="ico close-icon" aria-hidden="true"><use href="#x"/></svg></button><div class="facts" id="facts2" hidden><h3>Inside B2 Classic</h3><ul><li>Checks consecutive addresses</li><li>Earlier printable forms</li><li>Includes transfer previews</li></ul></div></div>
+    <div class="desk-text">
+      <div class="desk-title"><h2 id="name2"><span>B2</span> Classic</h2></div>
+      <p>Use the earlier recovery tools with consecutive address checks.</p>
+    </div>
+    <div class="actions desk-choices">
+      <a class="main-link" data-folder="B2" data-name="Classic" href="B2/Classic.zip"><svg class="ico" aria-hidden="true"><use href="#download"/></svg><span>Download Classic.zip</span><small class="web">1.24 MB</small></a>
+      <div class="quick offline" role="group" aria-label="B2 direct tasks">
+        <a href="B2/release/expert.html#create" aria-label="Create in B2 Expert" title="Create a practice wallet in B2 Expert"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>Create</a>
+        <a href="B2/release/expert.html#restore" aria-label="Restore in B2 Expert" title="Restore and verify in B2 Expert"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2"/></svg>Restore</a>
+        <a href="B2/release/watch-only.html" aria-label="Watch only in B2" title="Explore public addresses"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Zm13 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Watch only</a>
+        <a class="native-entry" href="B2/release/expert.html#slip39" aria-label="SLIP39 wallet in B2">SLIP39 wallet · Create or restore →</a>
+      </div>
+      <div class="desk-files"><a class="offline" href="B2/Classic.zip" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Save Classic.zip</a><a class="web" href="#guide"><svg class="ico" aria-hidden="true"><use href="#book"/></svg>How to open</a><a href="#files-B2" aria-label="B2 files and SHA-256">Files &amp; hash</a></div>
+    </div>
+ </article>
+<article class="desk-card" id="b4" aria-labelledby="name4">
+    <div class="desk-visual"><div class="art"><svg class="drawing" viewBox="0 0 360 205" aria-hidden="true">
+     <defs><symbol id="classic-plate4" viewBox="-110 -65 220 130">
+ <g stroke="var(--edge)" stroke-width="1.3" stroke-linejoin="round">
+  <path d="M-96 -3V6Q-96 9 -90 12L-7 56Q0 60 7 56L90 12Q96 9 96 6V-3Z" fill="var(--shade)"/>
+  <path d="M0 58Q3 58 7 56L90 12Q96 9 96 6V-3L0 48Z" fill="var(--dark)"/>
+  <path d="M-92 -7 -7 -52Q0 -56 7 -52L92 -7Q100 -3 92 1L7 46Q0 50 -7 46L-92 1Q-100 -3 -92 -7Z" fill="var(--face)"/>
+  <path d="M-82 -3 0 -47 82 -3 0 41Z" fill="var(--light)" stroke-width=".8"/>
+  <path d="M-87 9 -8 51" stroke="#fff" stroke-opacity=".53"/>
+  <path d="M68 19l11 -6M58 24l4 -2" stroke="#fff" stroke-opacity=".82" stroke-width="2.5" stroke-linecap="round"/>
+ </g>
+</symbol>
+      <pattern id="classic-lines4" width="54" height="30" patternUnits="userSpaceOnUse" x="18" y="13">
+       <path d="M0 0 54 30M0 30 54 0" stroke="currentColor" stroke-width=".65" opacity=".2"/>
+      </pattern>
+      <radialGradient id="classic-shadow4"><stop stop-color="var(--dark)" stop-opacity=".46"/><stop offset="1" stop-color="var(--dark)" stop-opacity="0"/></radialGradient>
+     </defs>
+     <rect x="-200" y="-100" width="760" height="405" fill="url(#classic-lines4)"/>
+     <g stroke="currentColor" stroke-width=".8" fill="none">
+      <path d="M180 0V205M22 103H338" stroke-dasharray="2 4" opacity=".35"/>
+      <ellipse cx="180" cy="106" rx="133" ry="77" opacity=".3"/>
+      <ellipse cx="180" cy="106" rx="139" ry="82" stroke-dasharray="2 5" opacity=".36"/>
+      <path d="M42 106h10m-5-5v10M308 106h10m-5-5v10" opacity=".68"/>
+     </g>
+     <ellipse cx="180" cy="152" rx="120" ry="50" fill="url(#classic-shadow4)"/>
+     <use href="#classic-plate4" x="70" y="68" width="220" height="130"/>
+<use href="#classic-plate4" x="70" y="47" width="220" height="130"/>
+<use href="#classic-plate4" x="70" y="26" width="220" height="130"/>
+ <g transform="translate(180 81) scale(1 .59)">
+  <path d="M-66 -2v11a66 66 0 0 0 132 0V-2" fill="#113d39" stroke="#80d7b6" stroke-width="2"/>
+  <circle r="67" fill="#e6bf73" stroke="#774912" stroke-width="2"/>
+  <circle r="62" fill="#123d37" stroke="#fff1c1" stroke-width="3"/>
+  <circle r="40" fill="#185148" stroke="#86c5ae" stroke-width="1"/>
+  <path d="M54.0 0.0l-8.0 -0.0 M53.7 5.6l-3.0 -0.3 M52.8 11.2l-2.9 -0.6 M51.4 16.7l-2.9 -0.9 M49.3 22.0l-2.7 -1.2 M46.8 27.0l-6.9 -4.0 M43.7 31.7l-2.4 -1.8 M40.1 36.1l-2.2 -2.0 M36.1 40.1l-2.0 -2.2 M31.7 43.7l-1.8 -2.4 M27.0 46.8l-4.0 -6.9 M22.0 49.3l-1.2 -2.7 M16.7 51.4l-0.9 -2.9 M11.2 52.8l-0.6 -2.9 M5.6 53.7l-0.3 -3.0 M0.0 54.0l-0.0 -8.0 M-5.6 53.7l0.3 -3.0 M-11.2 52.8l0.6 -2.9 M-16.7 51.4l0.9 -2.9 M-22.0 49.3l1.2 -2.7 M-27.0 46.8l4.0 -6.9 M-31.7 43.7l1.8 -2.4 M-36.1 40.1l2.0 -2.2 M-40.1 36.1l2.2 -2.0 M-43.7 31.7l2.4 -1.8 M-46.8 27.0l6.9 -4.0 M-49.3 22.0l2.7 -1.2 M-51.4 16.7l2.9 -0.9 M-52.8 11.2l2.9 -0.6 M-53.7 5.6l3.0 -0.3 M-54.0 0.0l8.0 -0.0 M-53.7 -5.6l3.0 0.3 M-52.8 -11.2l2.9 0.6 M-51.4 -16.7l2.9 0.9 M-49.3 -22.0l2.7 1.2 M-46.8 -27.0l6.9 4.0 M-43.7 -31.7l2.4 1.8 M-40.1 -36.1l2.2 2.0 M-36.1 -40.1l2.0 2.2 M-31.7 -43.7l1.8 2.4 M-27.0 -46.8l4.0 6.9 M-22.0 -49.3l1.2 2.7 M-16.7 -51.4l0.9 2.9 M-11.2 -52.8l0.6 2.9 M-5.6 -53.7l0.3 3.0 M-0.0 -54.0l0.0 8.0 M5.6 -53.7l-0.3 3.0 M11.2 -52.8l-0.6 2.9 M16.7 -51.4l-0.9 2.9 M22.0 -49.3l-1.2 2.7 M27.0 -46.8l-4.0 6.9 M31.7 -43.7l-1.8 2.4 M36.1 -40.1l-2.0 2.2 M40.1 -36.1l-2.2 2.0 M43.7 -31.7l-2.4 1.8 M46.8 -27.0l-6.9 4.0 M49.3 -22.0l-2.7 1.2 M51.4 -16.7l-2.9 0.9 M52.8 -11.2l-2.9 0.6 M53.7 -5.6l-3.0 0.3" stroke="#dbffe9" stroke-width="1.8"/>
+  <path d="M-44 0H44M0 -44V44" stroke="#8bc9b9" stroke-width="1"/>
+  <g transform="rotate(40)" stroke-linejoin="round">
+   <path d="M0 -59 14 0 0 59 -14 0Z" fill="#e2f5dc" stroke="#103a32" stroke-width="2"/>
+   <path d="M0 -59 14 0H-14Z" fill="#ffd778"/><path d="M0 -59V0H14Z" fill="#d39443"/>
+   <path d="M0 59V0H-14Z" fill="#74bba9"/>
+   <circle r="8" fill="#fbdc8f" stroke="#50391f" stroke-width="1.5"/><circle r="3" fill="#12382c"/>
+  </g>
+ </g>
+    </svg></div><button type="button" class="more" aria-label="About B4 Pro" aria-controls="facts4" aria-expanded="false"><svg class="ico info-icon" aria-hidden="true"><use href="#info"/></svg><svg class="ico close-icon" aria-hidden="true"><use href="#x"/></svg></button><div class="facts" id="facts4" hidden><h3>Inside B4 Pro</h3><ul><li>Flexible address comparisons</li><li>Updated printable forms</li><li>Includes transfer previews</li></ul></div></div>
+    <div class="desk-text">
+      <div class="desk-title"><h2 id="name4"><span>B4</span> Pro</h2></div>
+      <p>Choose flexible dice methods and explore advanced recovery tools.</p>
+    </div>
+    <div class="actions desk-choices">
+      <a class="main-link" data-folder="B4" data-name="Pro" href="B4/Pro.zip"><svg class="ico" aria-hidden="true"><use href="#download"/></svg><span>Download Pro.zip</span><small class="web">1.26 MB</small></a>
+      <div class="quick offline" role="group" aria-label="B4 direct tasks">
+        <a href="B4/release/expert.html#create" aria-label="Create in B4 Expert" title="Create a practice wallet in B4 Expert"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>Create</a>
+        <a href="B4/release/expert.html#restore" aria-label="Restore in B4 Expert" title="Restore and verify in B4 Expert"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2"/></svg>Restore</a>
+        <a href="B4/release/watch-only.html" aria-label="Watch only in B4" title="Explore public addresses"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Zm13 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Watch only</a>
+        <a class="native-entry" href="B4/release/expert.html#slip39" aria-label="SLIP39 wallet in B4">SLIP39 wallet · Create or restore →</a>
+      </div>
+      <div class="desk-files"><a class="offline" href="B4/Pro.zip" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Save Pro.zip</a><a class="web" href="#guide"><svg class="ico" aria-hidden="true"><use href="#book"/></svg>How to open</a><a href="#files-B4" aria-label="B4 files and SHA-256">Files &amp; hash</a></div>
+    </div>
+ </article></section>
+ <aside class="eth-download" aria-labelledby="eth-title">
+  <svg class="eth-symbol" aria-hidden="true" viewBox="0 0 32 32" fill="currentColor">
+   <path d="M16 1 7 16l9-4zM16 21l9-5-9-4zM16 31V23L7 18z" opacity=".66"/>
+   <path d="M16 1v11l9 4zM16 12l-9 4 9 5zM16 31l9-13-9 5z"/>
+  </svg>
+  <div><h2 id="eth-title">Ethereum Broadcaster <span>v0.1.1</span></h2>
+   <p><strong>Separate app.</strong> Use “Try example” only. Keep Seed Shifter offline.</p>
+  </div>
+  <a class="offline eth-open" href="Ethereum-Broadcaster/Seed-Shifter-Broadcast.html" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Open Broadcaster ↗︎</a>
+  <a href="https://raw.githubusercontent.com/0xalbo/bip39-seed-shifterbyCod/eb1fe9a80b21386b809e71520119cc18483f615e/Ethereum-Broadcaster/downloads/Seed-Shifter-Broadcast-0.1.1.zip" download="Seed-Shifter-Broadcast-0.1.1.zip" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="Download Ethereum Broadcaster 0.1.1 ZIP from GitHub"><svg aria-hidden="true"><use href="#download"/></svg>Download ZIP</a>
+ </aside>
+ <aside class="desk-notice"><svg aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2l9 4v6c0 4-4 8-9 10-5-2-9-6-9-10V6Z M12 8v5m0 3v.1"/></svg><div><strong>Offline practice only.</strong> Use public examples on a disconnected PC. Never enter real recovery words or private keys, sign, connect devices, fund examples or broadcast.</div><a href="#setup">Offline setup <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></aside><section class="setup" id="setup" tabindex="-1" aria-labelledby="steps-title">
+<div class="sep row"><h2 id="steps-title"><span class="web">Before you open it</span><span class="offline">Offline setup</span></h2><a class="control textlink " href="#checksums">Verification guide <svg class="ico " aria-hidden="true"><use href="#arrow"/></svg></a></div>
+<ol class="steps"><li><b>01</b><span>Download</span></li><li><b>02</b><span>Verify</span></li><li><b>03</b><span>Extract</span></li><li><b>04</b><span>Disconnect</span></li><li><b>05</b><span>Open index.html</span></li></ol>
+<p class="muted">Check the ZIP against a separately trusted SHA-256. Extract outside cloud sync and disconnect before opening. These files are unsigned.</p>
+</section>
+<p class="desk-safety">Experimental and unsigned. Leave Wallet Lab closed. Seed shifting is reversible and provides no encryption. No edition is certified for real funds.</p><section id="guide" class="group" aria-labelledby="guide-title" tabindex="-1">
+<h2 id="guide-title">Offline guide</h2>
+<ol class="guide">
+<li>Start with <strong>B3 Lite</strong>. Compare the ZIP’s <a href="#checksums">SHA-256 checksum</a> with a trusted copy. Stop if it differs.</li>
+<li>In Windows, right-click the ZIP and choose <strong>Extract All</strong>. Use a local folder outside OneDrive and other synced folders. Keep all files together.</li>
+<li>Turn off Wi-Fi and unplug Ethernet. Open the extracted <code>index.html</code> in a clean browser profile with sync and extensions off. Check the build number.</li>
+</ol>
+<div class="rows"><details id="exercise">
+   <summary><svg class="icon" aria-hidden="true"><use href="#monitor"/></svg>Try a public example without a recovery phrase</summary>
+   <div class="panel">
+    <p>Choose <strong>Watch only</strong>, then <strong>Load public BIP84 example</strong>. Set <strong>Address count</strong> to <strong>2</strong> and choose <strong>Explore addresses</strong>. Expect two receive addresses. Choose <strong>Clear session</strong> when done.</p>
+    <p>Leave Wallet Lab and key inspection closed. Do not connect a device, sign a transaction, fund an example or broadcast. Seed shifting is reversible and offers no encryption.</p>
+   </div>
+  </details><details id="compare-editions">
+  <summary><svg class="icon" aria-hidden="true"><use href="#compare"/></svg>Compare features</summary>
+  <div class="panel">
+   <p>Seed Shifter is an experimental PC tool for offline BIP39 recovery practice. Try public examples to compare addresses, combine backup shares and check legacy word shifts.</p>
+   <table aria-label="Available features by build">
+    <thead><tr><th scope="col">Feature</th><th scope="col">B3 Lite</th><th scope="col">B2 Classic</th><th scope="col">B4 Pro</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Seed shifts, shares and Watch only</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+     <tr><th scope="row">Review and copy dice rolls</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+     <tr><th scope="row">Nonconsecutive address pairs</th><td>Yes</td><td>No</td><td>Yes</td></tr>
+     <tr><th scope="row">Updated address comparisons</th><td>Yes</td><td>No</td><td>Yes</td></tr>
+     <tr><th scope="row">Timed passphrase masking and dice warnings</th><td>Yes</td><td>No</td><td>Yes</td></tr>
+     <tr><th scope="row">Revised recovery card and settings record</th><td>Yes</td><td>No</td><td>Yes</td></tr>
+     <tr><th scope="row">Wallet Lab, signing and hardware wallet controls</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+    </tbody>
+   </table>
+   <p>Lite still includes Expert key inspection. A shift is reversible and provides no encryption. Signing can put funds at risk. Leave Wallet Lab closed.</p>
+  </div>
+ </details><details id="word-list">
+  <summary><svg class="icon" aria-hidden="true"><use href="#hash"/></svg>English word lists · BIP39 and SLIP39</summary>
+  <div class="panel">
+   <p>BIP39 uses 2,048 English words. The default runs from 1 (abandon) to 2048 (zoo). Choose 0–2047 for zero-based BIP39 indices. A different numbering system can give you different words for the same numbers.</p>
+   <div class="word-controls" hidden>
+    <label>Numbering<select id="numbering" autocomplete="off"><option value="1" selected>1–2048</option><option value="0">0–2047</option></select></label>
+    <label>Jump to letter<select id="initial" autocomplete="off"><option value="" selected disabled>Choose</option></select></label>
+   </div>
+   <div id="english-words" tabindex="0" role="region" aria-label="English BIP39 word list" translate="no">abandon
+ability
+able
+about
+above
+absent
+absorb
+abstract
+absurd
+abuse
+access
+accident
+account
+accuse
+achieve
+acid
+acoustic
+acquire
+across
+act
+action
+actor
+actress
+actual
+adapt
+add
+addict
+address
+adjust
+admit
+adult
+advance
+advice
+aerobic
+affair
+afford
+afraid
+again
+age
+agent
+agree
+ahead
+aim
+air
+airport
+aisle
+alarm
+album
+alcohol
+alert
+alien
+all
+alley
+allow
+almost
+alone
+alpha
+already
+also
+alter
+always
+amateur
+amazing
+among
+amount
+amused
+analyst
+anchor
+ancient
+anger
+angle
+angry
+animal
+ankle
+announce
+annual
+another
+answer
+antenna
+antique
+anxiety
+any
+apart
+apology
+appear
+apple
+approve
+april
+arch
+arctic
+area
+arena
+argue
+arm
+armed
+armor
+army
+around
+arrange
+arrest
+arrive
+arrow
+art
+artefact
+artist
+artwork
+ask
+aspect
+assault
+asset
+assist
+assume
+asthma
+athlete
+atom
+attack
+attend
+attitude
+attract
+auction
+audit
+august
+aunt
+author
+auto
+autumn
+average
+avocado
+avoid
+awake
+aware
+away
+awesome
+awful
+awkward
+axis
+baby
+bachelor
+bacon
+badge
+bag
+balance
+balcony
+ball
+bamboo
+banana
+banner
+bar
+barely
+bargain
+barrel
+base
+basic
+basket
+battle
+beach
+bean
+beauty
+because
+become
+beef
+before
+begin
+behave
+behind
+believe
+below
+belt
+bench
+benefit
+best
+betray
+better
+between
+beyond
+bicycle
+bid
+bike
+bind
+biology
+bird
+birth
+bitter
+black
+blade
+blame
+blanket
+blast
+bleak
+bless
+blind
+blood
+blossom
+blouse
+blue
+blur
+blush
+board
+boat
+body
+boil
+bomb
+bone
+bonus
+book
+boost
+border
+boring
+borrow
+boss
+bottom
+bounce
+box
+boy
+bracket
+brain
+brand
+brass
+brave
+bread
+breeze
+brick
+bridge
+brief
+bright
+bring
+brisk
+broccoli
+broken
+bronze
+broom
+brother
+brown
+brush
+bubble
+buddy
+budget
+buffalo
+build
+bulb
+bulk
+bullet
+bundle
+bunker
+burden
+burger
+burst
+bus
+business
+busy
+butter
+buyer
+buzz
+cabbage
+cabin
+cable
+cactus
+cage
+cake
+call
+calm
+camera
+camp
+can
+canal
+cancel
+candy
+cannon
+canoe
+canvas
+canyon
+capable
+capital
+captain
+car
+carbon
+card
+cargo
+carpet
+carry
+cart
+case
+cash
+casino
+castle
+casual
+cat
+catalog
+catch
+category
+cattle
+caught
+cause
+caution
+cave
+ceiling
+celery
+cement
+census
+century
+cereal
+certain
+chair
+chalk
+champion
+change
+chaos
+chapter
+charge
+chase
+chat
+cheap
+check
+cheese
+chef
+cherry
+chest
+chicken
+chief
+child
+chimney
+choice
+choose
+chronic
+chuckle
+chunk
+churn
+cigar
+cinnamon
+circle
+citizen
+city
+civil
+claim
+clap
+clarify
+claw
+clay
+clean
+clerk
+clever
+click
+client
+cliff
+climb
+clinic
+clip
+clock
+clog
+close
+cloth
+cloud
+clown
+club
+clump
+cluster
+clutch
+coach
+coast
+coconut
+code
+coffee
+coil
+coin
+collect
+color
+column
+combine
+come
+comfort
+comic
+common
+company
+concert
+conduct
+confirm
+congress
+connect
+consider
+control
+convince
+cook
+cool
+copper
+copy
+coral
+core
+corn
+correct
+cost
+cotton
+couch
+country
+couple
+course
+cousin
+cover
+coyote
+crack
+cradle
+craft
+cram
+crane
+crash
+crater
+crawl
+crazy
+cream
+credit
+creek
+crew
+cricket
+crime
+crisp
+critic
+crop
+cross
+crouch
+crowd
+crucial
+cruel
+cruise
+crumble
+crunch
+crush
+cry
+crystal
+cube
+culture
+cup
+cupboard
+curious
+current
+curtain
+curve
+cushion
+custom
+cute
+cycle
+dad
+damage
+damp
+dance
+danger
+daring
+dash
+daughter
+dawn
+day
+deal
+debate
+debris
+decade
+december
+decide
+decline
+decorate
+decrease
+deer
+defense
+define
+defy
+degree
+delay
+deliver
+demand
+demise
+denial
+dentist
+deny
+depart
+depend
+deposit
+depth
+deputy
+derive
+describe
+desert
+design
+desk
+despair
+destroy
+detail
+detect
+develop
+device
+devote
+diagram
+dial
+diamond
+diary
+dice
+diesel
+diet
+differ
+digital
+dignity
+dilemma
+dinner
+dinosaur
+direct
+dirt
+disagree
+discover
+disease
+dish
+dismiss
+disorder
+display
+distance
+divert
+divide
+divorce
+dizzy
+doctor
+document
+dog
+doll
+dolphin
+domain
+donate
+donkey
+donor
+door
+dose
+double
+dove
+draft
+dragon
+drama
+drastic
+draw
+dream
+dress
+drift
+drill
+drink
+drip
+drive
+drop
+drum
+dry
+duck
+dumb
+dune
+during
+dust
+dutch
+duty
+dwarf
+dynamic
+eager
+eagle
+early
+earn
+earth
+easily
+east
+easy
+echo
+ecology
+economy
+edge
+edit
+educate
+effort
+egg
+eight
+either
+elbow
+elder
+electric
+elegant
+element
+elephant
+elevator
+elite
+else
+embark
+embody
+embrace
+emerge
+emotion
+employ
+empower
+empty
+enable
+enact
+end
+endless
+endorse
+enemy
+energy
+enforce
+engage
+engine
+enhance
+enjoy
+enlist
+enough
+enrich
+enroll
+ensure
+enter
+entire
+entry
+envelope
+episode
+equal
+equip
+era
+erase
+erode
+erosion
+error
+erupt
+escape
+essay
+essence
+estate
+eternal
+ethics
+evidence
+evil
+evoke
+evolve
+exact
+example
+excess
+exchange
+excite
+exclude
+excuse
+execute
+exercise
+exhaust
+exhibit
+exile
+exist
+exit
+exotic
+expand
+expect
+expire
+explain
+expose
+express
+extend
+extra
+eye
+eyebrow
+fabric
+face
+faculty
+fade
+faint
+faith
+fall
+false
+fame
+family
+famous
+fan
+fancy
+fantasy
+farm
+fashion
+fat
+fatal
+father
+fatigue
+fault
+favorite
+feature
+february
+federal
+fee
+feed
+feel
+female
+fence
+festival
+fetch
+fever
+few
+fiber
+fiction
+field
+figure
+file
+film
+filter
+final
+find
+fine
+finger
+finish
+fire
+firm
+first
+fiscal
+fish
+fit
+fitness
+fix
+flag
+flame
+flash
+flat
+flavor
+flee
+flight
+flip
+float
+flock
+floor
+flower
+fluid
+flush
+fly
+foam
+focus
+fog
+foil
+fold
+follow
+food
+foot
+force
+forest
+forget
+fork
+fortune
+forum
+forward
+fossil
+foster
+found
+fox
+fragile
+frame
+frequent
+fresh
+friend
+fringe
+frog
+front
+frost
+frown
+frozen
+fruit
+fuel
+fun
+funny
+furnace
+fury
+future
+gadget
+gain
+galaxy
+gallery
+game
+gap
+garage
+garbage
+garden
+garlic
+garment
+gas
+gasp
+gate
+gather
+gauge
+gaze
+general
+genius
+genre
+gentle
+genuine
+gesture
+ghost
+giant
+gift
+giggle
+ginger
+giraffe
+girl
+give
+glad
+glance
+glare
+glass
+glide
+glimpse
+globe
+gloom
+glory
+glove
+glow
+glue
+goat
+goddess
+gold
+good
+goose
+gorilla
+gospel
+gossip
+govern
+gown
+grab
+grace
+grain
+grant
+grape
+grass
+gravity
+great
+green
+grid
+grief
+grit
+grocery
+group
+grow
+grunt
+guard
+guess
+guide
+guilt
+guitar
+gun
+gym
+habit
+hair
+half
+hammer
+hamster
+hand
+happy
+harbor
+hard
+harsh
+harvest
+hat
+have
+hawk
+hazard
+head
+health
+heart
+heavy
+hedgehog
+height
+hello
+helmet
+help
+hen
+hero
+hidden
+high
+hill
+hint
+hip
+hire
+history
+hobby
+hockey
+hold
+hole
+holiday
+hollow
+home
+honey
+hood
+hope
+horn
+horror
+horse
+hospital
+host
+hotel
+hour
+hover
+hub
+huge
+human
+humble
+humor
+hundred
+hungry
+hunt
+hurdle
+hurry
+hurt
+husband
+hybrid
+ice
+icon
+idea
+identify
+idle
+ignore
+ill
+illegal
+illness
+image
+imitate
+immense
+immune
+impact
+impose
+improve
+impulse
+inch
+include
+income
+increase
+index
+indicate
+indoor
+industry
+infant
+inflict
+inform
+inhale
+inherit
+initial
+inject
+injury
+inmate
+inner
+innocent
+input
+inquiry
+insane
+insect
+inside
+inspire
+install
+intact
+interest
+into
+invest
+invite
+involve
+iron
+island
+isolate
+issue
+item
+ivory
+jacket
+jaguar
+jar
+jazz
+jealous
+jeans
+jelly
+jewel
+job
+join
+joke
+journey
+joy
+judge
+juice
+jump
+jungle
+junior
+junk
+just
+kangaroo
+keen
+keep
+ketchup
+key
+kick
+kid
+kidney
+kind
+kingdom
+kiss
+kit
+kitchen
+kite
+kitten
+kiwi
+knee
+knife
+knock
+know
+lab
+label
+labor
+ladder
+lady
+lake
+lamp
+language
+laptop
+large
+later
+latin
+laugh
+laundry
+lava
+law
+lawn
+lawsuit
+layer
+lazy
+leader
+leaf
+learn
+leave
+lecture
+left
+leg
+legal
+legend
+leisure
+lemon
+lend
+length
+lens
+leopard
+lesson
+letter
+level
+liar
+liberty
+library
+license
+life
+lift
+light
+like
+limb
+limit
+link
+lion
+liquid
+list
+little
+live
+lizard
+load
+loan
+lobster
+local
+lock
+logic
+lonely
+long
+loop
+lottery
+loud
+lounge
+love
+loyal
+lucky
+luggage
+lumber
+lunar
+lunch
+luxury
+lyrics
+machine
+mad
+magic
+magnet
+maid
+mail
+main
+major
+make
+mammal
+man
+manage
+mandate
+mango
+mansion
+manual
+maple
+marble
+march
+margin
+marine
+market
+marriage
+mask
+mass
+master
+match
+material
+math
+matrix
+matter
+maximum
+maze
+meadow
+mean
+measure
+meat
+mechanic
+medal
+media
+melody
+melt
+member
+memory
+mention
+menu
+mercy
+merge
+merit
+merry
+mesh
+message
+metal
+method
+middle
+midnight
+milk
+million
+mimic
+mind
+minimum
+minor
+minute
+miracle
+mirror
+misery
+miss
+mistake
+mix
+mixed
+mixture
+mobile
+model
+modify
+mom
+moment
+monitor
+monkey
+monster
+month
+moon
+moral
+more
+morning
+mosquito
+mother
+motion
+motor
+mountain
+mouse
+move
+movie
+much
+muffin
+mule
+multiply
+muscle
+museum
+mushroom
+music
+must
+mutual
+myself
+mystery
+myth
+naive
+name
+napkin
+narrow
+nasty
+nation
+nature
+near
+neck
+need
+negative
+neglect
+neither
+nephew
+nerve
+nest
+net
+network
+neutral
+never
+news
+next
+nice
+night
+noble
+noise
+nominee
+noodle
+normal
+north
+nose
+notable
+note
+nothing
+notice
+novel
+now
+nuclear
+number
+nurse
+nut
+oak
+obey
+object
+oblige
+obscure
+observe
+obtain
+obvious
+occur
+ocean
+october
+odor
+off
+offer
+office
+often
+oil
+okay
+old
+olive
+olympic
+omit
+once
+one
+onion
+online
+only
+open
+opera
+opinion
+oppose
+option
+orange
+orbit
+orchard
+order
+ordinary
+organ
+orient
+original
+orphan
+ostrich
+other
+outdoor
+outer
+output
+outside
+oval
+oven
+over
+own
+owner
+oxygen
+oyster
+ozone
+pact
+paddle
+page
+pair
+palace
+palm
+panda
+panel
+panic
+panther
+paper
+parade
+parent
+park
+parrot
+party
+pass
+patch
+path
+patient
+patrol
+pattern
+pause
+pave
+payment
+peace
+peanut
+pear
+peasant
+pelican
+pen
+penalty
+pencil
+people
+pepper
+perfect
+permit
+person
+pet
+phone
+photo
+phrase
+physical
+piano
+picnic
+picture
+piece
+pig
+pigeon
+pill
+pilot
+pink
+pioneer
+pipe
+pistol
+pitch
+pizza
+place
+planet
+plastic
+plate
+play
+please
+pledge
+pluck
+plug
+plunge
+poem
+poet
+point
+polar
+pole
+police
+pond
+pony
+pool
+popular
+portion
+position
+possible
+post
+potato
+pottery
+poverty
+powder
+power
+practice
+praise
+predict
+prefer
+prepare
+present
+pretty
+prevent
+price
+pride
+primary
+print
+priority
+prison
+private
+prize
+problem
+process
+produce
+profit
+program
+project
+promote
+proof
+property
+prosper
+protect
+proud
+provide
+public
+pudding
+pull
+pulp
+pulse
+pumpkin
+punch
+pupil
+puppy
+purchase
+purity
+purpose
+purse
+push
+put
+puzzle
+pyramid
+quality
+quantum
+quarter
+question
+quick
+quit
+quiz
+quote
+rabbit
+raccoon
+race
+rack
+radar
+radio
+rail
+rain
+raise
+rally
+ramp
+ranch
+random
+range
+rapid
+rare
+rate
+rather
+raven
+raw
+razor
+ready
+real
+reason
+rebel
+rebuild
+recall
+receive
+recipe
+record
+recycle
+reduce
+reflect
+reform
+refuse
+region
+regret
+regular
+reject
+relax
+release
+relief
+rely
+remain
+remember
+remind
+remove
+render
+renew
+rent
+reopen
+repair
+repeat
+replace
+report
+require
+rescue
+resemble
+resist
+resource
+response
+result
+retire
+retreat
+return
+reunion
+reveal
+review
+reward
+rhythm
+rib
+ribbon
+rice
+rich
+ride
+ridge
+rifle
+right
+rigid
+ring
+riot
+ripple
+risk
+ritual
+rival
+river
+road
+roast
+robot
+robust
+rocket
+romance
+roof
+rookie
+room
+rose
+rotate
+rough
+round
+route
+royal
+rubber
+rude
+rug
+rule
+run
+runway
+rural
+sad
+saddle
+sadness
+safe
+sail
+salad
+salmon
+salon
+salt
+salute
+same
+sample
+sand
+satisfy
+satoshi
+sauce
+sausage
+save
+say
+scale
+scan
+scare
+scatter
+scene
+scheme
+school
+science
+scissors
+scorpion
+scout
+scrap
+screen
+script
+scrub
+sea
+search
+season
+seat
+second
+secret
+section
+security
+seed
+seek
+segment
+select
+sell
+seminar
+senior
+sense
+sentence
+series
+service
+session
+settle
+setup
+seven
+shadow
+shaft
+shallow
+share
+shed
+shell
+sheriff
+shield
+shift
+shine
+ship
+shiver
+shock
+shoe
+shoot
+shop
+short
+shoulder
+shove
+shrimp
+shrug
+shuffle
+shy
+sibling
+sick
+side
+siege
+sight
+sign
+silent
+silk
+silly
+silver
+similar
+simple
+since
+sing
+siren
+sister
+situate
+six
+size
+skate
+sketch
+ski
+skill
+skin
+skirt
+skull
+slab
+slam
+sleep
+slender
+slice
+slide
+slight
+slim
+slogan
+slot
+slow
+slush
+small
+smart
+smile
+smoke
+smooth
+snack
+snake
+snap
+sniff
+snow
+soap
+soccer
+social
+sock
+soda
+soft
+solar
+soldier
+solid
+solution
+solve
+someone
+song
+soon
+sorry
+sort
+soul
+sound
+soup
+source
+south
+space
+spare
+spatial
+spawn
+speak
+special
+speed
+spell
+spend
+sphere
+spice
+spider
+spike
+spin
+spirit
+split
+spoil
+sponsor
+spoon
+sport
+spot
+spray
+spread
+spring
+spy
+square
+squeeze
+squirrel
+stable
+stadium
+staff
+stage
+stairs
+stamp
+stand
+start
+state
+stay
+steak
+steel
+stem
+step
+stereo
+stick
+still
+sting
+stock
+stomach
+stone
+stool
+story
+stove
+strategy
+street
+strike
+strong
+struggle
+student
+stuff
+stumble
+style
+subject
+submit
+subway
+success
+such
+sudden
+suffer
+sugar
+suggest
+suit
+summer
+sun
+sunny
+sunset
+super
+supply
+supreme
+sure
+surface
+surge
+surprise
+surround
+survey
+suspect
+sustain
+swallow
+swamp
+swap
+swarm
+swear
+sweet
+swift
+swim
+swing
+switch
+sword
+symbol
+symptom
+syrup
+system
+table
+tackle
+tag
+tail
+talent
+talk
+tank
+tape
+target
+task
+taste
+tattoo
+taxi
+teach
+team
+tell
+ten
+tenant
+tennis
+tent
+term
+test
+text
+thank
+that
+theme
+then
+theory
+there
+they
+thing
+this
+thought
+three
+thrive
+throw
+thumb
+thunder
+ticket
+tide
+tiger
+tilt
+timber
+time
+tiny
+tip
+tired
+tissue
+title
+toast
+tobacco
+today
+toddler
+toe
+together
+toilet
+token
+tomato
+tomorrow
+tone
+tongue
+tonight
+tool
+tooth
+top
+topic
+topple
+torch
+tornado
+tortoise
+toss
+total
+tourist
+toward
+tower
+town
+toy
+track
+trade
+traffic
+tragic
+train
+transfer
+trap
+trash
+travel
+tray
+treat
+tree
+trend
+trial
+tribe
+trick
+trigger
+trim
+trip
+trophy
+trouble
+truck
+true
+truly
+trumpet
+trust
+truth
+try
+tube
+tuition
+tumble
+tuna
+tunnel
+turkey
+turn
+turtle
+twelve
+twenty
+twice
+twin
+twist
+two
+type
+typical
+ugly
+umbrella
+unable
+unaware
+uncle
+uncover
+under
+undo
+unfair
+unfold
+unhappy
+uniform
+unique
+unit
+universe
+unknown
+unlock
+until
+unusual
+unveil
+update
+upgrade
+uphold
+upon
+upper
+upset
+urban
+urge
+usage
+use
+used
+useful
+useless
+usual
+utility
+vacant
+vacuum
+vague
+valid
+valley
+valve
+van
+vanish
+vapor
+various
+vast
+vault
+vehicle
+velvet
+vendor
+venture
+venue
+verb
+verify
+version
+very
+vessel
+veteran
+viable
+vibrant
+vicious
+victory
+video
+view
+village
+vintage
+violin
+virtual
+virus
+visa
+visit
+visual
+vital
+vivid
+vocal
+voice
+void
+volcano
+volume
+vote
+voyage
+wage
+wagon
+wait
+walk
+wall
+walnut
+want
+warfare
+warm
+warrior
+wash
+wasp
+waste
+water
+wave
+way
+wealth
+weapon
+wear
+weasel
+weather
+web
+wedding
+weekend
+weird
+welcome
+west
+wet
+whale
+what
+wheat
+wheel
+when
+where
+whip
+whisper
+wide
+width
+wife
+wild
+will
+win
+window
+wine
+wing
+wink
+winner
+winter
+wire
+wisdom
+wise
+wish
+witness
+wolf
+woman
+wonder
+wood
+wool
+word
+work
+world
+worry
+worth
+wrap
+wreck
+wrestle
+wrist
+write
+wrong
+yard
+year
+yellow
+you
+young
+youth
+zebra
+zero
+zone
+zoo</div>
+  </div>
+ </details>
+<details id="dice-review"><summary><svg class="ico " aria-hidden="true"><use href="#doc"/></svg>Review and copy practice dice rolls</summary>
+<div class="panel"><p>In Workbench or Expert, choose a dice method. You can review either physical or hybrid entry, including a partial batch. Digital rolls are visible during review. Hybrid rolls alone cannot restore a wallet because the device added randomness. Choose <strong>Copy rolls</strong> and <strong>Confirm copy</strong> for digits only. If automatic copy is unavailable, use Ctrl+C on the selected digits.</p>
+<p>Editing or reviewing the first entry clears the second. Always retype the second independently. Use disposable examples only. Clipboard history and sync can retain rolls even after clearing the session.</p></div></details>
+<details id="file-guide">
+  <summary><svg class="icon" aria-hidden="true"><use href="#package"/></svg>What’s in each ZIP?</summary>
+  <div class="panel">
+   <p>Each ZIP includes 84 files. The application logic is bundled inside the HTML pages. Use a text editor to inspect it without running it.</p>
+   <dl>
+    <dt>Getting started</dt>
+    <dd><code>EXPERIMENTAL.txt</code> and <code>START-HERE.txt</code> explain usage and safety limits. <code>index.html</code> opens the edition.</dd>
+    <dt>Application and forms</dt>
+    <dd><code>release/</code> contains Watch only, Workbench, Expert, a printable recovery card and a settings record.</dd>
+    <dt>Licenses and integrity</dt>
+    <dd><code>Notices/</code> holds 75 third-party files. <code>SHA256SUMS</code> lists digests for all 83 other files.</dd>
+   </dl>
+   <p>The folders include the distributed application files. The original development source is unavailable.</p>
+  </div>
+ </details><details id="audit">
+  <summary><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Tests and audit history</summary>
+  <div class="panel"><p><strong>R3.1 Design 1 · Experimental offline practice.</strong> This separate interface update uses the R3.1 applications. Earlier test results apply to their original builds.</p><p><strong>R3.1</strong> Hybrid dice reviews and results explain why the rolls alone cannot restore a wallet. Returning to a concealed Restore field can focus its Show button without revealing the input. The independent Windows report covers R3. These changes received focused developer checks. B4 Expert retains flexible dice. Workbench uses fixed batches. See the <a class="offline" href="TESTS.txt">developer test notes</a><span class="web">test notes in the extracted collection</span> for this version.</p>
+<h3>Earlier releases</h3><p>The numbers below cover earlier packages. They do not certify these redesigned downloads.</p>
+   <table aria-label="Developer results and independent audit status">
+    <thead><tr><th scope="col">Edition</th><th scope="col">Earlier word list release</th><th scope="col">Independent package audit</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">B3 Lite</th><td>19/19</td><td>Pending</td></tr>
+     <tr><th scope="row">B2 Classic</th><td>15/15</td><td>Pending</td></tr>
+     <tr><th scope="row">B4 Pro</th><td>19/19</td><td>Pending</td></tr>
+    </tbody>
+   </table>
+   <p>For the earlier word list release, the Codex developer tested the ZIPs with public examples, including both numbering options, reset, shift results, QR scans from images and address checks. Lite and Pro include four extra tests for their newer recovery features. Earlier test totals appear below.</p>
+   <dl>
+    <dt>B3 Lite</dt>
+    <dd>The earlier 87/87 checks covered address pairs, masking, dice warnings, paper forms and the removal of Wallet Lab. A later 92-test run with Lite selected also included five Pro checks.</dd>
+    <dt>B2 Classic</dt>
+    <dd>Updated guidance and build labels. The earlier 66/66 checks covered identity, recovery, shares, public wallet examples and navigation.</dd>
+    <dt>B4 Pro</dt>
+    <dd>The earlier 92/92 checks covered the recovery changes and preservation of Classic’s Wallet Lab code, menus, empty preview and session clearing. Device connections and signing were outside the tests.</dd>
+    <dt>Codex AI auditor · Original 2.5.0 PC through Build 1</dt>
+    <dd>A separate auditor checked the original PC files, two development snapshots and the Build 1 ZIP. The auditor flagged conflicting instructions and unclear build labels.</dd>
+    <dt>Fable and a second AI report · Original 2.5.0 PC and Build 1</dt>
+    <dd>The original 2.5.0 PC app came before B2, B3 and B4. The Fable-labeled report compared Build 1 with that original. Its 23 findings informed Lite and Pro. Fable did not audit any of these three downloads. The second report listed 22 findings and shared the first-round analysis. It does not identify its model, so attribution to Opus is unconfirmed.</dd>
+   </dl>
+   <p>Testing used offline pages in Linux Chromium. Direct Windows startup remains unverified. No package is signed or certified for real funds.</p>
+  </div>
+ </details>
+</div></section>
+<section id="checksums" class="group" aria-labelledby="hash-title" tabindex="-1">
+<h2 id="hash-title">Files &amp; checksums</h2>
+<p class="muted">These checksums cover the standalone ZIPs and their contents. The collection adds navigation links. Its linked pages have different file checksums. Use the top-level SHA256SUMS to check the extracted collection. Run the command in the folder that contains that ZIP. Compare with a separately trusted checksum and stop if it differs. A match alone cannot identify the publisher.</p>
+<div class="rows"><details id="files-B3"><summary><span class="edition B3"><b>B3</b> Lite</span><small>Lite.zip · 0.84 MB</small></summary>
+<div class="panel"><div class="hashbox"><strong>SHA-256 · Lite.zip · 844,547 bytes</strong><code>7e824ec8ddf1d86e5055c73db80d6e640851e84c95f1fb86472849fc4cf784db</code>
+<strong>Windows PowerShell</strong><code>Get-FileHash .\Lite.zip -Algorithm SHA256</code></div>
+<div class="row links">
+<a class="control primary" href="B3/Lite.zip" download><svg class="ico " aria-hidden="true"><use href="#download"/></svg>Save Lite.zip</a>
+<a class="control textlink offline" href="B3/index.html"><svg class="ico " aria-hidden="true"><use href="#arrow"/></svg>Open B3 Lite</a>
+<a class="control textlink offline" href="B3/SHA256SUMS" download>Collection folder checksums</a>
+<a class="control textlink offline" href="B3/START-HERE.txt">First steps</a>
+<a class="control textlink offline" href="B3/EXPERIMENTAL.txt">Experimental notice</a>
+<a class="control textlink " href="#file-guide">Inside the ZIP</a></div><details><summary>Inspect all 83 file checksums</summary><div class="filelist" tabindex="0" role="region" aria-label="B3 file checksums"><div><strong>EXPERIMENTAL.txt</strong><code>7140896b62c2bcee63d946e8a0f20130bdd319ea1d1141608ecd83f71dca051f</code></div><div><strong>Notices/NOTICES.txt</strong><code>49ff166112506d1745fabca8941e4817e9f139f03d564cb0aa48aaab28c31290</code></div><div><strong>Notices/ethereumjs-common/LICENSE</strong><code>2a50d5b85df79a0ad844670b1c93fbbbfa2d243e23109ab04c3b273950efa329</code></div><div><strong>Notices/ethereumjs-common/src/chains.ts</strong><code>b0f42bdcf20ad561b3cdfb3b6b0918ea266aa6bf2df12acf58ced63a812875dd</code></div><div><strong>Notices/ethereumjs-common/src/common.ts</strong><code>06fb8333be8f9993c9d52a60d68d1541c932b61f629c4fc6f240be0e02459b81</code></div><div><strong>Notices/ethereumjs-common/src/constructors.ts</strong><code>066016417b5838eec806e50e1a096b83d16da6179038ce1e114a5dd39dd55d05</code></div><div><strong>Notices/ethereumjs-common/src/crc.ts</strong><code>091e1226b53db2ecd21d509964f10cb5c62eeef960026dc8465057ad047740da</code></div><div><strong>Notices/ethereumjs-common/src/eips.ts</strong><code>05bf0bd974eb9525c8415273ad9b6a2211e8b60eec5c15b55189db071462f4fe</code></div><div><strong>Notices/ethereumjs-common/src/enums.ts</strong><code>d7854a091de79da490cac8f10deb5a7d05a9c8027558b18efbd9541556007d8a</code></div><div><strong>Notices/ethereumjs-common/src/gethGenesis.ts</strong><code>844a479f521bbab3cae9907b89a5a7306068744c4a1e74a443ca8bee83885e05</code></div><div><strong>Notices/ethereumjs-common/src/hardforks.ts</strong><code>055d1bbc3812d951fe3c2f187a1c04ef89a8013be4e9625008c88be5ccc4ba20</code></div><div><strong>Notices/ethereumjs-common/src/index.ts</strong><code>1312233d9c2e918f537f459fea2c5b6e0e89318680c3efb47fc7aaff4509b500</code></div><div><strong>Notices/ethereumjs-common/src/interfaces.ts</strong><code>1444013233d4a929053fac0cf40a6ade4d3b87d173687ae26cb25f3ab0a9a5b4</code></div><div><strong>Notices/ethereumjs-common/src/types.ts</strong><code>7c675e77cd25a6d70af6f582b429118543dcaa27148cc7893c4369c9363c607a</code></div><div><strong>Notices/ethereumjs-common/src/utils.ts</strong><code>a934328e89b6e0bbe6e67a6627bfcc28fdba208fbe2104e4ea3a93eefee02381</code></div><div><strong>Notices/ethereumjs-rlp/LICENSE</strong><code>fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85</code></div><div><strong>Notices/ethereumjs-rlp/errors.ts</strong><code>1b75f8fbd001ca2dcc0b5c863a5e7f6cdfa9951a739e5ad17b6f3b446151f1eb</code></div><div><strong>Notices/ethereumjs-rlp/index.ts</strong><code>45a711dde0c4f05678fdb60ecedca20c5ae800e56a1da2375e15d4483d7ef128</code></div><div><strong>Notices/ethereumjs-tx/LICENSE</strong><code>fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85</code></div><div><strong>Notices/ethereumjs-tx/src/1559/constructors.ts</strong><code>925b197593260dc4c26cec67e1a2144d424c1c9c8bb76991dcb81faf56986251</code></div><div><strong>Notices/ethereumjs-tx/src/1559/index.ts</strong><code>79887c22b2f60619eaedeea5788fbdb05881431249c433b2b1a4e71d0108f0b6</code></div><div><strong>Notices/ethereumjs-tx/src/1559/tx.ts</strong><code>909b9745888c352ead18c757ec3f65c61142d402bdcc09afacdd3f3e9be0e1ea</code></div><div><strong>Notices/ethereumjs-tx/src/2930/constructors.ts</strong><code>66cd314d97077eb6251ce12d50f7c7b4737d3cc8c6f0e54f7e67b9bccb8cf7c6</code></div><div><strong>Notices/ethereumjs-tx/src/2930/index.ts</strong><code>cdadb869d490ff58e27b636a584fd744843f0b4cc722ce4a749e87f0deb224ee</code></div><div><strong>Notices/ethereumjs-tx/src/2930/tx.ts</strong><code>07e044b46a9f00932d64df8395ce3efc1b17d3d27fff21d60d95991785d8f948</code></div><div><strong>Notices/ethereumjs-tx/src/4844/constructors.ts</strong><code>5e2c5b08b93ce4fe3b83c0eb589c97eb95e9a7acc7d685e63d54f5e6a027ab58</code></div><div><strong>Notices/ethereumjs-tx/src/4844/index.ts</strong><code>0c6c93f57e8bd28b05fea7706b8cc206c8eeed1a7d6e3f5241c75de93e8358a4</code></div><div><strong>Notices/ethereumjs-tx/src/4844/tx.ts</strong><code>0126f8b6e60ddd76df94139ec6886aaa47b51f3a5f5de383d52e5cd180a73671</code></div><div><strong>Notices/ethereumjs-tx/src/7702/constructors.ts</strong><code>08d915ba3dc1b63ca7b0e27799cc758b61290a04ae1292269f454c0ffca718ee</code></div><div><strong>Notices/ethereumjs-tx/src/7702/index.ts</strong><code>f1812ff59036323a52c90820c2da94c81b78b68358d68940a5531b05ecabf956</code></div><div><strong>Notices/ethereumjs-tx/src/7702/tx.ts</strong><code>fbd26a50b2f67f6335852c85add09edf6dc9c66314b1ee3d60900e523d9d86aa</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip1559.ts</strong><code>f15471e774c62b47cd71056439b9714ce295c87c208264367c8e14b44ec8828f</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip2718.ts</strong><code>6845676545c94b2f55cd61f97a2b431523af75d285aabd9066a3a225ac8c5a7f</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip2930.ts</strong><code>4abe24772d1ec4fdf49b8720e08dd74bf60b2029993db8b374ebc65243fcaf71</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip7702.ts</strong><code>5cf42138a3a12e33faba5b8c2f5aa22d22d0cd3a223eaaa448613d00d5fe930d</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/legacy.ts</strong><code>35def2bba0fdc947bd7ae0954163d2e8fa32f6f2e5bf463ca9e1516e977f59dc</code></div><div><strong>Notices/ethereumjs-tx/src/constants.ts</strong><code>47946d32ba8317e3297dde662e22bb0185127184600574a2e227775fe7134b17</code></div><div><strong>Notices/ethereumjs-tx/src/index.ts</strong><code>9b304be9364b7f57591d0f2984c8aa036d0f40d1303155757edaf83fb1b5c4a2</code></div><div><strong>Notices/ethereumjs-tx/src/legacy/constructors.ts</strong><code>cbb4c0c52cfc233346795f70590a8ac8726e0aa137ca3f42b1fafa6a4605a81b</code></div><div><strong>Notices/ethereumjs-tx/src/legacy/index.ts</strong><code>57e1938f5501b59a53baf391f8292fff6e429313a72d6e0135254266ea9e3cc8</code></div><div><strong>Notices/ethereumjs-tx/src/legacy/tx.ts</strong><code>3facb04b2a8083ee9d401ffdc222d524600e66fed3195ca54da4a7e3ffd0fb1e</code></div><div><strong>Notices/ethereumjs-tx/src/params.ts</strong><code>406ea50cf5b7cced0f8d0b4ba225df46876519bf152df449f136978ba8d968f8</code></div><div><strong>Notices/ethereumjs-tx/src/transactionFactory.ts</strong><code>627a35f80cb1b7c84a8e172a4a9d4a2c99bcf84e7e376386d475c8979298d7ed</code></div><div><strong>Notices/ethereumjs-tx/src/types.ts</strong><code>0c6aac790d57b9f98e63f19050b0b9bc78dafad5d25abb38cc9a543f4ff14a6c</code></div><div><strong>Notices/ethereumjs-tx/src/util/access.ts</strong><code>e14d0668c25ccd5a248348a93e1287c889ad7083237de7d8c23c87714697583e</code></div><div><strong>Notices/ethereumjs-tx/src/util/general.ts</strong><code>190b912fb5d2cec8ec06bb62a4a38514e712f67e6fc76003ae3d5d2f86b169b9</code></div><div><strong>Notices/ethereumjs-tx/src/util/index.ts</strong><code>452e0f6f6ad8d3730a6c8774953bc257862d6dc333630e1d807fc9003703a129</code></div><div><strong>Notices/ethereumjs-tx/src/util/internal.ts</strong><code>ec0ce7757a7d8dfcb819a68f4c6fb59d7a506742ff8b7c7cdea36499d83e645d</code></div><div><strong>Notices/ethereumjs-tx/src/util/intrinsic.ts</strong><code>d3199dfd9dc610f2db79442ba531f3ee7a870a75f010c969051b540375b932f6</code></div><div><strong>Notices/ethereumjs-util/LICENSE</strong><code>1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5</code></div><div><strong>Notices/ethereumjs-util/src/account.ts</strong><code>17e561f14fd064468f4cbb6c43e5660a90ee3d7f05c42f6e8b8ef57687fff6ef</code></div><div><strong>Notices/ethereumjs-util/src/address.ts</strong><code>1303c7078b7176f8eb0d57830cda32f11c81544d6760993494cd9d0e64c50b76</code></div><div><strong>Notices/ethereumjs-util/src/authorization.ts</strong><code>fca73c126e4b1cbac9318241202a980d46cf3a69c3574e74c9365b75580ba244</code></div><div><strong>Notices/ethereumjs-util/src/bal/compareStorageSlotKeys.ts</strong><code>e0fb41c90983076a3e3865ac6cf4c10d9d4900e586d6c88dbb06463ea80398a2</code></div><div><strong>Notices/ethereumjs-util/src/bal/index.ts</strong><code>4d53636d2ec3bd2aef72fc034bf0ec62ab9f11725eada4226c061f0d81687528</code></div><div><strong>Notices/ethereumjs-util/src/bal/validation.ts</strong><code>9e22f3aae1b4089faf2467685519245bac48a6069db2e8ee7cb7652f3f60ab74</code></div><div><strong>Notices/ethereumjs-util/src/binaryTree.ts</strong><code>721c9bea56c8fbbdd33f1fbafe655b495df1bfeb343a86ef4d05b1acc55f5463</code></div><div><strong>Notices/ethereumjs-util/src/blobs.ts</strong><code>ba80e333af3811896abb226d9f0eb686875ef63371585a08066f2be3fdd37acf</code></div><div><strong>Notices/ethereumjs-util/src/bytes.ts</strong><code>318dac2ccc0831a38f9d6db7213e6dc2fe37ca48a8f64643459b77761b803358</code></div><div><strong>Notices/ethereumjs-util/src/constants.ts</strong><code>c0111f14e51d66b9a01e56699373806d628ec6b29291801a62a185cd2c0a5d5d</code></div><div><strong>Notices/ethereumjs-util/src/db.ts</strong><code>1228e5691e35d985cfb8e1571783af4ed7853d6e0d6bad9c5a0aa71fc6fb8705</code></div><div><strong>Notices/ethereumjs-util/src/env.ts</strong><code>6f571940e2766692b8daf57e9bcc2937361c27bbc1e804893618f56ceac72a3c</code></div><div><strong>Notices/ethereumjs-util/src/errors.ts</strong><code>89f4430107f206c55620a38f46aae966bb27b501128badc83753cde3bf311f08</code></div><div><strong>Notices/ethereumjs-util/src/helpers.ts</strong><code>afa8258baa51f4745d793d45732fbaf8b7e7a19b15a10a0c7626fdad31109262</code></div><div><strong>Notices/ethereumjs-util/src/index.ts</strong><code>954d54f9a57d220df9e3f985d6128577f6655756daa660d1b14c4ee674926287</code></div><div><strong>Notices/ethereumjs-util/src/internal.ts</strong><code>9fe0a77d8c5ca22e1712ad81308bdbc9a28f9341df96f72317cedbc30c45bbeb</code></div><div><strong>Notices/ethereumjs-util/src/kzg.ts</strong><code>689f85ef42be1762eb25b83ecb0925c54386b834f85781692d36b87e58f178e1</code></div><div><strong>Notices/ethereumjs-util/src/lock.ts</strong><code>dab359952f91868c89b842230f2f68807000721a31bc7e2961ba01a8a2952a65</code></div><div><strong>Notices/ethereumjs-util/src/mapDB.ts</strong><code>ec8ca08b559e193a2cb89e2bde1db37ca1c674ef4e7755023ccc3f64b865159d</code></div><div><strong>Notices/ethereumjs-util/src/provider.ts</strong><code>8bb316e4e2c07fc2eb86cc9000f5e6f24c794ad42ba5b8e8d6c51878cec0ecf0</code></div><div><strong>Notices/ethereumjs-util/src/request.ts</strong><code>2df9eba968c30984c768e74436ef4670124553783f3b983045b97251b03028d4</code></div><div><strong>Notices/ethereumjs-util/src/signature.ts</strong><code>b5657f910e92682106fc18f9a61f5894b4d3546c41ebd5891978e728ea45100f</code></div><div><strong>Notices/ethereumjs-util/src/tasks.ts</strong><code>923593fef524bc935c5130e0205d6e68c8471536f38e17859e6f1188c5f9a4d5</code></div><div><strong>Notices/ethereumjs-util/src/types.ts</strong><code>f7b773081e1714e1a60cf0baa7a51a92976db943dfe8eb2bdd2f09c1795f710e</code></div><div><strong>Notices/ethereumjs-util/src/units.ts</strong><code>e128202dddc74bd478ed213e130410fd80115b54f0f2ecf7e5e4a9b1b539ea03</code></div><div><strong>Notices/ethereumjs-util/src/withdrawal.ts</strong><code>a49b2f3370887519a02a37cc27b66831cd421e0277b7681837b8227b596c7128</code></div><div><strong>START-HERE.txt</strong><code>d66b7bcaf877325271042b25d63f72274dbbb19a755884eac1abd7a018c7582b</code></div><div><strong>index.html</strong><code>57c26448f294000f273c8aee9030cf02a4f19453d2f9c8a43b82faf840cffd45</code></div><div><strong>release/expert.html</strong><code>ec89ae0c790ccd025b1f032a5b9c34da37f8959149b5017ef8ed7e0a1bbaeeba</code></div><div><strong>release/recovery-card.html</strong><code>aa234f0e24a29d1ba6695ab37e2341f985cafadedf8609213c948cc4e999c59e</code></div><div><strong>release/wallet-record.html</strong><code>2980fd288a832e50c197f5add786713cf7d81a7d01af72031a0c3e65244ccce6</code></div><div><strong>release/watch-only.html</strong><code>97e3a744db636f81219d915aff7d2718984e6d9cbb5ede4468a1ca14f6bc59ff</code></div><div><strong>release/workbench.html</strong><code>c3292cc470b9d7c9cadc2f97a4ec8ce59b2de2404d2df5c6e3e5f29bb7d313a6</code></div></div></details>
+</div></details><details id="files-B2"><summary><span class="edition B2"><b>B2</b> Classic</span><small>Classic.zip · 1.24 MB</small></summary>
+<div class="panel"><div class="hashbox"><strong>SHA-256 · Classic.zip · 1,242,490 bytes</strong><code>a85cf93c399c826f51349bfb94c5f3d23397f5d6dd989983d54547a612545143</code>
+<strong>Windows PowerShell</strong><code>Get-FileHash .\Classic.zip -Algorithm SHA256</code></div>
+<div class="row links">
+<a class="control primary" href="B2/Classic.zip" download><svg class="ico " aria-hidden="true"><use href="#download"/></svg>Save Classic.zip</a>
+<a class="control textlink offline" href="B2/index.html"><svg class="ico " aria-hidden="true"><use href="#arrow"/></svg>Open B2 Classic</a>
+<a class="control textlink offline" href="B2/SHA256SUMS" download>Collection folder checksums</a>
+<a class="control textlink offline" href="B2/START-HERE.txt">First steps</a>
+<a class="control textlink offline" href="B2/EXPERIMENTAL.txt">Experimental notice</a>
+<a class="control textlink " href="#file-guide">Inside the ZIP</a></div><details><summary>Inspect all 83 file checksums</summary><div class="filelist" tabindex="0" role="region" aria-label="B2 file checksums"><div><strong>EXPERIMENTAL.txt</strong><code>f9c3d50b70599955a1421e75e561946307c6bdef1a2de78145eae488a3bc1455</code></div><div><strong>Notices/NOTICES.txt</strong><code>49ff166112506d1745fabca8941e4817e9f139f03d564cb0aa48aaab28c31290</code></div><div><strong>Notices/ethereumjs-common/LICENSE</strong><code>2a50d5b85df79a0ad844670b1c93fbbbfa2d243e23109ab04c3b273950efa329</code></div><div><strong>Notices/ethereumjs-common/src/chains.ts</strong><code>b0f42bdcf20ad561b3cdfb3b6b0918ea266aa6bf2df12acf58ced63a812875dd</code></div><div><strong>Notices/ethereumjs-common/src/common.ts</strong><code>06fb8333be8f9993c9d52a60d68d1541c932b61f629c4fc6f240be0e02459b81</code></div><div><strong>Notices/ethereumjs-common/src/constructors.ts</strong><code>066016417b5838eec806e50e1a096b83d16da6179038ce1e114a5dd39dd55d05</code></div><div><strong>Notices/ethereumjs-common/src/crc.ts</strong><code>091e1226b53db2ecd21d509964f10cb5c62eeef960026dc8465057ad047740da</code></div><div><strong>Notices/ethereumjs-common/src/eips.ts</strong><code>05bf0bd974eb9525c8415273ad9b6a2211e8b60eec5c15b55189db071462f4fe</code></div><div><strong>Notices/ethereumjs-common/src/enums.ts</strong><code>d7854a091de79da490cac8f10deb5a7d05a9c8027558b18efbd9541556007d8a</code></div><div><strong>Notices/ethereumjs-common/src/gethGenesis.ts</strong><code>844a479f521bbab3cae9907b89a5a7306068744c4a1e74a443ca8bee83885e05</code></div><div><strong>Notices/ethereumjs-common/src/hardforks.ts</strong><code>055d1bbc3812d951fe3c2f187a1c04ef89a8013be4e9625008c88be5ccc4ba20</code></div><div><strong>Notices/ethereumjs-common/src/index.ts</strong><code>1312233d9c2e918f537f459fea2c5b6e0e89318680c3efb47fc7aaff4509b500</code></div><div><strong>Notices/ethereumjs-common/src/interfaces.ts</strong><code>1444013233d4a929053fac0cf40a6ade4d3b87d173687ae26cb25f3ab0a9a5b4</code></div><div><strong>Notices/ethereumjs-common/src/types.ts</strong><code>7c675e77cd25a6d70af6f582b429118543dcaa27148cc7893c4369c9363c607a</code></div><div><strong>Notices/ethereumjs-common/src/utils.ts</strong><code>a934328e89b6e0bbe6e67a6627bfcc28fdba208fbe2104e4ea3a93eefee02381</code></div><div><strong>Notices/ethereumjs-rlp/LICENSE</strong><code>fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85</code></div><div><strong>Notices/ethereumjs-rlp/errors.ts</strong><code>1b75f8fbd001ca2dcc0b5c863a5e7f6cdfa9951a739e5ad17b6f3b446151f1eb</code></div><div><strong>Notices/ethereumjs-rlp/index.ts</strong><code>45a711dde0c4f05678fdb60ecedca20c5ae800e56a1da2375e15d4483d7ef128</code></div><div><strong>Notices/ethereumjs-tx/LICENSE</strong><code>fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85</code></div><div><strong>Notices/ethereumjs-tx/src/1559/constructors.ts</strong><code>925b197593260dc4c26cec67e1a2144d424c1c9c8bb76991dcb81faf56986251</code></div><div><strong>Notices/ethereumjs-tx/src/1559/index.ts</strong><code>79887c22b2f60619eaedeea5788fbdb05881431249c433b2b1a4e71d0108f0b6</code></div><div><strong>Notices/ethereumjs-tx/src/1559/tx.ts</strong><code>909b9745888c352ead18c757ec3f65c61142d402bdcc09afacdd3f3e9be0e1ea</code></div><div><strong>Notices/ethereumjs-tx/src/2930/constructors.ts</strong><code>66cd314d97077eb6251ce12d50f7c7b4737d3cc8c6f0e54f7e67b9bccb8cf7c6</code></div><div><strong>Notices/ethereumjs-tx/src/2930/index.ts</strong><code>cdadb869d490ff58e27b636a584fd744843f0b4cc722ce4a749e87f0deb224ee</code></div><div><strong>Notices/ethereumjs-tx/src/2930/tx.ts</strong><code>07e044b46a9f00932d64df8395ce3efc1b17d3d27fff21d60d95991785d8f948</code></div><div><strong>Notices/ethereumjs-tx/src/4844/constructors.ts</strong><code>5e2c5b08b93ce4fe3b83c0eb589c97eb95e9a7acc7d685e63d54f5e6a027ab58</code></div><div><strong>Notices/ethereumjs-tx/src/4844/index.ts</strong><code>0c6c93f57e8bd28b05fea7706b8cc206c8eeed1a7d6e3f5241c75de93e8358a4</code></div><div><strong>Notices/ethereumjs-tx/src/4844/tx.ts</strong><code>0126f8b6e60ddd76df94139ec6886aaa47b51f3a5f5de383d52e5cd180a73671</code></div><div><strong>Notices/ethereumjs-tx/src/7702/constructors.ts</strong><code>08d915ba3dc1b63ca7b0e27799cc758b61290a04ae1292269f454c0ffca718ee</code></div><div><strong>Notices/ethereumjs-tx/src/7702/index.ts</strong><code>f1812ff59036323a52c90820c2da94c81b78b68358d68940a5531b05ecabf956</code></div><div><strong>Notices/ethereumjs-tx/src/7702/tx.ts</strong><code>fbd26a50b2f67f6335852c85add09edf6dc9c66314b1ee3d60900e523d9d86aa</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip1559.ts</strong><code>f15471e774c62b47cd71056439b9714ce295c87c208264367c8e14b44ec8828f</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip2718.ts</strong><code>6845676545c94b2f55cd61f97a2b431523af75d285aabd9066a3a225ac8c5a7f</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip2930.ts</strong><code>4abe24772d1ec4fdf49b8720e08dd74bf60b2029993db8b374ebc65243fcaf71</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip7702.ts</strong><code>5cf42138a3a12e33faba5b8c2f5aa22d22d0cd3a223eaaa448613d00d5fe930d</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/legacy.ts</strong><code>35def2bba0fdc947bd7ae0954163d2e8fa32f6f2e5bf463ca9e1516e977f59dc</code></div><div><strong>Notices/ethereumjs-tx/src/constants.ts</strong><code>47946d32ba8317e3297dde662e22bb0185127184600574a2e227775fe7134b17</code></div><div><strong>Notices/ethereumjs-tx/src/index.ts</strong><code>9b304be9364b7f57591d0f2984c8aa036d0f40d1303155757edaf83fb1b5c4a2</code></div><div><strong>Notices/ethereumjs-tx/src/legacy/constructors.ts</strong><code>cbb4c0c52cfc233346795f70590a8ac8726e0aa137ca3f42b1fafa6a4605a81b</code></div><div><strong>Notices/ethereumjs-tx/src/legacy/index.ts</strong><code>57e1938f5501b59a53baf391f8292fff6e429313a72d6e0135254266ea9e3cc8</code></div><div><strong>Notices/ethereumjs-tx/src/legacy/tx.ts</strong><code>3facb04b2a8083ee9d401ffdc222d524600e66fed3195ca54da4a7e3ffd0fb1e</code></div><div><strong>Notices/ethereumjs-tx/src/params.ts</strong><code>406ea50cf5b7cced0f8d0b4ba225df46876519bf152df449f136978ba8d968f8</code></div><div><strong>Notices/ethereumjs-tx/src/transactionFactory.ts</strong><code>627a35f80cb1b7c84a8e172a4a9d4a2c99bcf84e7e376386d475c8979298d7ed</code></div><div><strong>Notices/ethereumjs-tx/src/types.ts</strong><code>0c6aac790d57b9f98e63f19050b0b9bc78dafad5d25abb38cc9a543f4ff14a6c</code></div><div><strong>Notices/ethereumjs-tx/src/util/access.ts</strong><code>e14d0668c25ccd5a248348a93e1287c889ad7083237de7d8c23c87714697583e</code></div><div><strong>Notices/ethereumjs-tx/src/util/general.ts</strong><code>190b912fb5d2cec8ec06bb62a4a38514e712f67e6fc76003ae3d5d2f86b169b9</code></div><div><strong>Notices/ethereumjs-tx/src/util/index.ts</strong><code>452e0f6f6ad8d3730a6c8774953bc257862d6dc333630e1d807fc9003703a129</code></div><div><strong>Notices/ethereumjs-tx/src/util/internal.ts</strong><code>ec0ce7757a7d8dfcb819a68f4c6fb59d7a506742ff8b7c7cdea36499d83e645d</code></div><div><strong>Notices/ethereumjs-tx/src/util/intrinsic.ts</strong><code>d3199dfd9dc610f2db79442ba531f3ee7a870a75f010c969051b540375b932f6</code></div><div><strong>Notices/ethereumjs-util/LICENSE</strong><code>1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5</code></div><div><strong>Notices/ethereumjs-util/src/account.ts</strong><code>17e561f14fd064468f4cbb6c43e5660a90ee3d7f05c42f6e8b8ef57687fff6ef</code></div><div><strong>Notices/ethereumjs-util/src/address.ts</strong><code>1303c7078b7176f8eb0d57830cda32f11c81544d6760993494cd9d0e64c50b76</code></div><div><strong>Notices/ethereumjs-util/src/authorization.ts</strong><code>fca73c126e4b1cbac9318241202a980d46cf3a69c3574e74c9365b75580ba244</code></div><div><strong>Notices/ethereumjs-util/src/bal/compareStorageSlotKeys.ts</strong><code>e0fb41c90983076a3e3865ac6cf4c10d9d4900e586d6c88dbb06463ea80398a2</code></div><div><strong>Notices/ethereumjs-util/src/bal/index.ts</strong><code>4d53636d2ec3bd2aef72fc034bf0ec62ab9f11725eada4226c061f0d81687528</code></div><div><strong>Notices/ethereumjs-util/src/bal/validation.ts</strong><code>9e22f3aae1b4089faf2467685519245bac48a6069db2e8ee7cb7652f3f60ab74</code></div><div><strong>Notices/ethereumjs-util/src/binaryTree.ts</strong><code>721c9bea56c8fbbdd33f1fbafe655b495df1bfeb343a86ef4d05b1acc55f5463</code></div><div><strong>Notices/ethereumjs-util/src/blobs.ts</strong><code>ba80e333af3811896abb226d9f0eb686875ef63371585a08066f2be3fdd37acf</code></div><div><strong>Notices/ethereumjs-util/src/bytes.ts</strong><code>318dac2ccc0831a38f9d6db7213e6dc2fe37ca48a8f64643459b77761b803358</code></div><div><strong>Notices/ethereumjs-util/src/constants.ts</strong><code>c0111f14e51d66b9a01e56699373806d628ec6b29291801a62a185cd2c0a5d5d</code></div><div><strong>Notices/ethereumjs-util/src/db.ts</strong><code>1228e5691e35d985cfb8e1571783af4ed7853d6e0d6bad9c5a0aa71fc6fb8705</code></div><div><strong>Notices/ethereumjs-util/src/env.ts</strong><code>6f571940e2766692b8daf57e9bcc2937361c27bbc1e804893618f56ceac72a3c</code></div><div><strong>Notices/ethereumjs-util/src/errors.ts</strong><code>89f4430107f206c55620a38f46aae966bb27b501128badc83753cde3bf311f08</code></div><div><strong>Notices/ethereumjs-util/src/helpers.ts</strong><code>afa8258baa51f4745d793d45732fbaf8b7e7a19b15a10a0c7626fdad31109262</code></div><div><strong>Notices/ethereumjs-util/src/index.ts</strong><code>954d54f9a57d220df9e3f985d6128577f6655756daa660d1b14c4ee674926287</code></div><div><strong>Notices/ethereumjs-util/src/internal.ts</strong><code>9fe0a77d8c5ca22e1712ad81308bdbc9a28f9341df96f72317cedbc30c45bbeb</code></div><div><strong>Notices/ethereumjs-util/src/kzg.ts</strong><code>689f85ef42be1762eb25b83ecb0925c54386b834f85781692d36b87e58f178e1</code></div><div><strong>Notices/ethereumjs-util/src/lock.ts</strong><code>dab359952f91868c89b842230f2f68807000721a31bc7e2961ba01a8a2952a65</code></div><div><strong>Notices/ethereumjs-util/src/mapDB.ts</strong><code>ec8ca08b559e193a2cb89e2bde1db37ca1c674ef4e7755023ccc3f64b865159d</code></div><div><strong>Notices/ethereumjs-util/src/provider.ts</strong><code>8bb316e4e2c07fc2eb86cc9000f5e6f24c794ad42ba5b8e8d6c51878cec0ecf0</code></div><div><strong>Notices/ethereumjs-util/src/request.ts</strong><code>2df9eba968c30984c768e74436ef4670124553783f3b983045b97251b03028d4</code></div><div><strong>Notices/ethereumjs-util/src/signature.ts</strong><code>b5657f910e92682106fc18f9a61f5894b4d3546c41ebd5891978e728ea45100f</code></div><div><strong>Notices/ethereumjs-util/src/tasks.ts</strong><code>923593fef524bc935c5130e0205d6e68c8471536f38e17859e6f1188c5f9a4d5</code></div><div><strong>Notices/ethereumjs-util/src/types.ts</strong><code>f7b773081e1714e1a60cf0baa7a51a92976db943dfe8eb2bdd2f09c1795f710e</code></div><div><strong>Notices/ethereumjs-util/src/units.ts</strong><code>e128202dddc74bd478ed213e130410fd80115b54f0f2ecf7e5e4a9b1b539ea03</code></div><div><strong>Notices/ethereumjs-util/src/withdrawal.ts</strong><code>a49b2f3370887519a02a37cc27b66831cd421e0277b7681837b8227b596c7128</code></div><div><strong>START-HERE.txt</strong><code>5388fe46e425a79bf0493d483d72f9840b275afd84d2a7e60314fbe2b9ed3c6e</code></div><div><strong>index.html</strong><code>756ee03b7c46cf244ce37467aacb928f87fbb63812278f29e096131f010a1205</code></div><div><strong>release/expert.html</strong><code>75c3effc40bafadef28550903f96e99abfa8a22cea3300b1f7141153a3a47a41</code></div><div><strong>release/recovery-card.html</strong><code>84debf2fcfe251a682ce52fdf7e4e7b5f53402c3352f4dedbd1ebf6fea727a16</code></div><div><strong>release/wallet-record.html</strong><code>80c4d68d28de243ce3ec54af1423ecdc773877ce619b1683001a4940c5286579</code></div><div><strong>release/watch-only.html</strong><code>ddad91ce53fb9024596df3a4136f873400c5f366780bc49dbed5f722f5e914eb</code></div><div><strong>release/workbench.html</strong><code>2e7eda3376774030da0f22ee81654a08edb4b1294e2ab8d561afc82352af118c</code></div></div></details>
+</div></details><details id="files-B4"><summary><span class="edition B4"><b>B4</b> Pro</span><small>Pro.zip · 1.26 MB</small></summary>
+<div class="panel"><div class="hashbox"><strong>SHA-256 · Pro.zip · 1,261,372 bytes</strong><code>5f0a2b285d78ac9636cdde157ef087c28ceb85df6076fef29796f8420e8b08de</code>
+<strong>Windows PowerShell</strong><code>Get-FileHash .\Pro.zip -Algorithm SHA256</code></div>
+<div class="row links">
+<a class="control primary" href="B4/Pro.zip" download><svg class="ico " aria-hidden="true"><use href="#download"/></svg>Save Pro.zip</a>
+<a class="control textlink offline" href="B4/index.html"><svg class="ico " aria-hidden="true"><use href="#arrow"/></svg>Open B4 Pro</a>
+<a class="control textlink offline" href="B4/SHA256SUMS" download>Collection folder checksums</a>
+<a class="control textlink offline" href="B4/START-HERE.txt">First steps</a>
+<a class="control textlink offline" href="B4/EXPERIMENTAL.txt">Experimental notice</a>
+<a class="control textlink " href="#file-guide">Inside the ZIP</a></div><details><summary>Inspect all 83 file checksums</summary><div class="filelist" tabindex="0" role="region" aria-label="B4 file checksums"><div><strong>EXPERIMENTAL.txt</strong><code>8c488216894c0560e91472af17bb4d784044ecf33d10af326fc3c63a2cda3a40</code></div><div><strong>Notices/NOTICES.txt</strong><code>49ff166112506d1745fabca8941e4817e9f139f03d564cb0aa48aaab28c31290</code></div><div><strong>Notices/ethereumjs-common/LICENSE</strong><code>2a50d5b85df79a0ad844670b1c93fbbbfa2d243e23109ab04c3b273950efa329</code></div><div><strong>Notices/ethereumjs-common/src/chains.ts</strong><code>b0f42bdcf20ad561b3cdfb3b6b0918ea266aa6bf2df12acf58ced63a812875dd</code></div><div><strong>Notices/ethereumjs-common/src/common.ts</strong><code>06fb8333be8f9993c9d52a60d68d1541c932b61f629c4fc6f240be0e02459b81</code></div><div><strong>Notices/ethereumjs-common/src/constructors.ts</strong><code>066016417b5838eec806e50e1a096b83d16da6179038ce1e114a5dd39dd55d05</code></div><div><strong>Notices/ethereumjs-common/src/crc.ts</strong><code>091e1226b53db2ecd21d509964f10cb5c62eeef960026dc8465057ad047740da</code></div><div><strong>Notices/ethereumjs-common/src/eips.ts</strong><code>05bf0bd974eb9525c8415273ad9b6a2211e8b60eec5c15b55189db071462f4fe</code></div><div><strong>Notices/ethereumjs-common/src/enums.ts</strong><code>d7854a091de79da490cac8f10deb5a7d05a9c8027558b18efbd9541556007d8a</code></div><div><strong>Notices/ethereumjs-common/src/gethGenesis.ts</strong><code>844a479f521bbab3cae9907b89a5a7306068744c4a1e74a443ca8bee83885e05</code></div><div><strong>Notices/ethereumjs-common/src/hardforks.ts</strong><code>055d1bbc3812d951fe3c2f187a1c04ef89a8013be4e9625008c88be5ccc4ba20</code></div><div><strong>Notices/ethereumjs-common/src/index.ts</strong><code>1312233d9c2e918f537f459fea2c5b6e0e89318680c3efb47fc7aaff4509b500</code></div><div><strong>Notices/ethereumjs-common/src/interfaces.ts</strong><code>1444013233d4a929053fac0cf40a6ade4d3b87d173687ae26cb25f3ab0a9a5b4</code></div><div><strong>Notices/ethereumjs-common/src/types.ts</strong><code>7c675e77cd25a6d70af6f582b429118543dcaa27148cc7893c4369c9363c607a</code></div><div><strong>Notices/ethereumjs-common/src/utils.ts</strong><code>a934328e89b6e0bbe6e67a6627bfcc28fdba208fbe2104e4ea3a93eefee02381</code></div><div><strong>Notices/ethereumjs-rlp/LICENSE</strong><code>fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85</code></div><div><strong>Notices/ethereumjs-rlp/errors.ts</strong><code>1b75f8fbd001ca2dcc0b5c863a5e7f6cdfa9951a739e5ad17b6f3b446151f1eb</code></div><div><strong>Notices/ethereumjs-rlp/index.ts</strong><code>45a711dde0c4f05678fdb60ecedca20c5ae800e56a1da2375e15d4483d7ef128</code></div><div><strong>Notices/ethereumjs-tx/LICENSE</strong><code>fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85</code></div><div><strong>Notices/ethereumjs-tx/src/1559/constructors.ts</strong><code>925b197593260dc4c26cec67e1a2144d424c1c9c8bb76991dcb81faf56986251</code></div><div><strong>Notices/ethereumjs-tx/src/1559/index.ts</strong><code>79887c22b2f60619eaedeea5788fbdb05881431249c433b2b1a4e71d0108f0b6</code></div><div><strong>Notices/ethereumjs-tx/src/1559/tx.ts</strong><code>909b9745888c352ead18c757ec3f65c61142d402bdcc09afacdd3f3e9be0e1ea</code></div><div><strong>Notices/ethereumjs-tx/src/2930/constructors.ts</strong><code>66cd314d97077eb6251ce12d50f7c7b4737d3cc8c6f0e54f7e67b9bccb8cf7c6</code></div><div><strong>Notices/ethereumjs-tx/src/2930/index.ts</strong><code>cdadb869d490ff58e27b636a584fd744843f0b4cc722ce4a749e87f0deb224ee</code></div><div><strong>Notices/ethereumjs-tx/src/2930/tx.ts</strong><code>07e044b46a9f00932d64df8395ce3efc1b17d3d27fff21d60d95991785d8f948</code></div><div><strong>Notices/ethereumjs-tx/src/4844/constructors.ts</strong><code>5e2c5b08b93ce4fe3b83c0eb589c97eb95e9a7acc7d685e63d54f5e6a027ab58</code></div><div><strong>Notices/ethereumjs-tx/src/4844/index.ts</strong><code>0c6c93f57e8bd28b05fea7706b8cc206c8eeed1a7d6e3f5241c75de93e8358a4</code></div><div><strong>Notices/ethereumjs-tx/src/4844/tx.ts</strong><code>0126f8b6e60ddd76df94139ec6886aaa47b51f3a5f5de383d52e5cd180a73671</code></div><div><strong>Notices/ethereumjs-tx/src/7702/constructors.ts</strong><code>08d915ba3dc1b63ca7b0e27799cc758b61290a04ae1292269f454c0ffca718ee</code></div><div><strong>Notices/ethereumjs-tx/src/7702/index.ts</strong><code>f1812ff59036323a52c90820c2da94c81b78b68358d68940a5531b05ecabf956</code></div><div><strong>Notices/ethereumjs-tx/src/7702/tx.ts</strong><code>fbd26a50b2f67f6335852c85add09edf6dc9c66314b1ee3d60900e523d9d86aa</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip1559.ts</strong><code>f15471e774c62b47cd71056439b9714ce295c87c208264367c8e14b44ec8828f</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip2718.ts</strong><code>6845676545c94b2f55cd61f97a2b431523af75d285aabd9066a3a225ac8c5a7f</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip2930.ts</strong><code>4abe24772d1ec4fdf49b8720e08dd74bf60b2029993db8b374ebc65243fcaf71</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/eip7702.ts</strong><code>5cf42138a3a12e33faba5b8c2f5aa22d22d0cd3a223eaaa448613d00d5fe930d</code></div><div><strong>Notices/ethereumjs-tx/src/capabilities/legacy.ts</strong><code>35def2bba0fdc947bd7ae0954163d2e8fa32f6f2e5bf463ca9e1516e977f59dc</code></div><div><strong>Notices/ethereumjs-tx/src/constants.ts</strong><code>47946d32ba8317e3297dde662e22bb0185127184600574a2e227775fe7134b17</code></div><div><strong>Notices/ethereumjs-tx/src/index.ts</strong><code>9b304be9364b7f57591d0f2984c8aa036d0f40d1303155757edaf83fb1b5c4a2</code></div><div><strong>Notices/ethereumjs-tx/src/legacy/constructors.ts</strong><code>cbb4c0c52cfc233346795f70590a8ac8726e0aa137ca3f42b1fafa6a4605a81b</code></div><div><strong>Notices/ethereumjs-tx/src/legacy/index.ts</strong><code>57e1938f5501b59a53baf391f8292fff6e429313a72d6e0135254266ea9e3cc8</code></div><div><strong>Notices/ethereumjs-tx/src/legacy/tx.ts</strong><code>3facb04b2a8083ee9d401ffdc222d524600e66fed3195ca54da4a7e3ffd0fb1e</code></div><div><strong>Notices/ethereumjs-tx/src/params.ts</strong><code>406ea50cf5b7cced0f8d0b4ba225df46876519bf152df449f136978ba8d968f8</code></div><div><strong>Notices/ethereumjs-tx/src/transactionFactory.ts</strong><code>627a35f80cb1b7c84a8e172a4a9d4a2c99bcf84e7e376386d475c8979298d7ed</code></div><div><strong>Notices/ethereumjs-tx/src/types.ts</strong><code>0c6aac790d57b9f98e63f19050b0b9bc78dafad5d25abb38cc9a543f4ff14a6c</code></div><div><strong>Notices/ethereumjs-tx/src/util/access.ts</strong><code>e14d0668c25ccd5a248348a93e1287c889ad7083237de7d8c23c87714697583e</code></div><div><strong>Notices/ethereumjs-tx/src/util/general.ts</strong><code>190b912fb5d2cec8ec06bb62a4a38514e712f67e6fc76003ae3d5d2f86b169b9</code></div><div><strong>Notices/ethereumjs-tx/src/util/index.ts</strong><code>452e0f6f6ad8d3730a6c8774953bc257862d6dc333630e1d807fc9003703a129</code></div><div><strong>Notices/ethereumjs-tx/src/util/internal.ts</strong><code>ec0ce7757a7d8dfcb819a68f4c6fb59d7a506742ff8b7c7cdea36499d83e645d</code></div><div><strong>Notices/ethereumjs-tx/src/util/intrinsic.ts</strong><code>d3199dfd9dc610f2db79442ba531f3ee7a870a75f010c969051b540375b932f6</code></div><div><strong>Notices/ethereumjs-util/LICENSE</strong><code>1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5</code></div><div><strong>Notices/ethereumjs-util/src/account.ts</strong><code>17e561f14fd064468f4cbb6c43e5660a90ee3d7f05c42f6e8b8ef57687fff6ef</code></div><div><strong>Notices/ethereumjs-util/src/address.ts</strong><code>1303c7078b7176f8eb0d57830cda32f11c81544d6760993494cd9d0e64c50b76</code></div><div><strong>Notices/ethereumjs-util/src/authorization.ts</strong><code>fca73c126e4b1cbac9318241202a980d46cf3a69c3574e74c9365b75580ba244</code></div><div><strong>Notices/ethereumjs-util/src/bal/compareStorageSlotKeys.ts</strong><code>e0fb41c90983076a3e3865ac6cf4c10d9d4900e586d6c88dbb06463ea80398a2</code></div><div><strong>Notices/ethereumjs-util/src/bal/index.ts</strong><code>4d53636d2ec3bd2aef72fc034bf0ec62ab9f11725eada4226c061f0d81687528</code></div><div><strong>Notices/ethereumjs-util/src/bal/validation.ts</strong><code>9e22f3aae1b4089faf2467685519245bac48a6069db2e8ee7cb7652f3f60ab74</code></div><div><strong>Notices/ethereumjs-util/src/binaryTree.ts</strong><code>721c9bea56c8fbbdd33f1fbafe655b495df1bfeb343a86ef4d05b1acc55f5463</code></div><div><strong>Notices/ethereumjs-util/src/blobs.ts</strong><code>ba80e333af3811896abb226d9f0eb686875ef63371585a08066f2be3fdd37acf</code></div><div><strong>Notices/ethereumjs-util/src/bytes.ts</strong><code>318dac2ccc0831a38f9d6db7213e6dc2fe37ca48a8f64643459b77761b803358</code></div><div><strong>Notices/ethereumjs-util/src/constants.ts</strong><code>c0111f14e51d66b9a01e56699373806d628ec6b29291801a62a185cd2c0a5d5d</code></div><div><strong>Notices/ethereumjs-util/src/db.ts</strong><code>1228e5691e35d985cfb8e1571783af4ed7853d6e0d6bad9c5a0aa71fc6fb8705</code></div><div><strong>Notices/ethereumjs-util/src/env.ts</strong><code>6f571940e2766692b8daf57e9bcc2937361c27bbc1e804893618f56ceac72a3c</code></div><div><strong>Notices/ethereumjs-util/src/errors.ts</strong><code>89f4430107f206c55620a38f46aae966bb27b501128badc83753cde3bf311f08</code></div><div><strong>Notices/ethereumjs-util/src/helpers.ts</strong><code>afa8258baa51f4745d793d45732fbaf8b7e7a19b15a10a0c7626fdad31109262</code></div><div><strong>Notices/ethereumjs-util/src/index.ts</strong><code>954d54f9a57d220df9e3f985d6128577f6655756daa660d1b14c4ee674926287</code></div><div><strong>Notices/ethereumjs-util/src/internal.ts</strong><code>9fe0a77d8c5ca22e1712ad81308bdbc9a28f9341df96f72317cedbc30c45bbeb</code></div><div><strong>Notices/ethereumjs-util/src/kzg.ts</strong><code>689f85ef42be1762eb25b83ecb0925c54386b834f85781692d36b87e58f178e1</code></div><div><strong>Notices/ethereumjs-util/src/lock.ts</strong><code>dab359952f91868c89b842230f2f68807000721a31bc7e2961ba01a8a2952a65</code></div><div><strong>Notices/ethereumjs-util/src/mapDB.ts</strong><code>ec8ca08b559e193a2cb89e2bde1db37ca1c674ef4e7755023ccc3f64b865159d</code></div><div><strong>Notices/ethereumjs-util/src/provider.ts</strong><code>8bb316e4e2c07fc2eb86cc9000f5e6f24c794ad42ba5b8e8d6c51878cec0ecf0</code></div><div><strong>Notices/ethereumjs-util/src/request.ts</strong><code>2df9eba968c30984c768e74436ef4670124553783f3b983045b97251b03028d4</code></div><div><strong>Notices/ethereumjs-util/src/signature.ts</strong><code>b5657f910e92682106fc18f9a61f5894b4d3546c41ebd5891978e728ea45100f</code></div><div><strong>Notices/ethereumjs-util/src/tasks.ts</strong><code>923593fef524bc935c5130e0205d6e68c8471536f38e17859e6f1188c5f9a4d5</code></div><div><strong>Notices/ethereumjs-util/src/types.ts</strong><code>f7b773081e1714e1a60cf0baa7a51a92976db943dfe8eb2bdd2f09c1795f710e</code></div><div><strong>Notices/ethereumjs-util/src/units.ts</strong><code>e128202dddc74bd478ed213e130410fd80115b54f0f2ecf7e5e4a9b1b539ea03</code></div><div><strong>Notices/ethereumjs-util/src/withdrawal.ts</strong><code>a49b2f3370887519a02a37cc27b66831cd421e0277b7681837b8227b596c7128</code></div><div><strong>START-HERE.txt</strong><code>f1042fdd15eb5386831d0c39059460e96b6ae4249ab9f481238ee646348e7102</code></div><div><strong>index.html</strong><code>16b67bae4f03076de90c00884ebd0f54e8254e1af4730f9f27065516ac1b7a16</code></div><div><strong>release/expert.html</strong><code>5141f4a39cb880914310e80c6b6fb4e1de09e3bb8e5f309cb587ce83d0c8cc50</code></div><div><strong>release/recovery-card.html</strong><code>d1a3aec38a9e39b8982124b02c435c55bcb361dd388d04a62572d3827ee2387d</code></div><div><strong>release/wallet-record.html</strong><code>30dec374334f77e7c3f56993d26578c00aa61b75e878878beb81581758d6f64f</code></div><div><strong>release/watch-only.html</strong><code>5451cf05a53aeec248a584daff99a31e60454b1bfeda20bbed519176d3de38cf</code></div><div><strong>release/workbench.html</strong><code>ff6237350e3c3036de9d052e811f9717bf996f9c488a251e74f4be85d991de14</code></div></div></details>
+</div></details></div>
+</section>
+</main>
+<footer class="wrap sep row">
+<span>Seed Shifter · 2.5.0 PC · R3.1 · Design 1 · Experimental</span>
+<span class="offline">Offline collection</span>
+<a class="control textlink " href="#top"><svg class="ico " aria-hidden="true"><use href="#jump"/></svg>Back to top</a>
+</footer>
+<script>
+"use strict";
+const cards = [...document.querySelectorAll(".editions article")];
+function useExtractedEditions() {
+  document.documentElement.dataset.mode = "local";
+  for (const card of cards) {
+    const link = card.querySelector(".main-link");
+    link.href = "./" + link.dataset.folder + "/index.html";
+    link.querySelector("span").textContent = "Open " + link.dataset.name + " tools";
+    link.querySelector("use").setAttribute("href", "#arrow");
+  }
+}
+if (location.protocol === "file:") useExtractedEditions();
+
+// Preview details on hover. Keep them open on tap or keyboard activation.
+let pinned = null;
+function showDetails(active) {
+  for (const card of cards) {
+    card.classList.toggle("expanded", card === active);
+    card.querySelector(".facts").hidden = card !== active;
+    card.querySelector(".more").setAttribute("aria-expanded", String(card === active));
+  }
+}
+function dismissDetails() {
+  pinned = null;
+  showDetails(null);
+}
+for (const card of cards) {
+  const more = card.querySelector(".more");
+  const art = card.querySelector(".art");
+  for (const target of [more, art]) {
+    let preview;
+    target.addEventListener("pointerenter", event => {
+      if (event.pointerType === "mouse" && !pinned)
+        preview=setTimeout(()=>{if (!pinned && target.matches(":hover")) showDetails(card)},450);
+    });
+    for(const type of ["pointerleave","click","pointerdown"]) target.addEventListener(type,()=>clearTimeout(preview));
+    target.addEventListener("click", () => {
+      pinned = card.classList.contains("expanded") ? null : card;
+      showDetails(pinned);
+    });
+  }
+  card.addEventListener("pointerleave", event => {
+    if (event.pointerType === "mouse" && !pinned) showDetails(null);
+  });
+  card.querySelector(".actions").addEventListener("pointerenter", event => {
+    if (event.pointerType === "mouse" && !pinned) showDetails(null);
+  });
+  card.querySelector(".facts").addEventListener("click", dismissDetails);
+}
+document.addEventListener("click", event => {
+  if (!event.target.closest(".art, .more, .facts")) dismissDetails();
+});
+document.addEventListener("focusin", event => {
+  if (pinned && !pinned.contains(event.target)) dismissDetails();
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") dismissDetails();
+});
+// The public reference accepts no text. All words are included in this page.
+// The reference has no path to the wallet, split, shift or restore controls.
+function shareWordBrowser(words, search) {
+    const make = (tag, text) => {
+        const element = document.createElement(tag);
+        if (text !== undefined) element.textContent = text;
+        return element;
+    };
+    const panel = make("div");
+    panel.className = "share-reference";
+    const guide = make("p");
+    guide.append(make("strong", "SLIP39 · Trezor backup shares"), make("br"),
+        "A share can contain 20 or 33 words. This list only checks spelling. It cannot verify a share or restore a Trezor wallet. Never enter real backup words here.");
+    const controls = make("div");
+    controls.className = "share-controls";
+    function field(label, node) {
+        const wrap = make("label", label);
+        node.autocomplete = "off";
+        wrap.append(node);
+        controls.append(wrap);
+    }
+    const base = make("select");
+    base.add(new Option("1–1024", "1", true, true));
+    base.add(new Option("0–1023", "0"));
+    field("Numbering", base);
+    const jump = make("select");
+    jump.add(new Option("Choose", "", true, true));
+    jump.options[0].disabled = true;
+    words.forEach((word, i) => {
+        if (!i || words[i-1][0] !== word[0]) jump.add(new Option(word[0].toUpperCase(), String(i)));
+    });
+    field("Jump to letter", jump);
+    const query = search ? make("input") : null;
+    if (query) {
+        query.type = "text";
+        query.addEventListener("input", () => { if (!/^([a-zA-Z]{0,8}|[0-9]{1,4})$/.test(query.value)) query.value = ""; });
+        query.spellcheck = false;
+        query.autocapitalize = "off";
+        query.setAttribute("autocorrect", "off");
+        query.placeholder = "e.g. acad";
+        query.translate = false;
+        field("Prefix or number", query);
+    }
+    const status = make("p");
+    status.setAttribute("role","status");
+    const list = make("ol");
+    list.className = "share-words";
+    list.tabIndex = 0;
+    list.translate = false;
+    list.setAttribute("aria-label","SLIP39 English words");
+    const foot = make("p","Numbers are positions in this list. A Trezor backup uses the words in their original order. Use the device’s backup check for a real backup.");
+    foot.className = "share-foot";
+    panel.append(guide, controls, status, list, foot);
+    function draw() {
+        const key = query ? query.value.trim().toLowerCase() : "";
+        const numeric = /^[0-9]{1,4}$/.test(key);
+        const start = Number(base.value);
+        const rows = document.createDocumentFragment();
+        words.forEach((word,i) => {
+            if (numeric ? Number(key) !== i+start : !word.startsWith(key)) return;
+            const li = make("li");
+            li.value = i+start;
+            li.append(make("span",String(i+start)), " ", word);
+            rows.append(li);
+        });
+        list.replaceChildren(rows);
+        list.scrollTop = 0;
+        const count = list.children.length;
+        list.hidden = !count;
+        status.textContent = count ? (key ? count+" of 1,024 words" : "All 1,024 words") :
+            "No matching SLIP39 word. Check the spelling or numbering.";
+    }
+    function reset() {
+        if (query) query.value = "";
+        jump.value = "";
+        draw();
+    }
+    if (query) query.oninput = draw;
+    base.onchange = draw;
+    jump.onchange = () => {
+        const index = Number(jump.value);
+        reset();
+        list.scrollTop = list.children[index].getBoundingClientRect().top - list.getBoundingClientRect().top + list.scrollTop - 5;
+    };
+    return {panel, reset};
+}
+function attachWordLists(host, bip, words, search) {
+    const picker = document.createElement("div");
+    picker.className = "reference-picker";
+    picker.setAttribute("role","group");
+    picker.setAttribute("aria-label","English word list");
+    const slip = shareWordBrowser(words,search);
+    const choices = ["BIP39 · 2,048", "SLIP39 · 1,024"].map((name,idx) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = name;
+        button.setAttribute("aria-pressed",String(!idx));
+        button.onclick = () => {
+            if (button.getAttribute("aria-pressed") === "true") return;
+            for (const item of choices) item.setAttribute("aria-pressed",String(item===button));
+            bip.hidden = idx===1;
+            slip.panel.hidden = idx===0;
+            if (idx===1) {
+                const field = bip.querySelector("input");
+                if (field) {field.value="";field.dispatchEvent(new Event("input"));}
+                slip.reset();
+            } else if (search) slip.reset();
+        };
+        picker.append(button);
+        return button;
+    });
+    slip.panel.hidden = true;
+    host.prepend(picker);
+    host.append(slip.panel);
+}
+
+const wordPanel = document.getElementById("word-list");
+const wordHost = wordPanel.querySelector(".panel");
+const originalList = document.createElement("div");
+originalList.className = "bip-reference";
+originalList.append(...wordHost.childNodes);
+wordHost.append(originalList);
+attachWordLists(wordHost, originalList, "academic acid acne acquire acrobat activity actress adapt adequate adjust admit adorn adult advance advocate afraid again agency agree aide aircraft airline airport ajar alarm album alcohol alien alive alpha already alto aluminum always amazing ambition amount amuse analysis anatomy ancestor ancient angel angry animal answer antenna anxiety apart aquatic arcade arena argue armed artist artwork aspect auction august aunt average aviation avoid award away axis axle beam beard beaver become bedroom behavior being believe belong benefit best beyond bike biology birthday bishop black blanket blessing blimp blind blue body bolt boring born both boundary bracelet branch brave breathe briefing broken brother browser bucket budget building bulb bulge bumpy bundle burden burning busy buyer cage calcium camera campus canyon capacity capital capture carbon cards careful cargo carpet carve category cause ceiling center ceramic champion change charity check chemical chest chew chubby cinema civil class clay cleanup client climate clinic clock clogs closet clothes club cluster coal coastal coding column company corner costume counter course cover cowboy cradle craft crazy credit cricket criminal crisis critical crowd crucial crunch crush crystal cubic cultural curious curly custody cylinder daisy damage dance darkness database daughter deadline deal debris debut decent decision declare decorate decrease deliver demand density deny depart depend depict deploy describe desert desire desktop destroy detailed detect device devote diagnose dictate diet dilemma diminish dining diploma disaster discuss disease dish dismiss display distance dive divorce document domain domestic dominant dough downtown dragon dramatic dream dress drift drink drove drug dryer duckling duke duration dwarf dynamic early earth easel easy echo eclipse ecology edge editor educate either elbow elder election elegant element elephant elevator elite else email emerald emission emperor emphasis employer empty ending endless endorse enemy energy enforce engage enjoy enlarge entrance envelope envy epidemic episode equation equip eraser erode escape estate estimate evaluate evening evidence evil evoke exact example exceed exchange exclude excuse execute exercise exhaust exotic expand expect explain express extend extra eyebrow facility fact failure faint fake false family famous fancy fangs fantasy fatal fatigue favorite fawn fiber fiction filter finance findings finger firefly firm fiscal fishing fitness flame flash flavor flea flexible flip float floral fluff focus forbid force forecast forget formal fortune forward founder fraction fragment frequent freshman friar fridge friendly frost froth frozen fumes funding furl fused galaxy game garbage garden garlic gasoline gather general genius genre genuine geology gesture glad glance glasses glen glimpse goat golden graduate grant grasp gravity gray greatest grief grill grin grocery gross group grownup grumpy guard guest guilt guitar gums hairy hamster hand hanger harvest have havoc hawk hazard headset health hearing heat helpful herald herd hesitate hobo holiday holy home hormone hospital hour huge human humidity hunting husband hush husky hybrid idea identify idle image impact imply improve impulse include income increase index indicate industry infant inform inherit injury inmate insect inside install intend intimate invasion involve iris island isolate item ivory jacket jerky jewelry join judicial juice jump junction junior junk jury justice kernel keyboard kidney kind kitchen knife knit laden ladle ladybug lair lamp language large laser laundry lawsuit leader leaf learn leaves lecture legal legend legs lend length level liberty library license lift likely lilac lily lips liquid listen literary living lizard loan lobe location losing loud loyalty luck lunar lunch lungs luxury lying lyrics machine magazine maiden mailman main makeup making mama manager mandate mansion manual marathon march market marvel mason material math maximum mayor meaning medal medical member memory mental merchant merit method metric midst mild military mineral minister miracle mixed mixture mobile modern modify moisture moment morning mortgage mother mountain mouse move much mule multiple muscle museum music mustang nail national necklace negative nervous network news nuclear numb numerous nylon oasis obesity object observe obtain ocean often olympic omit oral orange orbit order ordinary organize ounce oven overall owner paces pacific package paid painting pajamas pancake pants papa paper parcel parking party patent patrol payment payroll peaceful peanut peasant pecan penalty pencil percent perfect permit petition phantom pharmacy photo phrase physics pickup picture piece pile pink pipeline pistol pitch plains plan plastic platform playoff pleasure plot plunge practice prayer preach predator pregnant premium prepare presence prevent priest primary priority prisoner privacy prize problem process profile program promise prospect provide prune public pulse pumps punish puny pupal purchase purple python quantity quarter quick quiet race racism radar railroad rainbow raisin random ranked rapids raspy reaction realize rebound rebuild recall receiver recover regret regular reject relate remember remind remove render repair repeat replace require rescue research resident response result retailer retreat reunion revenue review reward rhyme rhythm rich rival river robin rocky romantic romp roster round royal ruin ruler rumor sack safari salary salon salt satisfy satoshi saver says scandal scared scatter scene scholar science scout scramble screw script scroll seafood season secret security segment senior shadow shaft shame shaped sharp shelter sheriff short should shrimp sidewalk silent silver similar simple single sister skin skunk slap slavery sled slice slim slow slush smart smear smell smirk smith smoking smug snake snapshot sniff society software soldier solution soul source space spark speak species spelling spend spew spider spill spine spirit spit spray sprinkle square squeeze stadium staff standard starting station stay steady step stick stilt story strategy strike style subject submit sugar suitable sunlight superior surface surprise survive sweater swimming swing switch symbolic sympathy syndrome system tackle tactics tadpole talent task taste taught taxi teacher teammate teaspoon temple tenant tendency tension terminal testify texture thank that theater theory therapy thorn threaten thumb thunder ticket tidy timber timely ting tofu together tolerate total toxic tracks traffic training transfer trash traveler treat trend trial tricycle trip triumph trouble true trust twice twin type typical ugly ultimate umbrella uncover undergo unfair unfold unhappy union universe unkind unknown unusual unwrap upgrade upstairs username usher usual valid valuable vampire vanish various vegan velvet venture verdict verify very veteran vexed victim video view vintage violence viral visitor visual vitamins vocal voice volume voter voting walnut warmth warn watch wavy wealthy weapon webcam welcome welfare western width wildlife window wine wireless wisdom withdraw wits wolf woman work worthy wrap wrist writing wrote year yelp yield yoga zero".split(" "), false);
+
+function prepareWordList() {
+  const box = document.getElementById("english-words");
+  const base = document.getElementById("numbering");
+  const initial = document.getElementById("initial");
+  const words = box.textContent.trim().split("\n");
+  const list = document.createElement("ol");
+  const numbers = [];
+  for (const [index, word] of words.entries()) {
+    if (index === 0 || word[0] !== words[index - 1][0]) {
+      initial.add(new Option(word[0].toUpperCase(), String(index)));
+    }
+    const item = document.createElement("li");
+    const number = document.createElement("span");
+    numbers.push(number);
+    item.append(number, " " + word);
+    list.append(item);
+  }
+  function renumber() {
+    const start = Number(base.value);
+    list.start = start;
+    numbers.forEach((label, index) => { label.textContent = String(index + start); });
+  }
+  base.addEventListener("change", renumber);
+  initial.addEventListener("change", () => {
+    const target = list.children[Number(initial.value)];
+    box.scrollTop += target.getBoundingClientRect().top - box.getBoundingClientRect().top - 6;
+    initial.value = "";
+  });
+  renumber();
+  box.replaceChildren(list);
+  wordPanel.querySelector(".word-controls").hidden = false;
+}
+wordPanel.addEventListener("toggle", () => {
+  if (wordPanel.open && !originalList.querySelector("ol")) prepareWordList();
+});
+function revealSection() {
+  const section = document.getElementById(location.hash.slice(1));
+  if (section instanceof HTMLDetailsElement) {
+    section.open = true;
+    section.querySelector("summary").focus({preventScroll:true});
+    section.scrollIntoView({block:"start"});
+  }
+}
+for (const link of document.querySelectorAll('a[href^="#"]')) {
+  link.addEventListener("click", () => {
+    if (location.hash === link.hash) revealSection();
+  });
+}
+window.addEventListener("hashchange", revealSection);
+revealSection();
+</script>
+</body></html>

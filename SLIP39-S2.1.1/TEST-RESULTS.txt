@@ -1,0 +1,237 @@
+Seed Shifter · S2.1.1 · focused developer results
+B2 Classic, B3 Lite and B4 Pro · Expert and Workbench
+Base S2.1 commit 86426915aa75ebcfe89a1a29e12a7d6ddc0cc989
+The exact tested ZIPs are identified in downloads/SHA256SUMS.txt.
+
+Linux x86_64 · Chromium 153.0.8010.12 headless · Playwright 1.63.0 · Node 24.22.3
+Offline isolated browser sessions. Only disposable and public examples.
+No real backups, connected devices, signing, funds or broadcasts.
+
+Copy words and Copy numbers
+The buttons are in Legacy tools. Both require confirmation. Copy numbers
+requires a numbering range. Counts below refer to paste comparisons, not
+unique features. Each comparison checked actual pasted text, not just a
+success message. These are browser clipboard tests, not a Windows system test.
+
+Local file matrix · 432/432 automatic paste comparisons passed
+3 editions x 2 interfaces x 3 packaging layouts x 2 word lists x 3 operations
+x 2 numbering ranges x 2 buttons. The layouts were standalone ZIPs, all three
+editions and the full collection. The operations were Restore, Disguise and
+unshifted conversion. The test used the first and last words of each list
+and a shift of one for wraparound. It checked the pasted text against expected
+words or space-separated indices, with 1-based and 0-based numbering.
+
+Additional checks
+- 36/36 pastes matched the displayed SLIP39 demo words or numbers with
+  a failed share check. The warning remained visible during confirmation.
+- 2/2 manual copies passed on B4 Expert at a 390-pixel viewport.
+- 48/48 pastes matched on an offline HTTPS fixture using the full collection
+  HTML. Each edition, interface, list and button passed with clipboard-write
+  allowed (24) and denied (24 via manual selection and Ctrl+C). No site was
+  deployed and no request was sent to an external host.
+- 12/12 simulated clipboard cases passed for conversion, cancellation,
+  denied access, stale responses, input validation and masking. Six standalone
+  Legacy checks passed, including shift reversal, word lookup and text QR.
+
+Other copy controls · full collection
+Copy rolls has separate handlers. All six interfaces were tested with permission
+granted and with automatic clipboard access unavailable. For BIP39 the manual
+field selects the digits. For SLIP39 the tester selected the displayed grouped
+digits, so the manual result includes spaces. Automatic copies use digits only.
+- BIP39 physical first and second entries, hybrid first and second entries,
+  and digital dice. 30/30 automatic and 30/30 manual pastes matched.
+- SLIP39 physical, hybrid and digital dice. 18/18 automatic and 18/18 manual
+  pastes matched.
+
+Package integrity
+All five ZIPs matched their checksums. All 771 ZIP entries matched the
+tested folders. The 11 internal manifests verified. Both bundles include
+exact copies of the standalone ZIPs. The separate Ethereum Broadcaster is
+unchanged and its hash-copy button is outside this test.
+
+Limits
+No native Windows, Brave, Firefox or physical-device validation is claimed.
+These focused checks do not constitute a security audit or approval for funds.
+Historical reports apply only to the builds they identify.
+
+Local matrix by layout
+PASS individual B4 expert 24 verified pastes
+PASS individual B4 workbench 24 verified pastes
+PASS individual B3 expert 24 verified pastes
+PASS individual B3 workbench 24 verified pastes
+PASS individual B2 expert 24 verified pastes
+PASS individual B2 workbench 24 verified pastes
+PASS all B4 expert 24 verified pastes
+PASS all B4 workbench 24 verified pastes
+PASS all B3 expert 24 verified pastes
+PASS all B3 workbench 24 verified pastes
+PASS all B2 expert 24 verified pastes
+PASS all B2 workbench 24 verified pastes
+PASS complete B4 expert 24 verified pastes
+PASS complete B4 workbench 24 verified pastes
+PASS complete B3 expert 24 verified pastes
+PASS complete B3 workbench 24 verified pastes
+PASS complete B2 expert 24 verified pastes
+PASS complete B2 workbench 24 verified pastes
+
+SLIP39 demo
+PASS complete B4 expert SLIP39 demo warning · both buttons paste back
+PASS complete B4 workbench SLIP39 demo warning · both buttons paste back
+PASS complete B3 expert SLIP39 demo warning · both buttons paste back
+PASS complete B3 workbench SLIP39 demo warning · both buttons paste back
+PASS complete B2 expert SLIP39 demo warning · both buttons paste back
+PASS complete B2 workbench SLIP39 demo warning · both buttons paste back
+PASS all B4 expert SLIP39 demo warning · both buttons paste back
+PASS all B4 workbench SLIP39 demo warning · both buttons paste back
+PASS all B3 expert SLIP39 demo warning · both buttons paste back
+PASS all B3 workbench SLIP39 demo warning · both buttons paste back
+PASS all B2 expert SLIP39 demo warning · both buttons paste back
+PASS all B2 workbench SLIP39 demo warning · both buttons paste back
+PASS individual B4 expert SLIP39 demo warning · both buttons paste back
+PASS individual B4 workbench SLIP39 demo warning · both buttons paste back
+PASS individual B3 expert SLIP39 demo warning · both buttons paste back
+PASS individual B3 workbench SLIP39 demo warning · both buttons paste back
+PASS individual B2 expert SLIP39 demo warning · both buttons paste back
+PASS individual B2 workbench SLIP39 demo warning · both buttons paste back
+
+Manual selection
+words manual Ctrl+C and Ctrl+V passed at 390px
+numbers manual Ctrl+C and Ctrl+V passed at 390px
+
+HTTPS fixture
+PASS B2 expert automatic 4 HTTPS fixture pastes
+PASS B2 workbench automatic 4 HTTPS fixture pastes
+PASS B3 expert automatic 4 HTTPS fixture pastes
+PASS B3 workbench automatic 4 HTTPS fixture pastes
+PASS B4 expert automatic 4 HTTPS fixture pastes
+PASS B4 workbench automatic 4 HTTPS fixture pastes
+PASS B2 expert denied+manual 4 HTTPS fixture pastes
+PASS B2 workbench denied+manual 4 HTTPS fixture pastes
+PASS B3 expert denied+manual 4 HTTPS fixture pastes
+PASS B3 workbench denied+manual 4 HTTPS fixture pastes
+PASS B4 expert denied+manual 4 HTTPS fixture pastes
+PASS B4 workbench denied+manual 4 HTTPS fixture pastes
+
+Simulated clipboard and Legacy regression
+B4 expert BIP39 copy & conversion OK
+B4 expert SLIP39 copy & conversion OK
+B4 workbench BIP39 copy & conversion OK
+B4 workbench SLIP39 copy & conversion OK
+B3 expert BIP39 copy & conversion OK
+B3 expert SLIP39 copy & conversion OK
+B3 workbench BIP39 copy & conversion OK
+B3 workbench SLIP39 copy & conversion OK
+B2 expert BIP39 copy & conversion OK
+B2 expert SLIP39 copy & conversion OK
+B2 workbench BIP39 copy & conversion OK
+B2 workbench SLIP39 copy & conversion OK
+B3 expert legacy OK
+B3 workbench legacy OK
+B2 expert legacy OK
+B2 workbench legacy OK
+B4 expert legacy OK
+B4 workbench legacy OK
+
+BIP39 dice · clipboard-write granted
+PASS B4 expert physical first automatic Ctrl+V exact
+PASS B4 expert physical second automatic Ctrl+V exact
+PASS B4 expert digital digital automatic Ctrl+V exact
+PASS B4 expert hybrid first automatic Ctrl+V exact
+PASS B4 expert hybrid second automatic Ctrl+V exact
+PASS B4 workbench physical first automatic Ctrl+V exact
+PASS B4 workbench physical second automatic Ctrl+V exact
+PASS B4 workbench digital digital automatic Ctrl+V exact
+PASS B4 workbench hybrid first automatic Ctrl+V exact
+PASS B4 workbench hybrid second automatic Ctrl+V exact
+PASS B2 expert physical first automatic Ctrl+V exact
+PASS B2 expert physical second automatic Ctrl+V exact
+PASS B2 expert digital digital automatic Ctrl+V exact
+PASS B2 expert hybrid first automatic Ctrl+V exact
+PASS B2 expert hybrid second automatic Ctrl+V exact
+PASS B2 workbench physical first automatic Ctrl+V exact
+PASS B2 workbench physical second automatic Ctrl+V exact
+PASS B2 workbench digital digital automatic Ctrl+V exact
+PASS B2 workbench hybrid first automatic Ctrl+V exact
+PASS B2 workbench hybrid second automatic Ctrl+V exact
+PASS B3 expert physical first automatic Ctrl+V exact
+PASS B3 expert physical second automatic Ctrl+V exact
+PASS B3 expert digital digital automatic Ctrl+V exact
+PASS B3 expert hybrid first automatic Ctrl+V exact
+PASS B3 expert hybrid second automatic Ctrl+V exact
+PASS B3 workbench physical first automatic Ctrl+V exact
+PASS B3 workbench physical second automatic Ctrl+V exact
+PASS B3 workbench digital digital automatic Ctrl+V exact
+PASS B3 workbench hybrid first automatic Ctrl+V exact
+PASS B3 workbench hybrid second automatic Ctrl+V exact
+
+BIP39 dice · manual
+PASS B4 expert physical first manual Ctrl+C Ctrl+V exact
+PASS B4 expert physical second manual Ctrl+C Ctrl+V exact
+PASS B4 expert digital digital manual Ctrl+C Ctrl+V exact
+PASS B4 expert hybrid first manual Ctrl+C Ctrl+V exact
+PASS B4 expert hybrid second manual Ctrl+C Ctrl+V exact
+PASS B4 workbench physical first manual Ctrl+C Ctrl+V exact
+PASS B4 workbench physical second manual Ctrl+C Ctrl+V exact
+PASS B4 workbench digital digital manual Ctrl+C Ctrl+V exact
+PASS B4 workbench hybrid first manual Ctrl+C Ctrl+V exact
+PASS B4 workbench hybrid second manual Ctrl+C Ctrl+V exact
+PASS B2 expert physical first manual Ctrl+C Ctrl+V exact
+PASS B2 expert physical second manual Ctrl+C Ctrl+V exact
+PASS B2 expert digital digital manual Ctrl+C Ctrl+V exact
+PASS B2 expert hybrid first manual Ctrl+C Ctrl+V exact
+PASS B2 expert hybrid second manual Ctrl+C Ctrl+V exact
+PASS B2 workbench physical first manual Ctrl+C Ctrl+V exact
+PASS B2 workbench physical second manual Ctrl+C Ctrl+V exact
+PASS B2 workbench digital digital manual Ctrl+C Ctrl+V exact
+PASS B2 workbench hybrid first manual Ctrl+C Ctrl+V exact
+PASS B2 workbench hybrid second manual Ctrl+C Ctrl+V exact
+PASS B3 expert physical first manual Ctrl+C Ctrl+V exact
+PASS B3 expert physical second manual Ctrl+C Ctrl+V exact
+PASS B3 expert digital digital manual Ctrl+C Ctrl+V exact
+PASS B3 expert hybrid first manual Ctrl+C Ctrl+V exact
+PASS B3 expert hybrid second manual Ctrl+C Ctrl+V exact
+PASS B3 workbench physical first manual Ctrl+C Ctrl+V exact
+PASS B3 workbench physical second manual Ctrl+C Ctrl+V exact
+PASS B3 workbench digital digital manual Ctrl+C Ctrl+V exact
+PASS B3 workbench hybrid first manual Ctrl+C Ctrl+V exact
+PASS B3 workbench hybrid second manual Ctrl+C Ctrl+V exact
+
+SLIP39 dice · clipboard-write granted
+B2 expert physical automatic OK
+B2 expert digital automatic OK
+B2 expert hybrid automatic OK
+B2 workbench physical automatic OK
+B2 workbench digital automatic OK
+B2 workbench hybrid automatic OK
+B3 expert physical automatic OK
+B3 expert digital automatic OK
+B3 expert hybrid automatic OK
+B3 workbench physical automatic OK
+B3 workbench digital automatic OK
+B3 workbench hybrid automatic OK
+B4 expert physical automatic OK
+B4 expert digital automatic OK
+B4 expert hybrid automatic OK
+B4 workbench physical automatic OK
+B4 workbench digital automatic OK
+B4 workbench hybrid automatic OK
+
+SLIP39 dice · manual
+B2 expert physical manual, grouped digits OK
+B2 expert digital manual, grouped digits OK
+B2 expert hybrid manual, grouped digits OK
+B2 workbench physical manual, grouped digits OK
+B2 workbench digital manual, grouped digits OK
+B2 workbench hybrid manual, grouped digits OK
+B3 expert physical manual, grouped digits OK
+B3 expert digital manual, grouped digits OK
+B3 expert hybrid manual, grouped digits OK
+B3 workbench physical manual, grouped digits OK
+B3 workbench digital manual, grouped digits OK
+B3 workbench hybrid manual, grouped digits OK
+B4 expert physical manual, grouped digits OK
+B4 expert digital manual, grouped digits OK
+B4 expert hybrid manual, grouped digits OK
+B4 workbench physical manual, grouped digits OK
+B4 workbench digital manual, grouped digits OK
+B4 workbench hybrid manual, grouped digits OK
