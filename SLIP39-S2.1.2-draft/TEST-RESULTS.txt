@@ -1,0 +1,63 @@
+Seed Shifter | SLIP39 S2.1.2 draft | test results | 22 December 2026
+B2 Classic, B3 Lite and B4 Pro, Expert and Workbench
+
+These are automated tests by the author of this draft. They are not an outside
+audit and not an approval for real funds. Only public vectors and disposable
+examples were used. No transaction was sent and no live service was contacted.
+
+Linux x86_64. Chromium 158 for the full set. Firefox 162 and WebKitGTK
+(Safari 60.5 engine) for the main steps.
+
+NEW IN THIS DRAFT: CHECKS FOR EACH AUDIT FINDING
+899 of 899 passed on this draft. The same script was run on the S2.1.1 pages.
+Each finding it can test showed up there as failed checks.
+F-01 question before unsaved work is lost            132
+F-02 check of the written copy                       228
+F-03 dice count advice, "add one more roll"           14
+F-04 address comparison                              114
+F-05 text files with a byte order mark                24
+F-06 wording for short dice records                    9
+F-07 restore BIP39 from dice in every edition         25
+F-08 confirmed copy of SLIP39 rolls                   42
+F-09 capital letters in words and shares              48
+F-10 spaces around a pasted public key                54
+F-11 three-minute share timer                         36
+F-12 Wallet Lab warning and contrast                  28
+F-13 keystore files                                   60
+F-14 version labels and printed record                85
+F-15 is the rebuild script. It gives the same ZIPs each time.
+
+EARLIER BEHAVIOR, REPEATED ON THIS DRAFT
+Address calculation against an independent program    420 of 420 cases
+Dice to words against an independent program          134 of 134 runs
+Random wallets from the page, checked outside it     190 of 190
+SLIP39 sets recovered in Python (Trezor library)     108 of 108 sets
+SLIP39 public vectors, replays and restores          121 per page, all as
+                                                     expected (note 1)
+BIP39 public vectors typed into the page             48 of 48 per page
+Restore from saved dice rolls, B4 Expert             59 of 59
+Broken random source: same outcome as S2.1.1         462 of 462 cases
+Public key and descriptor addresses                  1,944 of 1,944
+Clipboard, real pastes, Legacy tools                 1,152 of 1,152
+Clipboard, real pastes, dice rolls                   168 of 168
+QR import: same outcome as S2.1.1                    168 of 168 (note 2)
+QR export read by a separate decoder                 48 of 48
+Offline signing against an independent library       54 of 54 (note 3)
+Simulated Keystone signatures                        28 of 28
+Firefox and WebKit, main steps                       13 of 13 per run, 12 runs
+Screen widths 320, 390, 768 and 1280                 208 of 208 views, no
+                                                     overflow or missing label
+Text contrast                                        5,478 texts, none too low
+Printed cards on A4 and US Letter                    one page each
+Pages with a network request on opening              0 of 57
+
+NOTES
+1. One share with iteration exponent 7 is refused with a clear message. The
+   pages support 0 to 6, as before.
+2. Six of 28 test images are not read: very large, inverted or rotated by a
+   photo tag. The page then says to type the words. Unchanged from S2.1.1.
+3. B2 and B4. Workbench has only the Sepolia forms, so it has fewer cases.
+
+NOT TESTED
+Windows, macOS, iPhone, Android, physical hardware wallets, live broadcast,
+screen reader software and printing on paper.

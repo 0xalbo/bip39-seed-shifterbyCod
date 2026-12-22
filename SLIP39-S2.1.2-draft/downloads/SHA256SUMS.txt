@@ -1,0 +1,5 @@
+f4cc49604e24145681d00df0e4a658e4e7998626888c59ec740483631e61ed27  Seed-Shifter-B2-Classic-R3.1-D1-SLIP39-S2.1.2-draft.zip
+87d3b6428aa14f6437df7bb7809a3227f7e899cc1cc9a92fc0a57195d29b30f1  Seed-Shifter-B3-Lite-R3.1-D1-SLIP39-S2.1.2-draft.zip
+ddb403272f8dec6aa06d5bdc178db7c34040a6700372381fb1394ff568607e78  Seed-Shifter-B4-Pro-R3.1-D1-SLIP39-S2.1.2-draft.zip
+c5f839edbfccf405c0d0f07725a60ad75dddb6d42df4cc16c9155acddfe501a3  Seed-Shifter-R3.1-D1-SLIP39-S2.1.2-draft-All.zip
+ef0ba0ec3ce1b577487584e17de8be49203ce5d0583e4d47ef7703eba522f9cf  Seed-Shifter-R3.1-D1-SLIP39-S2.1.2-draft-Collection.zip
