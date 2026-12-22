@@ -9,7 +9,7 @@ Linux x86_64. Chromium 158 for the full set. Firefox 162 and WebKitGTK
 (Safari 60.5 engine) for the main steps.
 
 NEW IN THIS DRAFT: CHECKS FOR EACH AUDIT FINDING
-899 of 899 passed on this draft. The same script was run on the S2.1.1 pages.
+909 of 909 passed on this draft. The same script was run on the S2.1.1 pages.
 Each finding it can test showed up there as failed checks.
 F-01 question before unsaved work is lost            132
 F-02 check of the written copy                       228
@@ -22,10 +22,19 @@ F-08 confirmed copy of SLIP39 rolls                   42
 F-09 capital letters in words and shares              48
 F-10 spaces around a pasted public key                54
 F-11 three-minute share timer                         36
-F-12 Wallet Lab warning and contrast                  28
+F-12 Wallet Lab warning and contrast                  38
 F-13 keystore files                                   60
 F-14 version labels and printed record                85
-F-15 is the rebuild script. It gives the same ZIPs each time.
+F-15 is solved in part. A script rebuilds the ZIPs, but the original source is
+still missing.
+
+SECOND REVIEW OF THE DRAFT'S OWN CHANGES
+241 of 241 passed: pages inside both collections, browser Back pressed twice,
+leaving after Back, split shares, idle hiding with an open question and places
+where no question should appear. The review found that the first upload of this
+draft had softened the Wallet Lab warning. The strict warning is back. Checks
+of the core wallet functions were repeated after this correction. Totals below
+that were not repeated come from the first upload, which differs only in text.
 
 EARLIER BEHAVIOR, REPEATED ON THIS DRAFT
 Address calculation against an independent program    420 of 420 cases

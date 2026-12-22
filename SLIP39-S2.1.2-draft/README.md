@@ -1,6 +1,6 @@
 # Seed Shifter · S2.1.2 draft
 
-**Experimental offline practice only.** This draft fixes the findings of the S2.1.1 audit. It has had no outside security audit. Never enter real recovery words, shares or private keys. Never fund a wallet made here. S2.1.1 and all older versions are unchanged.
+**Experimental offline practice only.** This draft fixes 14 findings of the S2.1.1 audit and part of F-15. It has had no outside security audit. Never enter real recovery words, shares or private keys. Never fund a wallet made here. S2.1.1 and all older versions are unchanged.
 
 ## Downloads
 

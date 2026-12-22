@@ -4,8 +4,8 @@ Offline recovery practice with disposable public examples only
 Unsigned. Verify the ZIP digest against an independently trusted record.
 This cannot authenticate the publisher. Never use live recovery words,
 private keys or personal wallet data. Do not sign or connect devices.
-Wallet Lab has had no outside security audit. Use throwaway test
-accounts only. Never use it with real funds.
+Wallet Lab is present in Pro. Leave it closed, including on Sepolia.
+Do not unlock accounts, prepare transfers, sign or broadcast anything.
 Hardware tests used simulations only. Physical devices are unverified.
 
 1. Extract the whole ZIP into a new local folder outside cloud sync.

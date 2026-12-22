@@ -5,8 +5,8 @@ RULES
 - Use throwaway examples only. Never enter real recovery words, shares or
   private keys. Never fund a wallet made here.
 - Work on a disconnected computer, in a browser without extensions or sync.
-- Wallet Lab has had no outside security audit. Use throwaway test accounts
-  only. Do not sign or connect devices on mainnet.
+- Leave Wallet Lab closed, including Sepolia. It has had no outside security
+  audit. Do not sign or connect devices.
 
 OPEN IT
 1. Extract the whole ZIP into a new folder outside cloud sync.
@@ -26,8 +26,9 @@ DICE
 Rolls only: the complete record in the same order restores the wallet.
 Hybrid or "added device randomness": rolls alone can never restore it.
 Expert suggests 53, 65, 78, 91 or 102 rolls for 12, 15, 18, 21 or 24 words.
-Workbench uses 55, 67, 80, 92 or 105. If a record is rejected, keep every roll
-and add one more. Restore records with Restore BIP39 words > Dice rolls.
+If Expert rejects a record, keep every roll and add one more. Workbench uses
+55, 67, 80, 92 or 105 rolls. A rejected batch there starts again (very rare).
+Restore records with Restore BIP39 words > Dice rolls.
 SLIP39 dice need 50 rolls for 20 words or 100 for 33 words. A replay also needs
 the same share layout and passphrase. The conversion works only in Seed Shifter.
 

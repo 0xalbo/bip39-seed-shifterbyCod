@@ -205,16 +205,16 @@ function needsDevice(method,bits,count) {''')
 def wallet_lab(p, page):
     """F-12 one clear warning. F-13 more keystore files and clearer errors."""
     known = [
-        ("Wallet Lab is outside this exercise. Do not sign or connect devices.", "Wallet Lab is experimental and has had no outside security audit. Use throwaway test accounts only. Do not sign or connect devices on mainnet."),
-        ("Outside this exercise, including Sepolia. Do not sign or connect devices.", "Signing tools with no outside security audit. Throwaway test accounts only."),
+        ("Wallet Lab is outside this exercise. Do not sign or connect devices.", "Wallet Lab is experimental and has had no outside security audit. Do not sign or connect devices."),
+        ("Outside this exercise, including Sepolia. Do not sign or connect devices.", "Signing tools with no outside security audit. Do not sign or connect devices."),
         ("Sepolia \\xB7 Outside this exercise. Hardware tests used simulations only.", "Sepolia test network. Hardware tests used simulations only."),
-        ("Outside this exercise. Hardware tests used simulations only.", "Signing tools with no outside security audit. Hardware tests used simulations only. Throwaway test accounts only."),
+        ("Outside this exercise. Hardware tests used simulations only.", "Signing tools with no outside security audit. Leave closed. Hardware tests used simulations only."),
         ("Device connection outside this exercise", "Device connection \\xB7 experimental"),
         ("Hardware signing outside this exercise", "Hardware signing \\xB7 experimental"),
         ("Sepolia example outside this exercise", "Sepolia example \\xB7 experimental"),
         ("Software accounts outside this exercise", "Software accounts \\xB7 experimental"),
-        ("Leave transfer and account controls alone.", "Experimental. No outside security audit. Use throwaway test accounts only."),
-        ("Token transfers are outside this exercise. Do not unlock accounts.", "Token transfers are experimental. Unlock throwaway test accounts only."),
+        ("Leave transfer and account controls alone.", "Experimental. No outside security audit. Do not use the transfer or account controls."),
+        ("Token transfers are outside this exercise. Do not unlock accounts.", "Token transfers are experimental. Do not unlock accounts."),
         ("Use 1 wei through 1 ETH for this exercise.", "Enter an amount from 1 wei to 1 ETH."),
     ]
     for old, new in known: p.s = p.s.replace(old, new)
@@ -268,7 +268,6 @@ def page_text(path, ed, outcome):
     if name == "wallet-record": record(h)
     if name == "index" and ed in ("B2", "B4"):
         h.rep("Signing controls are outside this exercise.", "Wallet Lab has had no outside security audit.")
-        h.rx(r'Leave Wallet Lab closed(?:, including Sepolia)?\.', 'Use Wallet Lab only with throwaway test accounts.')
     h.s = h.s.replace(OLD + " preview", LABEL).replace(OLD, LABEL)
     return reseal(h.s, label)
 
@@ -304,11 +303,6 @@ def edition(folder, ed, outcome):
     text = re.sub(r"\[pro\](.*?)\[/pro\]\n", r"\1" if ed == "B4" else "", text, flags=re.S)
     text = re.sub(r"\[fixed\](.*?)\[/fixed\]\n", r"\1" if ed != "B4" else "", text, flags=re.S)
     start.write_text(text.replace("{name}", name).replace("{label}", LABEL))
-    ex = Page(ed + " EXPERIMENTAL", (folder / "EXPERIMENTAL.txt").read_text(newline=""))
-    if ed == "B4":
-        ex.rep("Wallet Lab is present in Pro. Leave it closed, including on Sepolia.\nDo not unlock accounts, prepare transfers, sign or broadcast anything.",
-               "Wallet Lab has had no outside security audit. Use throwaway test\naccounts only. Never use it with real funds.")
-    (folder / "EXPERIMENTAL.txt").write_text(ex.s, newline="")
 
 def main(src, out):
     if out.exists(): raise SystemExit(f"{out} already exists. Choose a new folder.")

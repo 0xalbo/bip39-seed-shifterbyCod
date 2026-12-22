@@ -5,8 +5,8 @@ RULES
 - Use throwaway examples only. Never enter real recovery words, shares or
   private keys. Never fund a wallet made here.
 - Work on a disconnected computer, in a browser without extensions or sync.
-- Wallet Lab has had no outside security audit. Use throwaway test accounts
-  only. Do not sign or connect devices on mainnet.
+- Leave Wallet Lab closed, including Sepolia. It has had no outside security
+  audit. Do not sign or connect devices.
 
 OPEN IT
 1. Extract the whole ZIP into a new folder outside cloud sync.
