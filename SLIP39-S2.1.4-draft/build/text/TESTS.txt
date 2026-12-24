@@ -1,0 +1,56 @@
+Seed Shifter | SLIP39 S2.1.4 draft | test results | 24 December 2026
+B2 Classic, B3 Lite and B4 Pro, Expert and Workbench
+
+These are automated tests by the author of this draft. They are not an outside
+audit and not an approval for real funds. Only public vectors and disposable
+examples were used. No transaction was sent and no live service was contacted.
+
+Linux x86_64 with Chromium. Other browsers were not tested with this version.
+
+CHECKS FOR THE POINTS S2.1.3 LEFT OPEN
+488 of 488 passed on this draft. The same script was run on parts of S2.1.3.
+Every new behavior in this list showed up there as failed checks.
+SSF-14 restore without a known address                60
+SSF-15 QR photos (note 1)                            120
+SSC-01 dice warnings and entries that differ          44
+SSC-03 reference that is not a valid address          90
+SSC-08 message after copying digital dice              6
+SSC-09 Start page link                                42
+SSC-04 to SSC-07, SSC-09 and SSC-12: cards, records,
+start pages, size labels, links, Broadcaster 0.1.2   126
+
+EARLIER CHECKS, REPEATED ON THIS DRAFT
+Findings of the S2.1.2 audit                         729 of 729
+Findings F-01 to F-14 of the S2.1.1 audit            959 of 959
+Second review of the S2.1.2 changes                  241 of 241
+Wallets from every page, checked in Python            54 of 54 (note 2)
+Example on all three recovery cards, in Python        both routes correct
+Screens at 320, 390 and 1280 pixels                  378 views, no overflow
+Text contrast on these screens                       9,909 texts, none too low
+Printed cards and records on A4 and US Letter        one page each
+Python 3.10, 3.11, 3.12 and 3.13                     identical files
+
+ONE MISTAKE FOUND AND FIXED WHILE TESTING
+A new helper had the same name as the one that asks before the browser's Back
+button leaves an unchecked backup, and replaced it. The repeated checks caught
+it. The build now stops when two helpers share a name.
+
+NOT REPEATED
+The program code for addresses, dice, SLIP39, signing and random numbers is the
+same as in S2.1.3 and S2.1.2. The larger comparisons in the S2.1.2 test results
+(public vectors, signing, clipboard, Firefox and WebKit) were not run again. The
+timers were tested with a simulated clock only.
+
+NOTES
+1. Photos of a public example, drawn by a computer: 12, 24 and 50 megapixels,
+   turned, blurred, uneven light, small code, light on dark, camera data with
+   four orientations, one progressive JPEG. Wrong, broken, too large and empty
+   pictures were refused. No photo was taken with a real camera.
+2. 30 BIP39 wallets with 12 to 24 words and 24 SLIP39 wallets with one share,
+   2 of 3, 3 of 5 and groups. The first address was calculated again with
+   shamir-mnemonic 0.3.0, mnemonic 0.21 and embit 0.8.0.
+Ethereum Broadcaster 0.1.2 has its own test results in the repository.
+
+NOT TESTED
+Windows, macOS, iPhone, Android, physical hardware wallets, live broadcast,
+screen reader software and printing on paper.

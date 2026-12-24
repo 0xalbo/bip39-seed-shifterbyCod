@@ -1,0 +1,25 @@
+Seed Shifter 2.5.0 PC  |  Experimental Build 2
+Offline testing with disposable examples only
+
+Do not sign or connect devices. Never use a real backup or private key.
+Do not fund any example or broadcast anything. This build is unsigned.
+
+1. Extract the whole ZIP into a new local folder outside cloud sync.
+2. Disconnect from networks. Open index.html in a clean browser profile
+   with sync and extensions disabled. Check for Experimental Build 2.
+3. Choose Watch only, then Load public BIP84 example. Set Address count
+   to 2 and choose Explore addresses. Expect two receive addresses.
+   Choose Clear session afterward.
+
+No installation, server or account is required. Keep index.html beside
+the release folder. The app still contains signing and device controls.
+Leave Wallet Lab closed.
+See START-HERE.txt for the offline test scope.
+
+ENGLISH WORD LIST
+
+Choose BIP39 English word list on the launcher. No recovery phrase is
+needed. The list runs from 1 (abandon) to 2048 (zoo). For zero-based
+examples, select 0-2047. Check the numbering before using Legacy tools.
+The same number can refer to different words. SeedQR uses its standard
+encoding regardless of the display setting.

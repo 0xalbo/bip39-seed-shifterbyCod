@@ -1,0 +1,57 @@
+Seed Shifter 2.5.0 PC | B4 Pro | R3.1 D1 | SLIP39 S2.1.4 draft
+Experimental. Unsigned. Offline practice only.
+
+RULES
+- Use throwaway examples only. Never enter real recovery words, shares or
+  private keys. Never fund a wallet made here.
+- Work on a disconnected computer, in a browser without extensions or sync.
+- Leave Wallet Lab closed, including Sepolia. It has had no outside security
+  audit. Do not unlock accounts, sign or connect devices.
+
+OPEN IT
+1. Extract the whole ZIP into a new folder outside cloud sync.
+2. Disconnect from the internet. Open index.html.
+3. Look for S2.1.4 draft next to the Seed Shifter name.
+First try Watch only, then Load public BIP84 example.
+
+MAKE A BACKUP
+1. Choose Create BIP39 words or Create SLIP39 shares.
+2. Write the words on paper. This page shows them only once.
+3. Choose Check your written copy and type the words from your paper.
+4. The addresses appear when the copy matches. Write down two of them.
+The app asks before you leave a page with an unchecked backup or typed rolls.
+It clears everything after 15 idle minutes without asking. Shown words, shares
+and rolls hide after three minutes. Choose Keep open longer for more time.
+
+DICE
+The words are the backup. A kept roll record is a second copy of the wallet:
+keep it as private as the words, or destroy it.
+Rolls only: the complete record in the same order restores the wallet. It has
+no error check. One wrong digit opens a different wallet. Compare an address.
+Hybrid or "added device randomness": rolls alone can never restore it.
+Expert suggests 53, 65, 78, 91 or 102 rolls for 12, 15, 18, 21 or 24 words.
+If Expert rejects a record, keep every roll and add more, one at a time, until
+it is accepted. Two extra rolls are often needed. Workbench uses
+55, 67, 80, 92 or 105 rolls. A rejected batch there starts again (very rare).
+Restore records with Restore BIP39 words > Dice rolls.
+SLIP39 dice need 50 rolls for 20 words or 100 for 33 words. A replay also needs
+the same share layout and passphrase. The conversion works only in Seed Shifter.
+
+SPLIT BACKUP AND SLIP39 ARE DIFFERENT
+Split backup divides a BIP39 phrase. SLIP39 makes a new wallet from shares.
+The words do not show which one made them. Write it on every paper.
+Restore SLIP39 shares asks which kind you have before it shows an address.
+The recovery card explains both.
+
+RESTORE
+Enter an address from your written record. Without one, tick "I have no trusted
+address to compare" to open exports and words. The wallet stays unconfirmed.
+Read QR code takes a sharp PNG or JPEG photo with one code, up to 20 MiB. Photo
+libraries can keep and upload copies. Use public examples only.
+
+LIMITS
+- A passphrase typo opens a different wallet without an error.
+- Clipboard history, printers and browser memory can keep copies.
+- Not tested on physical hardware wallets. No outside audit of this draft.
+
+Older notes are in HISTORY.txt. Check files with SHA256SUMS.
