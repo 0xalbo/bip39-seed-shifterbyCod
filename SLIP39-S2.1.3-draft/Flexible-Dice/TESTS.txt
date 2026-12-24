@@ -1,0 +1,52 @@
+Seed Shifter | SLIP39 S2.1.3 draft | test results | 24 December 2026
+B2 Classic, B3 Lite and B4 Pro, Expert and Workbench
+
+These are automated tests by the author of this draft. They are not an outside
+audit and not an approval for real funds. Only public vectors and disposable
+examples were used. No transaction was sent and no live service was contacted.
+
+Linux x86_64 with Chromium. Other browsers were not tested with this version.
+
+CHECKS FOR THE FINDINGS OF THE S2.1.2 AUDIT
+729 of 729 passed on this draft. The same script was run on S2.1.2. Every
+finding in this list showed up there as failed checks.
+SSF-01 question about the kind of shares              99
+SSF-03 recovery card and wallet record                23
+SSF-04 question before typed rolls are erased         96
+SSF-05 and SSF-08 dice help and result note           39
+SSF-06 one rule for kept roll records                 41
+SSF-07 "add more rolls"                                7
+SSF-13 show and hide the passphrase in B2             42
+SSF-16 message for a roll file that is too large      30
+SSF-18 warning on every Wallet Lab screen             66
+SSF-19 three-minute timer for recovery words          66
+SSF-20 keyboard focus                                 36
+SSF-21 Hide now in low windows and at high zoom      120
+SSF-24 confirmation before Wallet Lab opens           64
+SSF-17: Python 3.10, 3.11, 3.12 and 3.13 built identical files.
+
+The timers were tested with a simulated clock. One run in real time hid the
+words after 180 seconds.
+
+EARLIER CHECKS, REPEATED ON THIS DRAFT
+Findings F-01 to F-14 of the S2.1.1 audit            909 of 909
+Second review of the S2.1.2 changes                  241 of 241
+Wallets from every page, checked in Python            54 of 54 (note 1)
+Example on the B3 and B4 recovery cards, in Python    both routes correct
+New and changed screens at 320, 390 and 1280 pixels  378 views, no overflow
+Text contrast on these screens                       10,629 texts, none too low
+Printed cards and records on A4 and US Letter        one page each
+
+NOT REPEATED
+The program code for addresses, dice, SLIP39, signing and random numbers is the
+same as in S2.1.2. The larger comparisons in the S2.1.2 test results (public
+vectors, signing, QR codes, clipboard, Firefox and WebKit) were not run again.
+
+NOTE
+1. 30 BIP39 wallets with 12 to 24 words and 24 SLIP39 wallets with one share,
+   2 of 3, 3 of 5 and groups. The first address was calculated again with
+   shamir-mnemonic 0.3.0, mnemonic 0.21 and embit 0.8.0.
+
+NOT TESTED
+Windows, macOS, iPhone, Android, physical hardware wallets, live broadcast,
+screen reader software and printing on paper.
