@@ -1,0 +1,57 @@
+Seed Shifter | SLIP39 S2.1.6 draft | test results | 25 December 2026
+B2 Classic, B3 Lite and B4 Pro, Expert and Workbench
+
+These are automated tests by the author of this draft. They are not an outside
+audit and not an approval for real funds. Only public vectors and disposable
+examples were used. No transaction was sent and no live service was contacted.
+Linux x86_64. Chromium unless another browser is named.
+
+CHECKS FOR THE LAYOUT MISTAKES OF S2.1.5
+126 of 126 passed on this draft. On S2.1.5 the same script fails.
+Restore: addresses beside the form, or below it in a narrow window
+Watch only and Explore: room between the note and the list
+No large empty space on 15 screens at 390, 905, 1100, 1280 and 1600 pixels
+
+EARLIER CHECKS, REPEATED ON THIS DRAFT
+Findings of the S2.1.4 audit (note 1)                639 of 639
+Points S2.1.3 left open                              488 of 488
+Findings of the S2.1.2 audit                         729 of 729
+Findings F-01 to F-14 of the S2.1.1 audit            959 of 959
+Second review of the S2.1.2 changes                  241 of 241
+Clipboard: copy and paste of words, rolls, addresses 396 of 396
+Wallets from every page, checked in Python            54 of 54 (note 2)
+Example on all three recovery cards, in Python        both routes correct
+Screens at 320, 390 and 1280 pixels                  558 views, no overflow
+Text contrast (378 of these views)                   9,954 texts, none too low
+Printed cards and records on A4 and US Letter        one page each
+Python 3.10, 3.11, 3.12 and 3.13                     identical files
+
+Two older checks were changed for S2.1.5. Restore asks before typed rolls are
+replaced, so one check answers the question and one expects it.
+
+OTHER BROWSERS
+Firefox 162: create, check, Back, restore, SLIP39 2 of 3, a drawn 12 megapixel
+QR photo and printing, one page of each edition. All as expected.
+WebKitGTK 2.52: 96 of 96 main steps on all six pages. This is the engine of
+Safari on Linux. Safari itself was not tested.
+
+WHAT THE REVIEWERS CHECKED ON S2.1.4
+Five separate AI reviewers wrote their own scripts and compared with other
+programs (python-mnemonic, embit, shamir-mnemonic, eth-account). Their own
+counts: 732 restores, 187 created BIP39 wallets, 96 SLIP39 sets and 322 signed
+Ethereum transfers gave the same result there. 14 broken random sources were
+refused. In 7,500 random steps no typed or shown words were lost. The program
+code for addresses, dice, SLIP39, signing and random numbers is the same in
+S2.1.6, so these comparisons were not all run again.
+
+NOTES
+1. The hidden page was simulated. No real phone was used.
+2. 30 BIP39 wallets with 12 to 24 words and 24 SLIP39 wallets with one share,
+   2 of 3, 3 of 5 and groups. The first address was calculated again with
+   shamir-mnemonic 0.3.0, mnemonic 0.21 and embit 0.8.0.
+The timers were tested with a simulated clock only. QR photos were drawn by a
+computer. Ethereum Broadcaster 0.1.3 has its own test results in its README.
+
+NOT TESTED
+Windows, macOS, Safari, iPhone, Android, physical hardware wallets, a real
+camera, live broadcast, screen reader software and printing on paper.
