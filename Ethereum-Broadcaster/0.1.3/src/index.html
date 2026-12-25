@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" data-theme="dark" translate="no">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="__POLICY__">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Broadcast a transaction · Seed Shifter</title>
+<style>__CSS__</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <path id="right" d="M4 12h16m-6-6 6 6-6 6"/>
+  <path id="back" d="M20 12H4m6-6-6 6 6 6"/>
+  <path id="up" d="M4 15v4q0 2 2 2h12q2 0 2-2v-4M12 16V3m-5 5 5-5 5 5"/>
+  <path id="scan" d="M8 3H3v5m0 8v5h5m8 0h5v-5m0-8V3h-5M7 7h3v3H7zm7 0h3v3h-3zM7 14h3v3H7zm7 0h1m2 0v3h-3"/>
+  <path id="test" d="M9 3h6m-5 0v7L4 19q-.8 2 1.7 2h12.6Q21 21 20 19l-6-9V3M8 14h8"/>
+  <path id="shield" d="M12 2 3.5 6v5.3q0 7 8.5 10.7 8.5-3.7 8.5-10.7V6zM8.6 12l2.3 2.4 4.7-5"/>
+  <path id="book" d="M3 4q5-1.7 9 1.4 4-3.1 9-1.4v15q-5-1.7-9 1.4-4-3.1-9-1.4zM12 5.4v15"/>
+  <path id="close" d="m6 6 12 12M6 18 18 6"/>
+  <path id="sun" d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5m0-15.6-1.5 1.5M5.7 18.3l-1.5 1.5M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/>
+  <path id="moon" d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/>
+  <path id="tick" d="m4 12 5 5L20 6"/>
+  <path id="globe" d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-8 10 0 20 8-10 0-20"/>
+  <path id="lock" d="M6 10h12q2 0 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2zm1 0V7a5 5 0 0 1 10 0v3m-5 5v2"/>
+  <path id="copy" d="M8 8h12v13H8zM5 16H3V3h12v2"/>
+ </defs>
+</svg>
+<header><div class="wrap top">
+ <div class="brand"><svg aria-hidden="true" width="31" height="36" viewBox="0 0 31 36"><path fill="currentColor" d="M1 1h29v34l-14.5-7L1 35z"/><path fill="var(--on)" d="M16.3 17.6C16 10 19.8 6.4 25.6 5.4 25 11 22.9 15.4 16.3 17.6ZM14.9 21.6C15 15.7 12.5 12.3 5 11.4c.9 5.8 4.1 9.3 9.9 10.2Z"/><path d="m16 14-.5 11" stroke="var(--on)" stroke-width="1.5"/></svg>Seed Shifter</div>
+ <span class="companion"><svg class="ico"><use href="#globe"/></svg>Online companion</span>
+ <div class="actions">
+ <button class="text" id="help"><svg class="ico"><use href="#book"/></svg>How it works</button>
+ <button class="icon" id="theme" aria-label="Switch to light theme" title="Switch to light theme"><svg class="ico"><use id="theme-glyph" href="#sun"/></svg></button>
+ </div>
+</div></header>
+<main class="wrap">
+ <div class="heading">
+  <div><h1 id="title" tabindex="-1">Broadcast a transaction</h1>
+  <p id="description">Review a signed Ethereum transfer before sending it to the network.</p></div>
+  <ol class="steps" aria-label="Progress">
+   <li aria-current="step"><span>1</span>Import</li><li><span>2</span>Review</li><li><span>3</span>Submit</li>
+  </ol>
+ </div>
+ <noscript>Enable JavaScript in a trusted local copy to review a signed transaction.</noscript>
+ <div id="load-error" role="alert">The reviewer hasn’t started. Keep all wallet secrets off this device.</div>
+ <div class="columns" id="start" hidden>
+  <section class="panel input">
+   <div class="row"><h2><label for="raw">Signed transaction</label></h2><button id="example" class="text"><svg class="ico"><use href="#test"/></svg>Try example</button></div>
+   <div class="field">
+    <textarea id="raw" spellcheck="false" autocapitalize="none" autocomplete="off" autocorrect="off" aria-describedby="privacy feedback" placeholder="Paste raw hex beginning with 0x or signed JSON…" rows="5" wrap="soft"></textarea>
+    <div class="fieldbar"><span id="hint">HEX / JSON</span><button id="clear" class="text" hidden>Clear</button></div>
+   </div>
+   <div class="uploads"><button id="open"><svg class="ico"><use href="#up"/></svg>Open file</button><button id="qr"><svg class="ico"><use href="#scan"/></svg>Read QR image</button></div>
+   <input id="file" type="file" accept=".json,.txt,application/json,text/plain" hidden>
+   <input id="image" type="file" accept="image/png,image/jpeg" hidden>
+   <p id="feedback" role="alert" hidden></p>
+   <p id="privacy" class="note"><svg class="ico"><use href="#shield"/></svg><span>Only use signed data. <strong>Never enter a seed phrase or private key.</strong></span></p>
+   <button class="primary" id="review">Review transaction <svg class="ico"><use href="#right"/></svg></button>
+  </section>
+  <aside class="guide">
+   __ART__
+   <div>
+    <h2>Coming from B2 or B4?</h2>
+    <p>On the <b>Signed offline</b> screen, find <b>Raw signed transaction</b>. Move only the signed hex, QR image or signed JSON here.</p>
+    <button id="formats" class="text">Where to find it <svg class="ico"><use href="#right"/></svg></button>
+   </div>
+  </aside>
+ </div>
+ <section id="details" hidden>
+  <div class="bar"><button id="edit" class="text"><svg class="ico"><use href="#back"/></svg><span>Back to import</span></button><strong id="mode"></strong></div>
+  <div class="columns">
+   <section class="panel transfer">
+    <div class="row"><h2>Transfer details</h2><span class="tag" id="network"></span></div>
+    <div class="amount" id="amount"></div>
+    <dl id="summary"></dl>
+    <details><summary>Gas and transaction details</summary><dl id="technical"></dl></details>
+   </section>
+   <aside class="panel send">
+    <h2 id="delivery">Before you submit</h2>
+    <p class="note warn" id="risk"></p>
+    <p class="note warn" id="repeat" hidden>This page already tried to send this transfer. Check its hash before you send it again. The same signed transfer cannot pay twice.</p>
+    <p id="route"></p>
+    <code id="host"></code>
+    <label class="check"><input id="checked" type="checkbox" autocomplete="off"><span id="verify">I compared the full hash, sender, recipient, network, amount and maximum fee with the offline original.</span></label>
+    <button id="proceed" class="primary" disabled>Continue</button>
+   </aside>
+  </div>
+ </section>
+ <section id="outcome" class="panel result" hidden>
+  <h2 id="out-title"></h2><p id="out-copy" role="status"></p>
+  <div id="hashbox"><div class="row"><b id="hashlabel">Transaction hash</b><button class="text" id="copyhash"><svg class="ico"><use href="#copy"/></svg>Copy hash</button></div><code id="out-hash"></code><small id="copyfeedback" role="status"></small></div>
+  <button id="stop" hidden>Stop, do not send</button>
+  <button id="again">Return to import</button>
+ </section>
+ <footer><span><svg class="ico"><use href="#lock"/></svg><span id="status" role="status">Local review · No network requests since this page was opened</span></span><button class="text" id="about">Experimental <span aria-hidden="true">·</span> v0.1.3</button></footer>
+</main>
+<dialog id="info" aria-labelledby="guideTitle">
+ <div class="row"><h2 id="guideTitle">From offline to online</h2><button class="icon" id="dismiss" aria-label="Close guide"><svg class="ico"><use href="#close"/></svg></button></div>
+ <div id="instructions">
+  <h3>1. Keep the signing device offline</h3>
+  <p>On the final <b>Signed offline</b> screen in B2 Classic or B4 Pro, use the full <b>Raw signed transaction</b>. The hash identifies it. A Keystone response QR is only one part of the signing process.</p>
+  <h3>2. Open this page on a separate device</h3>
+  <p>Paste hex, open a .txt or signed .json file, or read a PNG or JPEG photo of <b>Show signed QR</b>. No camera or wallet connection is needed. Anyone with the signed data can submit it.</p>
+  <h3>3. Check every detail</h3>
+  <p>Compare the complete hash and transfer details with the offline screen. Stop if anything differs. The signed bytes determine the network. You cannot switch networks after signing.</p>
+  <h3>4. Submit only when you mean it</h3>
+  <p>After the final confirmation, this page checks the chain and sends the signed bytes to PublicNode. During the check you can choose <b>Stop, do not send</b>. It also stops if the page goes to the background, and does not go on when you come back. Once the page says it is sending, nothing can stop it. A matching reply means the node accepted the request. Inclusion in a block can take time or fail.</p>
+ </div>
+ <div id="limitations" hidden>
+  <h3>Experimental software</h3>
+  <p>Start with <b>Try example</b>. No live broadcasts, hardware tests or independent security review have been performed on this companion. Keep real funds out of tests.</p>
+  <h3>Supported transfers</h3>
+  <p>ETH on Ethereum mainnet or Sepolia, plus mainnet USDC, USDT and DAI transfers, as signed by B2 and B4. No arbitrary contract calls, approvals or account connections. No checks of balances, current fees or nonce availability.</p>
+  <h3>Privacy</h3>
+  <p>This file works locally until final submission. It has no analytics or app storage. PublicNode can see your IP and the signed transfer if you submit. Browser extensions, files and clipboard history can retain data.</p>
+  <details><summary>Libraries and notices</summary><pre>__LICENSES__</pre></details>
+ </div>
+ <button class="primary" id="gotit">Got it</button>
+</dialog>
+<dialog id="confirm" aria-labelledby="confirm-title">
+ <h2 id="confirm-title" tabindex="-1" autofocus></h2><p class="note warn" id="confirm-text"></p>
+ <dl id="confirm-details"></dl>
+ <label id="mainlabel">Type MAINNET to authorize submission<input id="keyword" type="text" autocomplete="off" autocorrect="off" spellcheck="false"></label>
+ <p id="sendnote" class="note warn" role="alert" hidden></p>
+ <div class="dialog-actions"><button id="cancel">Cancel</button><button class="primary" id="send" disabled>Submit</button></div>
+</dialog>
+<script>__APP__</script>
+</body></html>
