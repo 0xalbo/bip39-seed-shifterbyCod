@@ -1,0 +1,98 @@
+OLDER NOTES. The text below was written for S2.1.1 and earlier. See TESTS.txt here and START-HERE.txt in B2, B3 or B4 for this version.
+
+Seed Shifter R3.1 D1 | SLIP39 S2.1.1 preview | Experimental offline practice only
+Use a fresh folder. Open index.html offline. Choose an edition, then SLIP39 wallet.
+Never enter a real recovery phrase or share. Never use this preview with funds.
+Use a Trezor device and its backup check for a real Trezor backup.
+
+Create or restore disposable SLIP39 wallets from 20- or 33-word English shares.
+Choose Physical dice to use rolls only. Use at least 50 independent
+fair rolls for 20 words or 100 for 33 words. Save the shares. Do not
+reuse rolls. A roll count or pattern check cannot certify randomness.
+Digital dice use device randomness. Hybrid adds an independent device
+draw. Hybrid rolls cannot recover the wallet. Never keep a real roll file.
+Replay S2 dice requires the same faces in order, length, ordered group
+settings and passphrase. The rolls and layout can recreate EVERY share.
+The conversion is specific to Seed Shifter. No other product is assumed
+to derive the same wallet from dice. This is an experimental preview.
+Legacy tools > Words <-> numbers converts either way without a shift.
+Select the correct list and numbering. Choose Copy words or Copy numbers,
+then Confirm copy. If automatic copying fails, press Ctrl+C on the
+selected text. Copy includes
+only the result. Clipboard history may keep it. Failed checks still matter.
+Use Legacy tools > SLIP39 to look up or shift one share at a time.
+Shifting provides no protection. A shifted share is not a wallet backup.
+Generation creates extendable shares with iteration exponent 1.
+
+S2 dice v1 replay notes for independent implementations
+Use 1-6 ASCII digits without whitespace as HKDF-SHA-256 input. Digital
+rolls use the same process as physical rolls. Only Hybrid appends fresh
+device randomness equal to the secret length. Salt is the ASCII string
+"Seed Shifter SLIP39 dice v1" without quotes. Info is compact UTF-8 JSON
+[bits,groupsRequired,groups,mode] with ordered [required,total] pairs.
+Example for a 20-word single share: [128,1,[[1,1]],"rolls"]
+Mode is "hybrid" for Hybrid, otherwise "rolls". Read consecutive output
+bytes for the master value (16 or 32), then two identifier bytes (big
+endian, clear top bit), then the SLIP39 randomness for the group split
+and each member split in order. For threshold k > 1 read the digest
+padding first, then k-2 full-width random shares. Split with an empty
+passphrase and apply the wallet passphrase when recovering. The same
+rolls and settings reproduce every share, even with another passphrase.
+A different passphrase changes the wallet. Keep the entire roll record
+private. No hardware or other application's dice compatibility is implied.
+Restore accepts original and extendable shares with exponents 0-6. Use exactly
+the required groups and members. Use the same passphrase (empty or up to 50
+printable ASCII characters), network, account, script and path. A different
+passphrase can open a different wallet without an error. Compare addresses.
+The SLIP39 secret goes directly to BIP32. No BIP39 conversion is performed.
+Use Split backup for BIP39 Entropy EN v1. The words alone do not tell you
+which recovery method created them. Review one share at a time. Navigation
+or clearing the session discards unsaved results. Browser memory may persist.
+No device integration or hardware validation. Earlier test results below
+apply only to their original builds, not to the SLIP39 S2.1.1 preview.
+
+Seed Shifter | R3.1 Design 1 | Experimental offline practice only
+Design 1 testing covers the interface only. The R3.1 notes and test
+results below are historical. They do not certify this redesign.
+Use disposable public examples on a disconnected computer.
+
+Original R3.1 notes
+-------------------
+Seed Shifter 2.5.0 PC | B2 Classic, B3 Lite, B4 Pro | R3.1 | Flexible Dice
+Experimental, unsigned developer update. Offline practice only.
+Use offline, outside synced folders, with disposable public examples only.
+Never use actual recovery words or private keys. Do not sign, connect
+devices or fund any example. Extract to a new folder and open index.html.
+
+R3.1 changes in Expert and Workbench
+Hybrid rolls alone cannot recover the wallet. The device also supplied
+randomness. Keep the generated words and any passphrase separately.
+After switching tabs, keyboard focus can return to the Show control
+while the Restore input stays concealed. Calculation rules are unchanged.
+
+Earlier R3 privacy and keyboard changes
+Digital rolls, the last face and manual copy share one 30-second
+review. Mask closes the manual field. Show digital rolls to review
+again. A completed clipboard write cannot be recalled. After Resume,
+check keyboard focus before continuing. Clear when leaving the PC.
+These are display changes. Conversion and wallet rules are unchanged.
+
+Earlier R2 changes in Expert and Workbench
+After Hide, use the individual controls to show a Split or Combine
+draft again. Revealed shares stay closed. Replacing rolls closes the
+old review. Digital rolls also need a fresh action after Resume.
+Anyone can resume. Clear ends the session. Browser memory, clipboard
+and saved files are outside this screen cover.
+
+Earlier R1 changes in Expert and Workbench
+PC-01   A failed file import preserves existing rolls. Review your entries.
+        Choose Keep current entries, edit a field or load a valid file.
+PC-04   A UTF-8 .txt file may begin with one byte order mark.
+PC-05   Closing a full-secret QR or hiding the screen covers disclosures.
+        Resume is available to anyone. Clear the session before leaving.
+PC-07   Signed shifts use a normal hyphen for minus. A value is required.
+
+
+The independent Windows review covered R3 and had incomplete coverage.
+R3.1 received focused developer checks for the warning and keyboard
+changes. The Ethereum Broadcaster is a separate download.

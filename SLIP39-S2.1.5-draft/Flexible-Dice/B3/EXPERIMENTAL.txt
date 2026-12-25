@@ -1,0 +1,26 @@
+Seed Shifter 2.5.0 PC  |  Experimental Build 3
+Offline recovery practice with disposable public examples only
+
+Unsigned. Verify the ZIP digest against an independently trusted record.
+This cannot authenticate the publisher. Never use live recovery words,
+private keys or personal wallet data. Do not sign or connect devices.
+The transaction and hardware wallet workflows have been removed.
+
+1. Extract the whole ZIP into a new local folder outside cloud sync.
+2. Disconnect from networks. Open index.html in a clean browser profile
+   with sync and extensions disabled. Check for Experimental Build 3.
+3. Choose Watch only, then Load public BIP84 example. Set Address count
+   to 2 and choose Explore addresses. Expect two receive addresses.
+   Compare with the public example on the Recovery card.
+4. Choose Clear session when done. Close the window.
+
+Keep index.html beside the release folder. No installation is required.
+See HISTORY.txt for the recovery drill and START-HERE.txt for the limits.
+
+ENGLISH WORD LIST
+
+Choose BIP39 English word list on the launcher. No recovery phrase is
+needed. The list runs from 1 (abandon) to 2048 (zoo). For zero-based
+examples, select 0-2047. Check the numbering before using Legacy tools.
+The same number can refer to different words. SeedQR uses its standard
+encoding regardless of the display setting.

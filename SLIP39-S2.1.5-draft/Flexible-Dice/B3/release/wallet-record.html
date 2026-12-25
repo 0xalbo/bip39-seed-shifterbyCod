@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; style-src 'sha256-TQYoIUIvHYC4CsOJ2cnh5A5QmZNeJY6y3hjw3VVdmvM='; script-src 'sha256-FxLxAiIrwKn81GDUehKDQPvhJFXF/FfggCR7Z7QHspY='"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Seed Shifter · B3 Lite · Wallet settings record · R3.1 · Design 1 · SLIP39 S2.1.5 draft</title><style>
+/* The sheet mimics warm stock on screen, and prints with black ink only. */
+@page{size:auto;margin:12mm 13mm}
+.paper{
+  --pf-ink:#162e28;--pf-accent:#00634d;--pf-muted:#405850;--pf-line:#b8c6be;
+  --pf-rule:#87958c;--pf-warn:#7a4114;--pf-serif:Georgia,"Times New Roman",serif;
+  --pf-mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --pf-space:1.6em;--pf-write:2.3em;
+  color-scheme:light;color:var(--pf-ink);background:#fffefa;
+  display:block;box-sizing:border-box;width:100%;max-width:880px;min-width:0;
+  margin:0 auto;padding:clamp(16px,4vw,56px) clamp(15px,5vw,66px);
+  border:1px solid #d6dad1;box-shadow:0 3px 13px #142e2610;
+  font:normal 16px/1.55 Arial,Helvetica,sans-serif;letter-spacing:normal;
+  font-variant-numeric:tabular-nums;overflow-wrap:anywhere;text-align:left;
+  container:sheet / inline-size;
+}
+.paper *{box-sizing:border-box;min-width:0}
+.paper :is(h2,h3,p,section,ol,dl,dt,dd,code){color:inherit;margin:0;padding:0;border:0;letter-spacing:normal;background:transparent}
+.paper .pf-head{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  padding-bottom:.75em;gap:.45em 1em;border-bottom:1.5px solid var(--pf-accent);
+  color:var(--pf-accent);font:600 .78em/1.4 var(--pf-mono);letter-spacing:.035em;
+}
+.paper .pf-head span{display:inline-flex;align-items:center;gap:.7em}
+.paper .pf-tab{width:1em;height:1.43em;flex:none;color:var(--pf-accent);display:block}
+.paper .pf-title{color:var(--pf-ink);font:400 clamp(1.9em,5.9cqi,2.9em)/1.09 var(--pf-serif);letter-spacing:-.04em;text-wrap:balance;margin:.6em 0 .45em}
+.paper .pf-warning{padding:.75em 1em;border-left:3px solid var(--pf-warn);background:#faf2e2;color:#593515;font-size:.94em;line-height:1.46}
+.paper .pf-block{display:block;margin-top:var(--pf-space)}
+.paper .pf-heading{display:flex;align-items:baseline;gap:.68em;font:600 1.14em/1.3 Arial,Helvetica,sans-serif;letter-spacing:-.016em;color:var(--pf-ink);margin-bottom:.4em;text-wrap:pretty}
+.paper .pf-key{display:inline-flex;gap:.5em;align-items:center;flex:none;color:var(--pf-accent);font:600 .76em/1 var(--pf-mono)}
+.paper .pf-key .pf-tab{width:.68em;height:1em;align-self:flex-start}
+.paper p{font:inherit}
+.paper p+p{margin-top:.52em}
+.paper strong,.paper b{color:inherit;font-weight:700}
+.paper .pf-note{color:var(--pf-muted);font-size:.92em}
+.paper .pf-example{display:block;padding:1.05em 1.15em;margin-top:var(--pf-space);border:1px solid var(--pf-line);background:#f3f7f3}
+.paper .pf-public{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.3em 1em;color:var(--pf-accent);font:400 1.54em/1.2 var(--pf-serif);letter-spacing:-.025em;margin-bottom:.38em}
+.paper .pf-public strong{font:600 .56em/1.35 var(--pf-mono);color:var(--pf-warn);letter-spacing:0}
+.paper .pf-example ol{display:block;margin:.55em 0;padding-left:1.7em;list-style:decimal}
+.paper .pf-example li{display:list-item;padding-left:.15em;color:inherit;line-height:inherit}
+.paper .pf-example li+li{margin-top:.4em}
+.paper .pf-example li::marker{color:var(--pf-accent);font-weight:bold}
+.paper .pf-addresses{display:block;margin-top:.7em}
+.paper .pf-addresses div{display:grid;grid-template-columns:16ch minmax(0,1fr);column-gap:1em;border-top:1px solid var(--pf-line);padding:.38em 0;font:normal .92em/1.45 var(--pf-mono)}
+.paper .pf-addresses div:last-child{padding-bottom:0}
+.paper .pf-addresses code{font:inherit;overflow-wrap:anywhere;white-space:normal;user-select:text}
+.paper[data-form="wallet-record"] .pf-block p{font-size:.93em;line-height:1.45}
+.paper .pf-line{display:grid;column-gap:1.25em;row-gap:.82em;margin-top:.82em}
+.paper .pf-line div{display:flex;flex-direction:column;justify-content:flex-end;break-inside:avoid}
+.paper .pf-line dt{font-size:.88em;line-height:1.35;color:var(--pf-muted);font-weight:500}
+.paper .pf-line dd{display:block;height:var(--pf-write);border-bottom:1px solid var(--pf-rule)}
+.paper .pf-large dd{height:calc(var(--pf-write) * 2)}
+.paper .pf-large dd::before{content:"";display:block;height:50%;border-bottom:1px dotted var(--pf-line)}
+.paper .pf-thirds{grid-template-columns:repeat(3,minmax(0,1fr))}
+.paper .pf-legacy{grid-template-columns:1.65fr .85fr 1.2fr}
+.paper .pf-end{margin-top:1.55em;color:var(--pf-accent);font-size:.94em}
+@media screen{
+  @container sheet (max-width:620px){
+    .paper .pf-head{justify-content:flex-start;gap:.4em 1.5em}
+    .paper .pf-head span:nth-child(2){order:3;width:100%}
+    .paper .pf-line,.paper .pf-addresses div{grid-template-columns:minmax(0,1fr)}
+    .paper .pf-addresses div{row-gap:.18em}
+  }
+  @container sheet (max-width:420px){
+    .paper .pf-example{padding:.85em}
+    .paper .pf-head{font-size:.74em}
+    .paper .pf-heading{font-size:1.06em}
+    .paper .pf-public strong{font-size:.53em}
+    .paper .pf-head span{width:100%}
+    .paper .pf-head span:nth-child(2){order:3}
+  }
+}
+@media (forced-colors:active){
+  .paper{border:1px solid CanvasText;box-shadow:none}
+  .paper .pf-line dd,.paper .pf-large dd::before{border-color:CanvasText}
+}
+@media print{
+  .paper{
+    --pf-ink:#111;--pf-accent:#111;--pf-muted:#222;--pf-line:#999;
+    --pf-rule:#555;--pf-warn:#111;--pf-space:2.35mm;--pf-write:6.2mm;
+    container-type:normal;width:auto;max-width:none;margin:0;padding:0;
+    font:10pt/1.23 Arial,Helvetica,sans-serif;
+    border:0;box-shadow:none;background:white;
+  }
+  .paper[data-form="recovery-card"]{--pf-space:3mm;font-size:10.35pt;line-height:1.285}
+  .paper[data-edition="B2"][data-form="recovery-card"]{--pf-space:7.1mm;font-size:12pt;line-height:1.42}
+  .paper[data-edition="B2"][data-form="wallet-record"]{--pf-write:8.4mm}
+  .paper .pf-head{padding-bottom:1.35mm;font-size:8.8pt}
+  .paper .pf-title{font-size:19pt;line-height:1.06;margin:2mm 0}
+  .paper .pf-warning{border-left:2pt solid #111;background:white;color:#111;font-size:9.6pt;line-height:1.19;padding:.3mm 0 .3mm 2.6mm}
+  .paper .pf-heading{font-size:1.09em;line-height:1.2;margin-bottom:.8mm}
+  .paper .pf-heading,.paper .pf-public,.paper .pf-line dt{break-after:avoid}
+  .paper p+p{margin-top:1.1mm}
+  .paper .pf-example{break-inside:avoid;background:white;padding:2.7mm}
+  .paper .pf-public{font-size:1.26em;margin-bottom:1mm}
+  .paper .pf-public strong{font-size:9pt}
+  .paper .pf-example ol{margin:1.2mm 0}
+  .paper .pf-example li+li{margin-top:.75mm}
+  .paper .pf-addresses{margin-top:1.2mm}
+  .paper .pf-addresses div{font-size:9.6pt;line-height:1.18;padding:.65mm 0}
+  .paper[data-form="wallet-record"] .pf-block p{font-size:9.5pt;line-height:1.2}
+  .paper .pf-line{margin-top:1mm;column-gap:4.5mm}
+  .paper .pf-line dt{font-size:9.2pt;line-height:1.14}
+  .paper .pf-brief div{flex-direction:row;align-items:end;gap:3mm}
+  .paper .pf-brief dt{flex:none}
+  .paper .pf-brief dd{flex:auto}
+  .paper .pf-end{margin-top:2.1mm;font-size:9.4pt}
+}
+
+/* Screen cover and print advice, outside the physical page. */
+body{margin:0}
+.pf-screen{display:none}
+@media screen{
+  :root{
+    --ink:#172f29;--muted:#50645b;--paper:#f8f7ef;--accent:#00634d;--wash:#e3eee5;--line:#c9d0c5;
+    --gutter:clamp(18px,5vw,68px);
+    font:1rem/1.5 "Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);
+    color-scheme:light;scrollbar-gutter:stable
+  }
+  @media(prefers-color-scheme:dark){
+    :root{color-scheme:dark;--ink:#f1f4e9;--muted:#bfcbc4;--paper:#101e1c;--accent:#91e2bf;--wash:#243e36;--line:#405b53}
+  }
+  @media(prefers-contrast:more){
+    :root{--muted:var(--ink);--line:currentColor}
+  }
+  body{padding:0 var(--gutter) clamp(20px,5vw,68px)}
+  .pf-screen{display:block;overflow-wrap:anywhere}
+  .pf-wrap{max-width:1160px;margin-inline:auto}
+  .pf-mast{margin-inline:calc(-1 * var(--gutter));padding:18px var(--gutter);border-bottom:1px solid var(--line)}
+  .pf-mast .pf-wrap,.pf-brand,.pf-edition{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .pf-mast .pf-wrap{gap:10px 28px;min-height:44px}
+  .pf-brand{font:700 1.65rem/1 Georgia,"Times New Roman",serif;letter-spacing:-.055em}
+  .pf-brand svg{width:1.75rem;height:2.1rem;color:var(--accent)}
+  .pf-edition{font-weight:600}
+  .pf-edition b,.pf-status,.pf-hint kbd{font:600 .78rem/1.45 "SFMono-Regular",Consolas,"Liberation Mono",monospace;color:var(--accent)}
+  .pf-edition b,.pf-hint kbd{border:1px solid var(--line);padding:5px 8px;border-radius:5px;background:var(--wash)}
+  .pf-status{margin-left:auto}
+  .pf-caption{padding-block:clamp(28px,4vw,56px) 28px}
+  .pf-caption p{margin:14px 0 0;color:var(--muted);font-size:.92rem}
+  .pf-caption .pf-hint{color:var(--ink)}
+  .pf-hint kbd{display:inline-block;line-height:1.3;padding:2px 5px}
+  .pf-label{font:400 clamp(2.4rem,4vw,3.8rem)/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.035em}
+  @media(max-width:760px){
+    .pf-status{width:100%;margin:0}
+    .pf-mast{padding-block:14px}
+    .pf-brand{font-size:1.4rem}
+    .pf-brand svg{width:1.45rem;height:1.8rem}
+    .pf-mast .pf-wrap{column-gap:16px}
+  }
+}
+.paper .pf-addresses code:first-child{font-weight:600;color:var(--pf-accent)}
+.paper .pf-line .pf-col dd,.paper .pf-line .pf-col dt{display:grid;column-gap:1.25rem}
+.paper .pf-line .pf-col dd{border:0}
+.paper .pf-line .pf-col dd span{border-bottom:1px solid var(--pf-rule)}
+.paper .pf-col dt{align-items:end}
+.paper .pf-col .pf-separator{display:none}
+.paper .pf-col.pf-wallet>*{grid-template-columns:1.3fr .8fr 1.55fr}
+.paper .pf-col.pf-halves>*{grid-template-columns:repeat(2,minmax(0,1fr))}
+.paper .pf-col.pf-thirds>*{grid-template-columns:repeat(3,minmax(0,1fr))}
+.paper .plan .pairs{grid-column:1/-1}
+@media screen{
+  .paper .pf-col dt>span::first-letter{text-transform:uppercase}
+  @container sheet (max-width:620px){
+    .paper .pf-line .pf-col dt,.paper .pf-line .pf-col dd{display:block}
+    .paper .pf-line .pf-col dd{border-bottom:1px solid var(--pf-rule)}
+    .paper .pf-line .pf-col dd span{display:none}
+    .paper .pf-col dt>span:not(.pf-separator){display:block}
+    .paper .pf-col dt>span:not(.pf-separator,:last-child){border-bottom:1px solid var(--pf-rule);padding-bottom:2.57em;margin-bottom:.93em}
+  }
+}
+@media print{
+  .paper .pf-line{row-gap:1mm}
+  .paper .pf-line .pf-col dd,.paper .pf-line .pf-col dt{column-gap:4.5mm}
+  .paper .plan .pairs{flex-direction:row;align-items:end;gap:3mm}
+  .paper .plan .pairs dt{flex:none}
+  .paper .plan .pairs dd{flex:auto}
+}
+
+@media screen {
+  :root[data-theme="light"] {
+    color-scheme:light;--ink:#172f29;--muted:#50645b;--paper:#f8f7ef;--surface:#fffef9;
+    --accent:#00634d;--wash:#e3eee5;--line:#c9d0c5;--edge:#788980;--risk:#824212;
+    --gold:#fff0d8;--error:#a32924;--pink:#ffebe6;--focus:#244dcc;
+    --button:#00634d;--onbutton:white;--banner:#104c3f;
+  }
+  :root[data-theme="classic"][data-theme] {
+    color-scheme:light;--ink:#172e2b;--muted:#475f5b;--paper:#f7f7f2;--surface:#fffefa;
+    --accent:#08665a;--wash:#def2ea;--line:#cfdcd6;--edge:#708881;--risk:#844608;
+    --gold:#fff3dc;--error:#a32924;--pink:#ffebe6;--focus:#244dcc;
+    --button:#1a594e;--onbutton:white;--banner:#18463f;
+  }
+  :root[data-theme="dark"] {
+    color-scheme:dark;--ink:#f1f4e9;--muted:#bfcbc4;--paper:#101e1c;--surface:#192c28;
+    --accent:#91e2bf;--wash:#243e36;--line:#405b53;--edge:#829e92;--risk:#ffcf91;
+    --gold:#392c1a;--error:#ffbbb7;--pink:#492827;--focus:#ffde85;
+    --button:#98e6c2;--onbutton:#0c3025;--banner:#154d40;
+  }
+  :root[data-theme="contrast"] {
+    color-scheme:dark;--paper:#000;--surface:black;--ink:#fff;--muted:#fff;--accent:#9cffe4;
+    --line:white;--edge:white;--risk:#ffea48;--gold:#141100;--error:#ffb6ad;--pink:black;
+    --focus:#ffed00;--button:#a1ffea;--onbutton:#000;--wash:#00261d;--banner:#000;
+  }
+  :root[data-theme]:not([data-theme=auto]) {--teal:var(--accent);--on:var(--onbutton)}
+  .skin {
+    display:inline-flex;position:relative;align-items:center;flex:none;gap:8px;
+    font:600 .875rem/1.3 "Segoe UI",Arial,sans-serif;color:var(--ink);cursor:pointer;
+  }
+  .skin svg {width:18px;height:18px;flex:none;color:var(--accent)}
+  .skin .skin-name {display:inline-flex;align-items:center;gap:6px}
+  .skin #theme {
+    box-sizing:border-box;width:auto;min-height:44px;padding:6px 9px;
+    font:500 .9rem/1.3 "Segoe UI",Arial,sans-serif;cursor:pointer;
+    border:1px solid var(--edge,var(--accent));border-radius:9px;
+    color:var(--ink);background:var(--surface,var(--paper))
+  }
+  .skin #theme:hover {border-color:var(--accent);background:var(--wash)}
+  .skin #theme:focus-visible {outline:3px solid var(--focus,Highlight);outline-offset:3px}
+  .pf-mast .skin {margin-left:0}
+  :root[data-theme]:not([data-theme=auto]) .paper {
+    color-scheme:inherit;--pf-ink:var(--ink);--pf-accent:var(--accent);
+    --pf-muted:var(--muted);--pf-line:var(--line);--pf-rule:var(--edge);--pf-warn:var(--risk);
+    background:var(--surface);border-color:var(--line)
+  }
+  :root[data-theme]:not([data-theme=auto]) .paper .pf-warning {background:var(--gold);color:var(--risk)}
+  :root[data-theme]:not([data-theme=auto]) .paper .pf-example {background:var(--wash)}
+  @media(max-width:1150px) {
+    .skin .skin-name span {display:none}
+    #head .hubnav {gap:14px}
+    #head .mast {gap:14px}
+  }
+  @media(max-width:1049px) {
+    #head .mast {flex-wrap:wrap;gap:2px 10px;padding:10px 0 0}
+    #head .hubnav {width:100%;order:3;justify-content:space-between;gap:10px}
+    #head .actions {margin-left:auto}
+    #head .skin .skin-name span {display:inline}
+    .pf-mast .pf-wrap {gap:10px 14px}
+  }
+  @media(max-width:900px) {
+    .pf-mast .pf-status {width:100%;order:4;margin:0}
+    .pf-mast .skin {margin-left:auto}
+    header .mast #openWords .full {display:none}
+    header .mast #openWords {text-transform:capitalize}
+  }
+  @media(max-width:640px) {
+    #head .skin .skin-name span {display:none}
+    #head .hubnav {gap:4px}
+    .skin #theme {padding-inline:5px;font-size:.855rem}
+  }
+  @media(max-width:540px) {
+    #head .mast {gap:0 4px}
+    #head .actions {gap:5px}
+    #head .brand {font-size:1.25rem;gap:5px}
+    #head .mark {width:21px}
+    #head #openWords {font-size:0;gap:0;width:42px;padding:0}
+    #head #openWords .ico {width:20px;height:20px}
+    .skin .skin-name span,#head .skin .skin-name span {display:inline}
+    .skin .skin-name {position:absolute;inset:0;gap:4px;justify-content:center;pointer-events:none;font-size:.8rem}
+    .skin .skin-name:after {content:"";width:5px;height:5px;transform:translateY(-1px) rotate(45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0}
+    .skin #theme {width:98px;color:transparent;appearance:none;background:var(--surface,var(--paper));forced-color-adjust:none}
+    .skin #theme option {color:var(--ink);background:var(--surface,var(--paper))}
+    .pf-mast .pf-edition {order:3}
+  }
+  @media(max-width:385px) {
+    .skin .skin-name svg {display:none}
+    .skin #theme {width:72px}
+    #head .actions {gap:3px}
+    #head .mast {gap:0 3px}
+    #head .actions a:last-child,#head #openWords {width:40px}
+    #head .brand {font-size:1.14rem}
+    header:not(#head) .mast {column-gap:5px}
+  }
+  @media(max-width:359px) {
+    #head .mast .actions a:last-child {display:none}
+    .strip #theme {font-size:.78rem;padding-inline:1px;width:auto}
+  }
+}
+@media print {.skin {display:none!important}}
+@media screen and (max-width:540px) {
+  header .mast:not(:has(.hubnav)) {
+    display:grid;grid-template-columns:1fr auto;gap:6px 9px;
+  }
+  header .mast .location {grid-area:2/1}
+  header .mast .skin {grid-area:2/2;justify-self:end}
+  header .mast #openWords {grid-area:1/2}
+  header .mast .skin #theme {width:98px}
+  header .mast .skin .skin-name svg {display:inline}
+  .pf-mast .pf-wrap {display:grid;grid-template-columns:1fr auto;gap:8px}
+  .pf-mast .pf-status {grid-area:2/1;line-height:1.35}
+  .pf-mast .pf-edition {grid-area:2/2;justify-self:end;gap:4px;font-size:.94rem}
+  .pf-mast .skin {grid-area:1/2}
+  .pf-mast .pf-brand {font-size:1.28rem}
+}
+@media screen and (min-width:541px) and (max-width:595px) {
+  header .mast {column-gap:6px}
+  header .mast .skin svg {display:none}
+}
+@media screen and (forced-colors:active) {
+  .skin #theme {border-color:ButtonText}
+  .skin .skin-name {color:ButtonText}
+  .skin #theme:focus-visible {outline-color:Highlight}
+}
+
+.collection-nav{display:none}
+@media screen {
+ .collection-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 12px;margin:0 auto;padding-top:7px}
+ .collection-nav a{display:inline-flex;align-items:center;gap:8px;min-height:38px;color:var(--teal,var(--accent,var(--ink)));text-decoration:none;font:600 .91rem/1.35 "Segoe UI",Arial,sans-serif}
+ .collection-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+ .collection-nav a:focus-visible{outline:3px solid var(--focus,Highlight);outline-offset:2px}
+ .collection-nav a:last-child{margin-left:auto}
+ .collection-nav a:first-child:before{content:"←" / "";font-size:1.14rem}
+ .collection-nav a:last-child:after{content:"↗︎" / "";font-size:1.1rem}
+ .collection-nav+.strip.wrap{padding-top:4px}
+ @media(max-width:420px){.collection-nav a{font-size:.83rem;gap:4px}.collection-nav{column-gap:5px}}
+}
+
+@media print{.paper{--pf-write:5.4mm}.paper[data-form="wallet-record"],.paper[data-edition="B2"][data-form="wallet-record"]{--pf-write:4.9mm;--pf-space:1.9mm}.paper[data-form="wallet-record"] .pf-large dd{height:12.4mm}}
+</style><script>(() => {
+  "use strict";
+  const root = document.documentElement;
+  const allow = value => ["light", "classic", "dark", "contrast"].includes(value) ? value : "auto";
+  const selection = () => allow(new URLSearchParams(location.search).get("theme"));
+  root.dataset.theme = selection();
+  document.addEventListener("DOMContentLoaded", () => {
+    const picker = document.getElementById("theme");
+    if (!picker) return;
+    const landing = !!picker.closest(".skin");
+    if (!landing) {
+      // The working tools already supply the native Theme menu.
+      picker.add(new Option("Original light", "classic"), picker.querySelector('[value="dark"]'));
+      picker.setAttribute("autocomplete", "off");
+    }
+    // Only carry the chosen appearance to known application pages.
+    const destination = /^((?:(?:\.\/)?B[234]\/index|release\/(?:workbench|expert|watch-only|recovery-card|wallet-record))\.html)(?:\?theme=(?:light|classic|dark|contrast))?(#word-list)?$/;
+    const nav = document.createElement("nav");
+    nav.className = "collection-nav pf-wrap";
+    nav.setAttribute("aria-label", "Collection");
+    const home = document.createElement("a");
+    home.textContent = "All editions";
+    const companion = document.createElement("a");
+    companion.href = "../../Ethereum-Broadcaster/Seed-Shifter-Broadcast.html";
+    companion.textContent = "Broadcaster";
+    companion.title = "Open Ethereum Broadcaster in a separate tab. Use Try example only.";
+    companion.target = "_blank";
+    companion.rel = "noopener noreferrer";
+    companion.referrerPolicy = "no-referrer";
+    nav.append(home, companion);
+    document.querySelector(".pf-mast").after(nav);
+    function updateLinks() {
+      const mode = allow(picker.value);
+      const query = mode === "auto" ? "" : "?theme=" + mode;
+      home.href = "../../index.html" + query;
+      if (!landing) return;
+      for (const link of document.querySelectorAll("a[href]:not([download])")) {
+        const match = destination.exec(link.getAttribute("href"));
+        if (match) link.setAttribute("href", match[1] + query + (match[2] || ""));
+      }
+    }
+    function sync() {
+      picker.value = root.dataset.theme = selection();
+      updateLinks();
+    }
+    sync();
+    if (landing && root.hasAttribute("data-mode")) {
+      new MutationObserver(updateLinks).observe(root, {attributes:true, attributeFilter:["data-mode"]});
+    }
+    window.addEventListener("pageshow", event => { if (event.persisted) sync(); });
+    picker.addEventListener("change", () => {
+      const mode = allow(picker.value);
+      root.dataset.theme = mode;
+      updateLinks();
+      // Keep the current anchor intact. Some browsers restrict local history.
+      if (!location.search || /^\?theme=(auto|light|classic|dark|contrast)$/.test(location.search)) {
+        try {
+          const url = new URL(location.href);
+          url.search = mode === "auto" ? "" : "?theme=" + mode;
+          history.replaceState(history.state, "", url.href);
+        } catch { /* The menu and links also work without history access. */ }
+      }
+    });
+  }, {once:true});
+})();
+</script></head><body><div class="pf-screen">
+<div class="pf-mast"><div class="pf-wrap"><div class="pf-brand"><svg viewBox="0 0 34 40" aria-hidden="true" focusable="false"><path d="M1 2Q1 0 3 0H31Q33 0 33 2V39L17 32 1 39Z" fill="currentColor"/><path d="M17 28Q16 11 27 7Q29 16 18 19M16 23Q6 22 6 12Q15 13 16 23" fill="var(--paper)"/><path d="M17 28Q16 12 26 8" stroke="var(--paper)" fill="none" stroke-width="1.6"/></svg> Seed Shifter</div>
+<span class="pf-edition"><b>B3</b> Lite · R3.1 · S2.1.5 draft</span>
+<span class="pf-status">Experimental · Offline practice only</span><label class="skin" title="Theme">
+<span class="skin-name"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2"/></svg><span>Theme</span></span>
+<select id="theme" aria-label="Theme" autocomplete="off"><option value="auto">System</option><option value="light">Light</option><option value="classic">Original light</option><option value="dark">Dark</option><option value="contrast">Contrast</option></select></label></div></div>
+<div class="pf-wrap pf-caption">
+<div class="pf-label">Wallet record</div>
+<p>A4 or US Letter · Use 100% scale with browser headers and footers off. Do not include real data. Printer queues can retain copies.</p>
+<p class="pf-hint">To print, press <kbd>Ctrl</kbd> + <kbd>P</kbd> or choose Print in your browser.</p>
+</div></div><main class="paper" data-form="wallet-record" data-edition="B3">
+<header class="pf-head"><span><svg class="pf-tab" viewBox="0 0 14 20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0h14v20l-7-5-7 5Z"/></svg>Seed Shifter 2.5.0</span><span>Privacy-sensitive record</span><span>Experimental Build 3</span></header>
+<h1 class="pf-title">Wallet settings</h1>
+<aside class="pf-warning"><strong>Print blank for disposable practice only.</strong> Fill in privately and store separately.
+Do not record any mnemonic, passphrase, share, dice sequence, private key or seed here.
+Addresses can link activity across accounts.</aside>
+<section class="pf-block"><h2 class="pf-heading"><span class="pf-key"><svg class="pf-tab" viewBox="0 0 14 20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0h14v20l-7-5-7 5Z"/></svg>01</span><span>Wallet and backup</span></h2>
+<dl class="pf-line"><div class="pf-col pf-thirds"><dt><span>Backup type, mark one: BIP39 words</span><span class="pf-separator"> · </span><span>Split backup (BIP39 Entropy EN v1)</span><span class="pf-separator"> · </span><span>SLIP39 wallet shares</span></dt><dd><span></span><span></span><span></span></dd></div></dl>
+<dl class="pf-line"><div class="pf-col pf-wallet"><dt><span>Wallet and version</span><span class="pf-separator"> · </span><span>record date</span><span class="pf-separator"> · </span><span>BIP39 language and word count</span></dt><dd><span></span><span></span><span></span></dd></div></dl>
+<dl class="pf-line"><div class="pf-col pf-halves"><dt><span>Backup profile and version</span><span class="pf-separator"> · </span><span>BIP39 or SLIP39 passphrase required (yes / no)</span></dt><dd><span></span><span></span></dd></div></dl>
+<dl class="pf-line"><div class="pf-col pf-halves"><dt><span>Separate passphrase backup exists (yes / no)</span><span class="pf-separator"> · </span><span>storage or custody label only</span></dt><dd><span></span><span></span></dd></div></dl>
+<dl class="pf-line"><div class="pf-col pf-thirds"><dt><span>Network or EVM chain ID</span><span class="pf-separator"> · </span><span>address type / script</span><span class="pf-separator"> · </span><span>derivation convention</span></dt><dd><span></span><span></span><span></span></dd></div></dl>
+<dl class="pf-line"><div class="pf-col pf-halves"><dt><span>Account and key origin</span><span class="pf-separator"> · </span><span>optional master fingerprint (hint only)</span></dt><dd><span></span><span></span></dd></div></dl>
+<dl class="pf-line"><div class="pf-col pf-thirds"><dt><span>SLIP39 groups needed (such as 1 of 1)</span><span class="pf-separator"> · </span><span>words in each share (20 or 33)</span><span class="pf-separator"> · </span><span>dice method and roll count, never the rolls</span></dt><dd><span></span><span></span><span></span></dd></div></dl>
+<dl class="pf-line"><div><dt>SLIP39 shares needed in each group (such as group A: 2 of 3 · group B: 3 of 5)</dt><dd></dd></div></dl>
+</section>
+<section class="pf-block"><h2 class="pf-heading"><span class="pf-key"><svg class="pf-tab" viewBox="0 0 14 20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0h14v20l-7-5-7 5Z"/></svg>02</span><span>Trusted addresses and paths</span></h2>
+<dl class="pf-line"><div><dt>First complete path · receive / change · address index</dt><dd></dd></div></dl>
+<dl class="pf-line pf-large"><div><dt>First full address from independently trusted source</dt><dd class="long"></dd></div></dl>
+<dl class="pf-line"><div><dt>Second complete path · branch and index · select the matching second path in the app</dt><dd></dd></div></dl>
+<dl class="pf-line pf-large"><div><dt>Second full address from independently trusted source</dt><dd class="long"></dd></div></dl>
+<dl class="pf-line"><div class="pf-col pf-halves"><dt><span>Highest used receive and change indices</span><span class="pf-separator"> · </span><span>gap limit / scan settings</span></dt><dd><span></span><span></span></dd></div></dl>
+<dl class="pf-line pf-brief"><div><dt>Independent verifier, version and date</dt><dd></dd></div></dl>
+</section>
+<section class="pf-block"><h2 class="pf-heading"><span class="pf-key"><svg class="pf-tab" viewBox="0 0 14 20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0h14v20l-7-5-7 5Z"/></svg>03</span><span>Legacy shift only</span></h2>
+<p>Store this offset apart from the words. A shift is a reversible disguise.</p>
+<dl class="legacy pf-line pf-legacy">
+<div><dt>Shift used to disguise (+ or − and value)</dt><dd></dd></div>
+<div><dt>Index base (0 or 1)</dt><dd></dd></div>
+<div><dt>Disguised / restored · 2,048 / 1,024 list</dt><dd></dd></div>
+</dl>
+</section>
+<section class="pf-block"><h2 class="pf-heading"><span class="pf-key"><svg class="pf-tab" viewBox="0 0 14 20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0h14v20l-7-5-7 5Z"/></svg>04</span><span>Split backups only</span></h2>
+<p>Use unique, nonsecret labels. Copy both set and member labels onto each backup outside the code.
+Labels cannot authenticate shares. <strong>Never write share words here.</strong></p>
+<dl class="plan pf-line pf-thirds">
+<div><dt>Set label</dt><dd></dd></div>
+<div><dt>Threshold (required)</dt><dd></dd></div>
+<div><dt>Original set size (total)</dt><dd></dd></div>
+<div><dt>Member 1 label</dt><dd></dd></div>
+<div><dt>Member 2 label</dt><dd></dd></div>
+<div><dt>Member 3 label (if used)</dt><dd></dd></div>
+<div class="pairs"><dt>Pairs rehearsed (labels only) · test every pair separately</dt><dd></dd></div>
+</dl>
+</section>
+
+<p class="pf-end"><strong>Check every character.</strong> Never destroy an existing backup based on a rehearsal.</p>
+</main></body></html>
